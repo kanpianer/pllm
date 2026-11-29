@@ -1,5 +1,46 @@
 [
   {
+    "id": 409,
+    "title": "[机场跑路/风险反馈]：魔法喵疑似跑路",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/409",
+    "createdAt": "2026-11-29T00:55:55Z",
+    "updatedAt": "2026-11-29T07:40:16Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】魔法喵 · 【现状】无法使用 · 【不可用】4天 - 🏷️ ： 魔法喵 🔗 ： mofacga.com 🔄 ：服务暂不可用 ⏳ ： 2个月 💰 ： 1月 📖 ： 经常节点全红,连接失败 📊 ： 无法使用 🕐 ：2026-11-26 12:00左右后就无法使用了 ⏱️ ： 4天 \ud83d",
+    "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  mofacga.com\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**： 2个月 \n💰 **近期续费套餐时长**： 1月\n📖 **机场此前使用体验**：  经常节点全红,连接失败\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-11-26 12:00左右后就无法使用了 \n⏱️ **近期不可用情况起止时间**：  4天\n📅 **1周内的不可用天数**：  4\n📞 **是否能够与机场方取得联系**：不确定\n📝 **机场方给出的原因或说明**：说是网站维护中,两天前就是维护中界面  \n💻 **所使用的客户端**：  FlClash",
+    "commentCount": 4,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "eryang524",
+        "text": "其实是26号官网就打不开了,真就直接跑路啊",
+        "createdAt": "2026-11-29T07:40:16Z"
+      },
+      {
+        "author": "yokoeson",
+        "text": "26号年度优惠的最后一天，27号就用不了了",
+        "createdAt": "2026-11-29T04:58:20Z"
+      },
+      {
+        "author": "errqww",
+        "text": "魔法喵官方telegram频道已经无法访问，可能真的要跑了",
+        "createdAt": "2026-11-29T03:05:48Z"
+      },
+      {
+        "author": "eryang524",
+        "text": "<img width=\"2441\" height=\"1253\" alt=\"屏幕截图 2026-11-29 084814\" src=\"https://github.com/user-attachments/assets/045160a8-fbeb-4d39-a055-10ce2d0f80d9\" />两天前就这个界面,两天后一点都没改过,很难不怀疑",
+        "createdAt": "2026-11-29T00:56:48Z"
+      }
+    ]
+  },
+  {
     "id": 408,
     "title": "[机场跑路/风险反馈]：坤坤云",
     "state": "OPEN",
@@ -22,11 +63,11 @@
   {
     "id": 407,
     "title": "[机场跑路/风险反馈]：LiltPupu 千速喵",
-    "state": "OPEN",
+    "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/407",
     "createdAt": "2026-11-25T16:58:15Z",
-    "updatedAt": "2026-11-28T03:14:42Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-11-29T09:06:33Z",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -35,9 +76,84 @@
     ],
     "summary": "【机场】LiltPupu · 【现状】还行 · 【补充】官网无法登录，总是提示邮箱或密码错误、但我很肯定没有输错 - 🏷️ ：LiltPupu 🔗 ：LiltPupu.top 🔄 ：服务暂不可用 ⏳ ：2-3年 💰 ：1个月 📖 ：不错 📊 ：还行 🕐 ：2026-11-22 📞 ：否 💻 ：clash verge 📌 ：官网无法登录，",
     "body": "🏷️ **机场名称**：LiltPupu  \n🔗 **机场网址**：LiltPupu.top  \n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：2-3年  \n💰 **近期续费套餐时长**：1个月  \n📖 **机场此前使用体验**：不错  \n📊 **机场当前使用体验**：还行  \n🕐 **异常开始时间**：2026-11-22  \n📞 **是否能够与机场方取得联系**：否  \n💻 **所使用的客户端**：clash verge  \n📌 **其他细节补充**：官网无法登录，总是提示邮箱或密码错误、但我很肯定没有输错",
-    "commentCount": 23,
+    "commentCount": 38,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "AlanHocker",
+        "text": "服务已经恢复（苏州电信）",
+        "createdAt": "2026-11-29T09:06:33Z"
+      },
+      {
+        "author": "starssoda",
+        "text": "官网能登陆但是url还是无法使用并且一键导入也是提示服务器链接失败，是因为还不稳定需要等等吗",
+        "createdAt": "2026-11-29T06:55:30Z"
+      },
+      {
+        "author": "DAVID26-WEB",
+        "text": "> 终于恢复了 感谢感谢\n\n为什么我的订阅链接导入还是失效，官网确实可以进了",
+        "createdAt": "2026-11-29T06:50:33Z"
+      },
+      {
+        "author": "arron-jerome",
+        "text": "终于恢复了 感谢感谢",
+        "createdAt": "2026-11-29T06:41:44Z"
+      },
+      {
+        "author": "DAVID26-WEB",
+        "text": "订阅链接还是失效哦",
+        "createdAt": "2026-11-29T05:57:27Z"
+      },
+      {
+        "author": "lizard315315",
+        "text": "意气风发啊 千速喵",
+        "createdAt": "2026-11-29T03:05:16Z"
+      },
+      {
+        "author": "adduwohui",
+        "text": "@flyingbirdey 看我的issue顶部那里有写",
+        "createdAt": "2026-11-29T02:33:48Z"
+      },
+      {
+        "author": "flyingbirdey",
+        "text": "可以给个恢复的链接吗，我之前的链接还是没有恢复",
+        "createdAt": "2026-11-29T02:29:49Z"
+      },
+      {
+        "author": "adduwohui",
+        "text": "鉴于目前官网与节点都已经恢复，所以我觉得该issue已经可以关闭了，看到这条信息的朋友也不用再担心了😀\n感谢 @limbopro 能够为我们提供一个可以交流的地方，也感谢各位提供信息的朋友们",
+        "createdAt": "2026-11-29T02:28:04Z"
+      },
+      {
+        "author": "adduwohui",
+        "text": "官网已恢复，目前就剩近半数节点尚未恢复，就是不知道补偿什么时候到账😀",
+        "createdAt": "2026-11-29T02:22:20Z"
+      },
+      {
+        "author": "arron-jerome",
+        "text": "官网可以登上 但是链接订阅不了",
+        "createdAt": "2026-11-29T00:55:32Z"
+      },
+      {
+        "author": "reece-2421",
+        "text": "官网登不上啊",
+        "createdAt": "2026-11-29T00:50:23Z"
+      },
+      {
+        "author": "arron-jerome",
+        "text": "官网地址是什么？我这里还是显示维护",
+        "createdAt": "2026-11-29T00:43:54Z"
+      },
+      {
+        "author": "VCS9394",
+        "text": "官网能登录了  能拿URL了  \n不过更新URL还是显示 网络异常，请检查连接  \n和全线红",
+        "createdAt": "2026-11-29T00:16:54Z"
+      },
+      {
+        "author": "yiyonxi3",
+        "text": "希望能修复快点=-=",
+        "createdAt": "2026-11-28T12:37:39Z"
+      },
       {
         "author": "lizard315315",
         "text": "目前还没好",
@@ -3145,7 +3261,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/321",
     "createdAt": "2026-09-05T07:08:41Z",
-    "updatedAt": "2026-11-28T03:23:27Z",
+    "updatedAt": "2026-11-29T04:11:16Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -3155,9 +3271,14 @@
     ],
     "summary": "【机场】Mitce · 【现状】完全无法使用 · 【不可用】7天 - 🏷️ ： Mitce 🔗 ： mitce.io ⏳ ：一年） 💰 ：3月） 📖 ： 还行 📊 ： 完全无法使用 🕐 ：2026-08-30 12:00左右 ⏱️ ： 2026-9-5 📅 ： 7 🔄 ：是 📞 ：是 💬 ",
     "body": "🏷️ **机场名称**：  Mitce\n🔗 **机场网址**：  mitce.io\n⏳ **已使用时长**：一年）  \n💰 **近期续费套餐时长**：3月）  \n📖 **机场此前使用体验**：  还行\n📊 **机场当前使用体验**：  完全无法使用\n🕐 **异常开始时间**：2026-08-30 12:00左右\n⏱️ **近期不可用情况起止时间**：  2026-9-5\n📅 **1周内的不可用天数**：  7\n🔄 **目前是否已经恢复**：是\n📞 **是否能够与机场方取得联系**：是\n💬 **机场方是否有回应**：是\n📝 **机场方给出的原因或说明**：风控导致现在已经恢复\n📡 **所使用的运营商**：联通  \n💻 **所使用的客户端**：  Clash",
-    "commentCount": 73,
+    "commentCount": 74,
     "reactionCount": 2,
     "latestComments": [
+      {
+        "author": "ryan0115",
+        "text": "骗子机场还说补偿2个月呢发自我的 iPhone在 2026年11月28日，11:24，TanYuxin ***@***.***> 写道：﻿Tanyx08 left a comment (limbopro/Paolujichang#321)\n昨天只有一个节点能用了，今天又全红了\n\n—Reply to this email directly, view it on GitHub, or unsubscribe.Triage notifications, keep track of coding agent tasks and review pull requests on the go with GitHub Mobile for iOS and Android. Download it today!\nYou are receiving this because you commented.Message ID: ***@***.***>",
+        "createdAt": "2026-11-29T04:11:15Z"
+      },
       {
         "author": "Tanyx08",
         "text": "昨天只有一个节点能用了，今天又全红了",
@@ -5909,14 +6030,34 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/283",
     "createdAt": "2026-07-07T09:06:37Z",
-    "updatedAt": "2026-11-26T07:59:22Z",
+    "updatedAt": "2026-11-28T19:45:40Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "： ： ：1天",
     "body": "**光速云**：  \n**https://buf7fuf.gsaat.my/#/home**：  \n**已使用时长**：1天\n\n<img width=\"608\" height=\"551\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/39034ac9-36f0-48e6-8130-fd92e92431c3\" />",
-    "commentCount": 10,
+    "commentCount": 14,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "a2408265344-create",
+        "text": "<img width=\"1080\" height=\"2460\" alt=\"Screenshot_2026-11-29-03-45-16-139_com eg android AlipayGphone\" src=\"https://github.com/user-attachments/assets/65cab5d4-40ff-40fd-9483-40504765fa9b\" />已经全额退款",
+        "createdAt": "2026-11-28T19:45:40Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n已经退款成功了直接支付宝 对该笔订单有疑问申诉",
+        "createdAt": "2026-11-28T19:44:34Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> > > md我也刚买了一年，一直不给退\n> > \n> > \n> > 给退了吗\n> \n> 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
+        "createdAt": "2026-11-28T19:43:35Z"
+      },
+      {
+        "author": "a2408265344-create",
+        "text": "> md我也刚买了一年，一直不给退\n\n兄弟我去支付宝申诉已经退款成功了你们可以试试！！ 直接对订单有疑问发起申诉",
+        "createdAt": "2026-11-28T19:43:16Z"
+      },
       {
         "author": "liukuan97",
         "text": "> > md我也刚买了一年，一直不给退\n> \n> 给退了吗\n\n退不了，每创建个工单都不回，直接给你关了，有人退成功了的吗",
@@ -10098,14 +10239,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/235",
     "createdAt": "2026-05-09T12:34:05Z",
-    "updatedAt": "2026-11-08T21:15:26Z",
+    "updatedAt": "2026-11-29T07:42:16Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】雷霆 - ：雷霆 ：https://hi.leiting.uk/dashboard ：服务暂不可用 ：刚买几天 ：暂未收到回复 ：目前所有节点全部timeout状态",
     "body": "**机场名称**：雷霆\n**机场网址**：https://hi.leiting.uk/dashboard\n**机场状态**：服务暂不可用\n**已使用时长**：刚买几天\n**能否与机场方取的联系**：暂未收到回复\n\n**其他补充**：目前所有节点全部timeout状态",
-    "commentCount": 4,
+    "commentCount": 5,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Ethan-ZZL",
+        "text": "V2EX还有人推荐雷霆，真是没良心",
+        "createdAt": "2026-11-29T07:42:16Z"
+      },
       {
         "author": "1732533083",
         "text": "基本上全天都处于瘫痪状态，也联系不上客服",
@@ -11089,7 +11235,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/216",
     "createdAt": "2026-04-20T13:41:17Z",
     "updatedAt": "2026-08-31T01:57:26Z",
-    "riskLevel": "high",
+    "riskLevel": "archive",
     "labels": [],
     "summary": "【机场】x-tunnel - ：x-tunnel ：https://www.xtspeeder.cfd/user ：已跑路 ：2年 ：3个月 ：否",
     "body": "**机场名称**：x-tunnel\n**机场网址**：https://www.xtspeeder.cfd/user\n**机场状态**：已跑路\n**已使用时长**：2年\n**近期续费套餐时长**：3个月\n**能否与机场方取的联系**：否",
@@ -11351,14 +11497,24 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/211",
     "createdAt": "2026-04-15T04:07:54Z",
-    "updatedAt": "2026-11-21T02:15:31Z",
+    "updatedAt": "2026-11-29T01:13:26Z",
     "riskLevel": "archive",
     "labels": [],
     "summary": "【机场】YKKCLOUD - ：YKKCLOUD ：https://panel.ykkk.best/ ：订阅链接不可用 ：否 刚从站长（ https://limbopro.com/ ） 引流推荐的机场中购买的平台，发现根本使用不了，订阅链接访问403，无论是国内外的ip",
     "body": "**机场名称**：YKKCLOUD\n**机场网址**：https://panel.ykkk.best/\n**机场状态**：订阅链接不可用\n**能否与机场方取的联系**：否\n\n刚从站长（ https://limbopro.com/ ） 引流推荐的机场中购买的平台，发现根本使用不了，订阅链接访问403，无论是国内外的ip的我都进行了尝试依旧无法订阅，想着单独添加节点，发现节点信息根本也没有。提交工单也无人处理！\n\n<img width=\"1746\" height=\"1329\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/136c9cc8-dfa4-47f8-8d10-c4115f8c61bd\" />\n\n<img width=\"654\" height=\"474\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9ed0455-df7c-4750-989e-0cae380c0ef7\" />\n\n<img width=\"1173\" height=\"822\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/cfd553bf-8a3a-4731-8a3d-3c961c3cd50a\" />",
-    "commentCount": 13,
+    "commentCount": 15,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "@Hychan2333 偶有类似反馈，只剩beta节点可用，一般为新用户。\n\n建议优先提交工单反馈让机场协助排查，官网-更多-工单系统(特别是新用户)，⚠️注意不要与他人共享订阅，可能触发风控。如果还没提交工单，可按下述规范提交工单让机场协助排查解决。\n\n【网络故障反馈】示例\n\n使用设备：\n操作系统：\n使用客户端及版本：\n所在地区：\n网络运营商：电信/移动/联通\n网络类型：Wi-Fi / 4G / 5G\n故障节点：\n故障发生时间：\n故障现象：\n影响范围：全部节点 / 部分节点\n是否切换网络测试：\n切换网络后的结果：\n错误提示或测速结果：\n请协助排查是否存在节点故障、线路拥塞、运营商路由异常或其他网络连接问题。\n\n注: 我个人使用 Flclash，和loon。",
+        "createdAt": "2026-11-29T01:12:49Z"
+      },
+      {
+        "author": "Hychan2333",
+        "text": "> > > [@sandmaster1212](https://github.com/sandmaster1212) 参考模版 [#211 (comment)](https://github.com/limbopro/Paolujichang/issues/211#issuecomment-6676367063) 提工单让机场协助排查看看。哪些情况下是可用的，手机端可用？运营商？所在地区等，不可用岂止时间，涉及节点等，其他观察到的细节 反馈可以尽量详细一点。\n> > > *部分地区出口可能遇tcp阻断，先反馈看看。\n> > \n> > \n> > 没关系，你的另一个建议（ouo）也很好。我不会延长YKK的使用寿命。\n> > YKK 与中国电信合作，但不与联通合作。\n> \n> 我这两天去核实了下，ykk ，电信，联通，移动都是支持的，(4月至今) 我还未收到有其他联通用户反馈无法连接问题。遇个别情况或短期波动或阻断，建议工单系统联系ykk排查(官网-更多-工单系统，参考模版 [#211 (comment)](https://github.com/limbopro/Paolujichang/issues/211#issuecomment-6676367063) )。\n> \n> 若ouo于你而言更适用，请继续按需使用。\n> \n> 🙏\n\n我个人使用的时候会时不时出现节点全挂，只剩beta节点能用的问题，此前有相关的反馈吗？",
+        "createdAt": "2026-11-28T23:37:50Z"
+      },
       {
         "author": "limbopro",
         "text": "> > [@sandmaster1212](https://github.com/sandmaster1212) 参考模版 [#211 (comment)](https://github.com/limbopro/Paolujichang/issues/211#issuecomment-6676367063) 提工单让机场协助排查看看。哪些情况下是可用的，手机端可用？运营商？所在地区等，不可用岂止时间，涉及节点等，其他观察到的细节 反馈可以尽量详细一点。\n> > *部分地区出口可能遇tcp阻断，先反馈看看。\n> \n> 没关系，你的另一个建议（ouo）也很好。我不会延长YKK的使用寿命。\n> \n> YKK 与中国电信合作，但不与联通合作。\n\n我这两天去核实了下，ykk ，电信，联通，移动都是支持的，(4月至今) 我还未收到有其他联通用户反馈无法连接问题。遇个别情况或短期波动或阻断，建议工单系统联系ykk排查(官网-更多-工单系统，参考模版 https://github.com/limbopro/Paolujichang/issues/211#issuecomment-6676367063 )。\n\n若ouo于你而言更适用，请继续按需使用。\n\n🙏",
@@ -27883,14 +28039,20 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/34",
     "createdAt": "2024-08-05T07:12:20Z",
-    "updatedAt": "2024-08-05T07:12:20Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-11-29T04:49:51Z",
+    "riskLevel": "high",
     "labels": [],
     "summary": "https://www.feiguayun.com https://www.feigua.org 8.2日提交的工单到现在也没人回复",
     "body": "https://www.feiguayun.com\nhttps://www.feigua.org\n\n![image](https://github.com/user-attachments/assets/642a041f-bc59-41fb-aae3-e0377b957588)\n\n8.2日提交的工单到现在也没人回复\n![image](https://github.com/user-attachments/assets/3825e655-55e3-4383-b9b8-255da544eab7)",
-    "commentCount": 0,
+    "commentCount": 1,
     "reactionCount": 0,
-    "latestComments": []
+    "latestComments": [
+      {
+        "author": "simonejyl",
+        "text": "网站全崩，估计彻底跑干净了",
+        "createdAt": "2026-11-29T04:49:50Z"
+      }
+    ]
   },
   {
     "id": 33,

@@ -25,7 +25,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/410",
     "createdAt": "2026-11-30T07:51:08Z",
-    "updatedAt": "2026-12-01T08:03:05Z",
+    "updatedAt": "2026-12-02T07:11:38Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -35,9 +35,14 @@
     ],
     "summary": "【机场】魔法喵 · 【不可用】7天 - 🏷️ ： 魔法喵 🔗 ： https://mofmiao.com/ ， https://mofacga.com/ https://magicm.cc/ 🔄 ：服务暂不可用，已经有一周了 ⏳ ：1年 💰 ：季度续费 📖 ： 765G",
     "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  https://mofmiao.com/ ， https://mofacga.com/ https://magicm.cc/\n🔄 **机场状态**：服务暂不可用，已经有一周了\n⏳ **已使用时长**：1年\n💰 **近期续费套餐时长**：季度续费\n📖 **机场此前使用体验**：  765G一个月，10.99元，平价大碗\n🕐 **异常开始时间**：2026-11-23左右\n📅 **1周内的不可用天数**：  7\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：不确定\n📝 **机场方给出的原因或说明**：网站维护中\n📡 **所使用的运营商**：联通/移动\n\n自上周起，节点全部失效，节点更新地址和官网都挂出维护通知“预计维护时间2天”，这个通知时间不会更新，一直是维护需要2天。\n\n<img width=\"1313\" height=\"896\" alt=\"2\" src=\"https://github.com/user-attachments/assets/645ecbd0-6685-4899-b187-44f398b86502\" />\n<img width=\"1406\" height=\"871\" alt=\"1\" src=\"https://github.com/user-attachments/assets/ec490af8-4b48-41bc-baf0-ec1bb72c2ebd\" />\n\n<img width=\"1830\" height=\"708\" alt=\"3\" src=\"https://github.com/user-attachments/assets/4962e16b-8cbe-4634-877c-161f513d349b\" />",
-    "commentCount": 3,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "yli6hz",
+        "text": "> https://mofacga.top/ ，这个连接能用了\n\n确实可用，原账号可登录。",
+        "createdAt": "2026-12-02T07:11:38Z"
+      },
       {
         "author": "BetaStudio2",
         "text": "目前来看应该还是只有两个点可以连上，其它点全部爆正在维护，别的平台好像有人说“疑似已经跑路”（",
@@ -183,7 +188,7 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/407",
     "createdAt": "2026-11-25T16:58:15Z",
-    "updatedAt": "2026-12-01T02:59:45Z",
+    "updatedAt": "2026-12-02T02:57:59Z",
     "riskLevel": "archive",
     "labels": [
       {
@@ -193,9 +198,19 @@
     ],
     "summary": "【机场】LiltPupu · 【现状】还行 · 【补充】官网无法登录，总是提示邮箱或密码错误、但我很肯定没有输错 - 🏷️ ：LiltPupu 🔗 ：LiltPupu.top 🔄 ：服务暂不可用 ⏳ ：2-3年 💰 ：1个月 📖 ：不错 📊 ：还行 🕐 ：2026-11-22 📞 ：否 💻 ：clash verge 📌 ：官网无法登录，",
     "body": "🏷️ **机场名称**：LiltPupu  \n🔗 **机场网址**：LiltPupu.top  \n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：2-3年  \n💰 **近期续费套餐时长**：1个月  \n📖 **机场此前使用体验**：不错  \n📊 **机场当前使用体验**：还行  \n🕐 **异常开始时间**：2026-11-22  \n📞 **是否能够与机场方取得联系**：否  \n💻 **所使用的客户端**：clash verge  \n📌 **其他细节补充**：官网无法登录，总是提示邮箱或密码错误、但我很肯定没有输错",
-    "commentCount": 46,
+    "commentCount": 48,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "yyriyuri646",
+        "text": "> 用是能用，但是节点质量大不如前了\n\n还行吧，我用flclash，港区的节点延迟就几十，日区、新加坡的节点延迟也就一百多一点，美区的稍微高一点，两百出头",
+        "createdAt": "2026-12-02T02:57:59Z"
+      },
+      {
+        "author": "SpinyNewt",
+        "text": "用是能用，但是节点质量大不如前了",
+        "createdAt": "2026-12-02T02:53:14Z"
+      },
       {
         "author": "yyriyuri646",
         "text": "现在已经都能用了，[https://liltpupu.com/]，链接要重新复制",
@@ -1310,7 +1325,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/367",
     "createdAt": "2026-10-29T12:23:58Z",
-    "updatedAt": "2026-11-10T08:54:05Z",
+    "updatedAt": "2026-12-02T07:27:40Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1320,9 +1335,14 @@
     ],
     "summary": "【机场】山水云 · 【现状】完全用不了 - 🏷️ ： 山水云 🔗 ： https://ss2.byvvcsx.com/#/dashboard https://sy1.ssyfchy.com/ 🔄 ：节点全部超时，客服工单无回应 ⏳ ：19天 💰 ：1月 📖 ： 在国内无法导",
     "body": "🏷️ **机场名称**：  山水云  \n🔗 **机场网址**：  https://ss2.byvvcsx.com/#/dashboard  \nhttps://sy1.ssyfchy.com/  \n🔄 **机场状态**：节点全部超时，客服工单无回应  \n⏳ **已使用时长**：19天  \n💰 **近期续费套餐时长**：1月  \n📖 **机场此前使用体验**：  在国内无法导入，经常出现ChatGPT、谷歌打不开的情况  \n📊 **机场当前使用体验**：  完全用不了  \n🕐 **异常开始时间**：2026-10-27 左右  \n⏱️ **近期不可用情况起止时间**：5天  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：否\n📡 **所使用的运营商**：电信\n💻 **所使用的客户端**：clash verge/FlClash/Shadowrocket",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "dddddwq",
+        "text": "节点基本上error，浏览器都打不开，客服装死",
+        "createdAt": "2026-12-02T07:27:40Z"
+      },
       {
         "author": "spritekite",
         "text": "山水云也跑路了？之前用过三个月，总烧心，后来换了",
@@ -2321,7 +2341,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/346",
     "createdAt": "2026-10-10T10:56:02Z",
-    "updatedAt": "2026-11-15T10:00:31Z",
+    "updatedAt": "2026-12-02T03:22:43Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2331,9 +2351,14 @@
     ],
     "summary": "【机场】DaWang IDC · 【现状】节点基本全红，个别节点偶尔能用几分钟 · 【不可用】目前已经3天不能用了天 · 【补充】手机版的小火箭好像还能用dawang的节点，电脑clash几乎全节点飘红。",
     "body": "🏷️ **机场名称**：  DaWang IDC\n🔗 **机场网址**：  http://45.43.31.210/\n🔄 **机场状态**：服务暂不可用\n⏳ **已使用时长**：4年\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  基本很稳定，很少不稳但修复得很快\n📊 **机场当前使用体验**：  节点基本全红，个别节点偶尔能用几分钟\n🕐 **异常开始时间**：2026-10-7左右 \n⏱️ **近期不可用情况起止时间**：  没印象\n📅 **1周内的不可用天数**：  目前已经3天不能用了\n📞 **是否能够与机场方取得联系**：能\n💬 **机场方是否有回应**：部分回应\n📝 **机场方给出的原因或说明**：说是可以远程帮我检查，后面不再回复\n📡 **所使用的运营商**：移动\n💻 **所使用的客户端**：  clash、clash verge\n📌 **其他细节补充**：手机版的小火箭好像还能用dawang的节点，电脑clash几乎全节点飘红。",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "FirstMrRight",
+        "text": "dawangidc日常延迟是多少？能否给一张节点的截图？",
+        "createdAt": "2026-12-02T03:22:43Z"
+      },
       {
         "author": "Heqingquan",
         "text": "用不了啊",
@@ -6661,7 +6686,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/270",
     "createdAt": "2026-06-21T16:43:40Z",
-    "updatedAt": "2026-11-17T07:58:47Z",
+    "updatedAt": "2026-12-02T12:11:46Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】一元机场 · 【现状】无法使用 · 【不可用】4天天 - ： 一元机场 ： https://xn--4gq62f52gdss.com/#/login ：7天（如：1年） ：两年（如：1年） 一般 ： 无法使用 ：否 ： 6月17日 4天",
@@ -9045,7 +9070,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/245",
     "createdAt": "2026-05-26T12:16:29Z",
     "updatedAt": "2026-09-03T04:14:19Z",
-    "riskLevel": "high",
+    "riskLevel": "archive",
     "labels": [],
     "summary": "---",
     "body": "---",
@@ -12620,14 +12645,64 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/200",
     "createdAt": "2026-04-08T02:46:17Z",
-    "updatedAt": "2026-11-19T09:38:32Z",
+    "updatedAt": "2026-12-02T13:00:22Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】FAST-LINK · 【不可用】4天天 - ：FAST-LINK ：https://flaff9_cc.fastlink.pro/user## ：服务暂不可用 ：2年 ：1季度 ：否（已经有2天未有人回复） ：03.25.2026-04.08.2026（如08.15-08.29.20",
     "body": "**机场名称**：FAST-LINK\n**机场网址**：https://flaff9_cc.fastlink.pro/user##\n**机场状态**：服务暂不可用\n**已使用时长**：2年\n**近期续费套餐时长**：1季度\n**能否与机场方取的联系**：否（已经有2天未有人回复）\n**不可用情况起止时间**：03.25.2026-04.08.2026（如08.15-08.29.2024）\n**1周内的不可用天数**：4天\n\n我是一个使用Fastlink接近2年的老用户，最近一次的套餐是买的半年套餐。1年前，我觉得机场非常稳定，而且速度很快，我也向我周围的同学推荐，目前至少5个人都是我推荐过来买的fastlink机场，我很感谢他们的信任，我的佣金已经超过20。\n然而，近1个月以来，我们使用FASTLINK机场遇到了很多问题：\n1.在2026年4月7日，机场勉强还能使用，经常爆红；\n2.在2026年4月8日，机场订阅链接已经失效，已经无法进入youtube和github等网站，反复刷新没有用；\n3.找客服退款，解决问题已经有2天没人回复。\n到此为止，从我的判断来看，FAST-LINK机场有很高的跑路风险，大家无须相信所谓的“FastLink将在4月2号晚上11点59分 至 4月9号晚上 11点59分，进行维护”，这是在给他们跑路争取时间，请大家尽快找FAST-LINK客服协商退款，准备买FAST-LINK的同学，大家切勿入坑。\n这是我们的聊天记录：\n\n1.描述问题\n<img width=\"735\" height=\"901\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d42de738-81e4-4914-828d-44bb892fc65c\" />\n\n2.开始扯皮\n\n<img width=\"701\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0e8bab3b-9a4e-44ff-b6be-cbc4cc53590d\" />\n\n3.已经不看消息了，客服装死消失\n\n<img width=\"760\" height=\"934\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/04eb8d32-9ecd-4094-b1c5-7b2841e2ab21\" />\n\n<img width=\"710\" height=\"559\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2d743e0c-6b29-4b10-870a-b06158546c21\" />",
-    "commentCount": 122,
+    "commentCount": 132,
     "reactionCount": 3,
     "latestComments": [
+      {
+        "author": "CuSO4-5H2O-lab",
+        "text": "> 我的fastlink，节点更新失败，空白，提示无法下载配置文件。找客服，两个小时，没回应。续费两年，今天不知怎么突然，没有节点了。\n\n我的客服已经一天都没有回应了，有回应也是机器人，我已经放弃了（悲）",
+        "createdAt": "2026-12-02T13:00:21Z"
+      },
+      {
+        "author": "sfqfirst",
+        "text": "我的fastlink，节点更新失败，空白，提示无法下载配置文件。找客服，两个小时，没回应。续费两年，今天不知怎么突然，没有节点了。",
+        "createdAt": "2026-12-02T11:17:09Z"
+      },
+      {
+        "author": "roettt",
+        "text": "确实跑路了，去年买过一年当备用机场，主机场断线拿来用一下觉得还可以，今年又续费一年，才用了1个多月就没了，那个客服也是弱智，去年11月我根本没用过给我流量全跑光了，找他理论还不服",
+        "createdAt": "2026-12-02T11:12:06Z"
+      },
+      {
+        "author": "CuSO4-5H2O-lab",
+        "text": "> 刚充了钱，才看到，我超威\n\n那很让人伤心了",
+        "createdAt": "2026-12-02T09:07:31Z"
+      },
+      {
+        "author": "jiyull",
+        "text": "刚花钱就这样",
+        "createdAt": "2026-12-02T08:53:01Z"
+      },
+      {
+        "author": "white-kill",
+        "text": "刚充了钱，才看到，我超威",
+        "createdAt": "2026-12-02T08:33:38Z"
+      },
+      {
+        "author": "CuSO4-5H2O-lab",
+        "text": "> 跑路咯，xd，这几天一直显示“无可用节点”，这种连官方群都没有的玩意就不该信的\n\n害，我主要是机场小白，这是我第一次买，看着他开的年限长就买了一个月尝尝咸淡，结果刚用了3天就跑路了。这下长经验了QAQ（不过有一说一我看了好几个都没有官方群，我还是看的GitHub上1.9kstar的2026年机场总结推荐，精挑细选就这样掉进了坑里，我再找找，感谢xd提供的官方群这一特征）",
+        "createdAt": "2026-12-02T08:29:55Z"
+      },
+      {
+        "author": "kuu-an",
+        "text": "跑路咯，xd，这几天一直显示“无可用节点”，这种连官方群都没有的玩意就不该信的",
+        "createdAt": "2026-12-02T08:17:37Z"
+      },
+      {
+        "author": "CuSO4-5H2O-lab",
+        "text": "> <img alt=\"图片\" width=\"657\" height=\"237\" src=\"https://private-user-images.githubusercontent.com/279149661/725488568-a69e3f22-d4a0-47fb-8535-1eced0c31975.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTYxODA1MTEsIm5iZiI6MTc5NjE4MDIxMSwicGF0aCI6Ii8yNzkxNDk2NjEvNzI1NDg4NTY4LWE2OWUzZjIyLWQ0YTAtNDdmYi04NTM1LTFlY2VkMGMzMTk3NS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjAyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIwMlQwMjU2NTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OWViYzFjNzlmZGM3NDBkZTQ1OGU2NDgwOGY5YzE3ZGVlNDdjMGM1YzY2ZDkxNDkyZmNiMGE4ZDFkMGFkYjc1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.w9O-QJu2-FvJFJkIfFGHEd2R2X2Y9suH2tcktlizTO4\">\n> 更新客户端，结果都不用实验。\n我也是这样，客服是机器人，支付宝申诉了告诉我报警才能追回我的20，真让人伤心我超威",
+        "createdAt": "2026-12-02T02:59:39Z"
+      },
+      {
+        "author": "aka-andysman",
+        "text": "<img width=\"657\" height=\"237\" alt=\"图片\" src=\"https://github.com/user-attachments/assets/a69e3f22-d4a0-47fb-8535-1eced0c31975\" />\n\n更新客户端，结果都不用实验。",
+        "createdAt": "2026-12-01T19:09:18Z"
+      },
       {
         "author": "yanhy2000",
         "text": "我研究了一下，在win下使用fl的官方客户端，节点都超时，然后clash开tun并且开个其他家可用的节点再开全局，再去官方客户端那边刷新，就可以看到延迟了，基本上都比较低，我猜测是它有几个ip通道被墙了；之后使用了一段时间，又超时，又得如法炮制一次刷新订阅更新节点，才能继续使用，比较麻烦，用完就放弃了",
@@ -13077,56 +13152,6 @@
         "author": "Boommer-sketch",
         "text": "> <img alt=\"Image\" width=\"392\" height=\"832\" src=\"https://private-user-images.githubusercontent.com/70317209/576459146-3fbe97c3-b5f5-462d-ae5c-dbab26c37907.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4NDQyMjYsIm5iZiI6MTc3NTg0MzkyNiwicGF0aCI6Ii83MDMxNzIwOS81NzY0NTkxNDYtM2ZiZTk3YzMtYjVmNS00NjJkLWFlNWMtZGJhYjI2YzM3OTA3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEwVDE3NTg0NlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBhYTBjY2QzZDFmMWUxYmJkYzJjNDVjMDgyZWU4NGU4OTllZjA4NGE1ZGJlNzdmYzU0YzRiMTM1Y2Y1ZmJmY2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.muhhm2ilzxt7J52KQlzi-sjB2drvun9V6AoQSpA3jIE\">安卓端有人遇到类似问题吗，如何解决？咨询客服无效\n\n我现在是电脑能用，但是手机端一直显示操作失败，和你的情况一样。",
         "createdAt": "2026-04-10T17:59:46Z"
-      },
-      {
-        "author": "Nemo-zxy",
-        "text": "> > <img alt=\"Image\" width=\"392\" height=\"832\" src=\"https://private-user-images.githubusercontent.com/70317209/576459146-3fbe97c3-b5f5-462d-ae5c-dbab26c37907.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4MTI5NTYsIm5iZiI6MTc3NTgxMjY1NiwicGF0aCI6Ii83MDMxNzIwOS81NzY0NTkxNDYtM2ZiZTk3YzMtYjVmNS00NjJkLWFlNWMtZGJhYjI2YzM3OTA3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEwVDA5MTczNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE2OGJmZmRiN2JjZmMwMGNiYjY5MGYxMjY5NzEyNDVhYTg3ZDgzYTI1ZmZlZjRlMGUyMDc0Y2ZjOTliODIwNjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0._YAxXB6t-NnR-WBlaaNWyCprXsdaU6XmZ3VsVOW38-U\">安卓端有人遇到类似问题吗，如何解决？咨询客服无效\n> \n> 第1次登录也是这样 把v2ray都关掉 断开再重新连接网络 重启后 重新登录就好了\n> \n> <img alt=\"Image\" width=\"461\" height=\"805\" src=\"https://private-user-images.githubusercontent.com/211642532/576463865-a2951ede-e822-4e58-b24e-bce2d206ed20.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4MjI1MTQsIm5iZiI6MTc3NTgyMjIxNCwicGF0aCI6Ii8yMTE2NDI1MzIvNTc2NDYzODY1LWEyOTUxZWRlLWU4MjItNGU1OC1iMjRlLWJjZTJkMjA2ZWQyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwNDEwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDQxMFQxMTU2NTRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mMDM1N2NjOGVhYjQ5YjU4MDMzYTIyYmM3Mzk3Yzc4NjBhZmQ4NGYwYjBkYmUzOGM1OGMwY2NiMDY1MTVjZGM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.b0Z2P60REJZeeORJ4wrkJ6tzkqRaDD8U3P0YQk7QxQc\">\n\n我v2ray已经关了，“断开再重新连接网络”指什么？我试了开关飞行模式和重启手机和卸载重装app，还是显示操作失败",
-        "createdAt": "2026-04-10T11:58:26Z"
-      },
-      {
-        "author": "goodluck-2050",
-        "text": "> <img alt=\"Image\" width=\"392\" height=\"832\" src=\"https://private-user-images.githubusercontent.com/70317209/576459146-3fbe97c3-b5f5-462d-ae5c-dbab26c37907.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4MTI5NTYsIm5iZiI6MTc3NTgxMjY1NiwicGF0aCI6Ii83MDMxNzIwOS81NzY0NTkxNDYtM2ZiZTk3YzMtYjVmNS00NjJkLWFlNWMtZGJhYjI2YzM3OTA3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEwVDA5MTczNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWE2OGJmZmRiN2JjZmMwMGNiYjY5MGYxMjY5NzEyNDVhYTg3ZDgzYTI1ZmZlZjRlMGUyMDc0Y2ZjOTliODIwNjkmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0._YAxXB6t-NnR-WBlaaNWyCprXsdaU6XmZ3VsVOW38-U\">安卓端有人遇到类似问题吗，如何解决？咨询客服无效\n\n第1次登录也是这样 把v2ray都关掉 断开再重新连接网络  重启后  重新登录就好了\n\n<img width=\"461\" height=\"805\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a2951ede-e822-4e58-b24e-bce2d206ed20\" />",
-        "createdAt": "2026-04-10T09:19:15Z"
-      },
-      {
-        "author": "Nemo-zxy",
-        "text": "<img width=\"392\" height=\"832\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3fbe97c3-b5f5-462d-ae5c-dbab26c37907\" />安卓端有人遇到类似问题吗，如何解决？咨询客服无效",
-        "createdAt": "2026-04-10T09:09:20Z"
-      },
-      {
-        "author": "lovezi0",
-        "text": "> ios端一直体现格式问题，出不来链接地址。有办法解决么，并且这玩意访问本地的codex和gpt存在问题。\n\n昨天不能加载，今天好像可以了。",
-        "createdAt": "2026-04-10T06:35:09Z"
-      },
-      {
-        "author": "patkemll",
-        "text": "ios端一直体现格式问题，出不来链接地址。有办法解决么，并且这玩意访问本地的codex和gpt存在问题。",
-        "createdAt": "2026-04-10T06:20:45Z"
-      },
-      {
-        "author": "macarthor",
-        "text": "它的win客户端有点奇怪，不挂别的代理比如v2rayn使用其它机场节点，就登录不上。。。好像登录的ip也被gfw了",
-        "createdAt": "2026-04-10T00:20:31Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > > > 私有客户端安全性无法接受，可以理解供应商需要用特殊协议来混淆服务器地址，但是如果没有可信第三方/开源，本质上这个app可以做任何恶意行为，而没有任何人可以审查。如果供应商强制切换私人app，又不提供退款，那和跑路没有区别，建议别碰。\n> > > \n> > > \n> > > 可以做任何恶意行为是指？以及怎么判断出来的？如果你发自内心不信任机场，不信任 iPhone Android Mac 的安全机制以及第三方在线安全分析平台如 virusTotal，那确实没什么办法了。安装一个app，即便没给它任何权限，系统也没越狱没root，它也会趁你睡着的时候偷偷上传你的照片通讯录短信扫描你的文件…，不懂这符不符合科学，但一定很有想象力。\n> > > anyway，害人之心不可有，防人之心不可无。当下可以确认的是，机场推出的客户端没有qx 小火箭等代理工具那么好用，很多功能没有，比如说mitm，策略组也没有…\n> > > 博主个人也是不喜欢这些客户端的，一个机场就要安装一个，得装多少个…\n> > > 另外，4月的拔线还在继续，不知道那些还没有推出客户端以保护最后一点线路的机场还能顶多久，以及拔线会不会持续下去，乃至变本加厉……\n> > > 🙏 love and peace\n> > \n> > \n> > 我没有指控fastlink客户端有恶意行为，而是说私有APP没法避免恶意行为，即使假定 iPhone Android Mac 有操作系统层面的隔离，windows和linux又怎么办呢？\n> > 对我来说，可以随便换机场的信任来自于两点，一个是APP是开源的保证本地无法作恶，一个是TLS保证机场没法明文解析数据包，如果换成私有APP，那本地作恶的可能性就没法保住了，难免会有商家动心。\n> > 另外这个事另外一个抽象的点在于，即便是私有APP，也没法隐藏ip，一抓包就都知道，那还不如换一些更强的加密协议。而且即使需要混淆，也完全可以用非对称加密的形式来实现，APP可以在混淆（不传入明文config）的同时保证开源和功能，这样显然是更健壮的实现方式。\n> > 最后不可抗力因素我都能理解，ipv6、更强的混淆、不提供中转，哪怕降速我都能接受，但破坏协议层的行为，不可避免会导致猜疑链。要是博主有资源，也可以和厂家沟通一下吧，这个可能也是大家都不想看到的局面。\n> \n> 1.关于**系统层面**， **安全与隐私性**（沙盒机制=），以及**将安装包上传至在线安全平台** https://www.virustotal.com/ 进行安全分析：可以**参阅该回复** [#200 (comment)](https://github.com/limbopro/Paolujichang/issues/200#issuecomment-4212349573) ，不再过多讨论；\n> \n> 2.关于你说的抓包，有反制措施；另，一如我之前的回复，机场目前本质上是在**尽最大可能保证线路稳定可用**；不关乎加密协议；我在用的另外个机场仍是使用此前的协议，**只是说只能通过登录app，才能使用**；\n> \n> 3.你说的破坏协议层行为，我并未看到；当前的环境比想象中要恶劣，现在的情况是充满对抗——机场要保护好线路，也充满妥协——用户不能再像以前那种使用各种代理app，也存在安全隐患——专属客户端。\n> \n> 附：**隐私与安全性设置：将你的iPhone/Mac/iPad/Android/Windows 牢牢掌握在自己手里** https://limbopro.com/archives/35181.html **关于使用机场的几个实用性建议** https://limbopro.com/archives/35213.html\n\n**补充一点**：这样的大环境下，用户能做的不多，所以，有时候需要自己想办法去积极应对，**你觉得有安全隐患那就去确认它是不是真的有安全隐患，大胆假设，小心求证**；拿 安装包 上传 virusTotal 平台分析，安装运行的时候看它是不是索要非必要的权限，使用尽可能多的手段方法去分析去判断。\n\n**分享一个小Tip**：用它提供的 iOS客户端（不知道 fastlink 提供的客户端支不支持）共享代理给其他设备使用，整个局域网都可以共享代理，不用再在例如 Windows/Linux/Mac 安装客户端：要知道 iPhone 稳如老狗，这是在这个应对安全隐患过程中的一点小惊喜。如果你没想着去了解，去积极应对，那肯定是不知道的。\n\n这些都是实践获得的，这也是我过去一直以来应对问题的主张。",
-        "createdAt": "2026-04-09T16:33:46Z"
-      },
-      {
-        "author": "limbopro",
-        "text": "> > > 私有客户端安全性无法接受，可以理解供应商需要用特殊协议来混淆服务器地址，但是如果没有可信第三方/开源，本质上这个app可以做任何恶意行为，而没有任何人可以审查。如果供应商强制切换私人app，又不提供退款，那和跑路没有区别，建议别碰。\n> > \n> > \n> > 可以做任何恶意行为是指？以及怎么判断出来的？如果你发自内心不信任机场，不信任 iPhone Android Mac 的安全机制以及第三方在线安全分析平台如 virusTotal，那确实没什么办法了。安装一个app，即便没给它任何权限，系统也没越狱没root，它也会趁你睡着的时候偷偷上传你的照片通讯录短信扫描你的文件…，不懂这符不符合科学，但一定很有想象力。\n> > anyway，害人之心不可有，防人之心不可无。当下可以确认的是，机场推出的客户端没有qx 小火箭等代理工具那么好用，很多功能没有，比如说mitm，策略组也没有…\n> > 博主个人也是不喜欢这些客户端的，一个机场就要安装一个，得装多少个…\n> > 另外，4月的拔线还在继续，不知道那些还没有推出客户端以保护最后一点线路的机场还能顶多久，以及拔线会不会持续下去，乃至变本加厉……\n> > 🙏 love and peace\n> \n> 我没有指控fastlink客户端有恶意行为，而是说私有APP没法避免恶意行为，即使假定 iPhone Android Mac 有操作系统层面的隔离，windows和linux又怎么办呢？\n> \n> 对我来说，可以随便换机场的信任来自于两点，一个是APP是开源的保证本地无法作恶，一个是TLS保证机场没法明文解析数据包，如果换成私有APP，那本地作恶的可能性就没法保住了，难免会有商家动心。\n> \n> 另外这个事另外一个抽象的点在于，即便是私有APP，也没法隐藏ip，一抓包就都知道，那还不如换一些更强的加密协议。而且即使需要混淆，也完全可以用非对称加密的形式来实现，APP可以在混淆（不传入明文config）的同时保证开源和功能，这样显然是更健壮的实现方式。\n> \n> 最后不可抗力因素我都能理解，ipv6、更强的混淆、不提供中转，哪怕降速我都能接受，但破坏协议层的行为，不可避免会导致猜疑链。要是博主有资源，也可以和厂家沟通一下吧，这个可能也是大家都不想看到的局面。\n\n1.关于**系统层面**， **安全与隐私性**（沙盒机制=），以及**将安装包上传至在线安全平台** https://www.virustotal.com/ 进行安全分析：可以**参阅该回复** https://github.com/limbopro/Paolujichang/issues/200#issuecomment-4212349573 ，不再过多讨论；\n\n2.关于你说的抓包，有反制措施；另，一如我之前的回复，机场目前本质上是在**尽最大可能保证线路稳定可用**；不关乎加密协议；我在用的另外个机场仍是使用此前的协议，**只是说只能通过登录app，才能使用**；\n\n3.你说的破坏协议层行为，我并未看到；当前的环境比想象中要恶劣，现在的情况是充满对抗——机场要保护好线路，也充满妥协——用户不能再像以前那种使用各种代理app，也存在安全隐患——专属客户端。\n\n附：**隐私与安全性设置：将你的iPhone/Mac/iPad/Android/Windows 牢牢掌握在自己手里** https://limbopro.com/archives/35181.html    \n**关于使用机场的几个实用性建议** https://limbopro.com/archives/35213.html",
-        "createdAt": "2026-04-09T16:10:41Z"
-      },
-      {
-        "author": "AmoseKang",
-        "text": "> > 私有客户端安全性无法接受，可以理解供应商需要用特殊协议来混淆服务器地址，但是如果没有可信第三方/开源，本质上这个app可以做任何恶意行为，而没有任何人可以审查。如果供应商强制切换私人app，又不提供退款，那和跑路没有区别，建议别碰。\n> \n> 可以做任何恶意行为是指？以及怎么判断出来的？如果你发自内心不信任机场，不信任 iPhone Android Mac 的安全机制以及第三方在线安全分析平台如 virusTotal，那确实没什么办法了。安装一个app，即便没给它任何权限，系统也没越狱没root，它也会趁你睡着的时候偷偷上传你的照片通讯录短信扫描你的文件…，不懂这符不符合科学，但一定很有想象力。\n> \n> anyway，害人之心不可有，防人之心不可无。当下可以确认的是，机场推出的客户端没有qx 小火箭等代理工具那么好用，很多功能没有，比如说mitm，策略组也没有…\n> \n> 博主个人也是不喜欢这些客户端的，一个机场就要安装一个，得装多少个…\n> \n> 另外，4月的拔线还在继续，不知道那些还没有推出客户端以保护最后一点线路的机场还能顶多久，以及拔线会不会持续下去，乃至变本加厉……\n> \n> 🙏 love and peace\n\n我没有指控fastlink客户端有恶意行为，而是说私有APP没法避免恶意行为，即使假定 iPhone Android Mac 有操作系统层面的隔离，windows和linux又怎么办呢？\n\n对我来说，可以随便换机场的信任来自于两点，一个是APP是开源的保证本地无法作恶，一个是TLS保证机场没法明文解析数据包，如果换成私有APP，那本地作恶的可能性就没法保住了，难免会有商家动心。\n\n另外这个事另外一个抽象的点在于，即便是私有APP，也没法隐藏ip，一抓包就都知道，那还不如换一些更强的加密协议。而且即使需要混淆，也完全可以用非对称加密的形式来实现，APP可以在混淆（不传入明文config）的同时保证开源和功能，这样显然是更健壮的实现方式。\n\n最后不可抗力因素我都能理解，ipv6、更强的混淆、不提供中转，哪怕降速我都能接受，但破坏协议层的行为，不可避免会导致猜疑链。要是博主有资源，也可以和厂家沟通一下吧，这个可能也是大家都不想看到的局面。",
-        "createdAt": "2026-04-09T15:18:33Z"
-      },
-      {
-        "author": "MarioTzz",
-        "text": "> > 私有客户端安全性无法接受，可以理解供应商需要用特殊协议来混淆服务器地址，但是如果没有可信第三方/开源，本质上这个app可以做任何恶意行为，而没有任何人可以审查。如果供应商强制切换私人app，又不提供退款，那和跑路没有区别，建议别碰。\n> \n> 可以做任何恶意行为是指？以及怎么判断出来的？如果你发自内心不信任机场，不信任 iPhone Android Mac 的安全机制以及第三方在线安全分析平台如 virusTotal，那确实没什么办法了。安装一个app，即便没给它任何权限，系统也没越狱没root，它也会趁你睡着的时候偷偷上传你的照片通讯录短信扫描你的文件…，不懂这符不符合科学，但一定很有想象力。\n> \n> anyway，害人之心不可有，防人之心不可无。当下可以确认的是，机场推出的客户端没有qx 小火箭等代理工具那么好用，很多功能没有，比如说mitm，策略组也没有…\n> \n> 博主个人也是不喜欢这些客户端的，一个机场就要安装一个，得装多少个…\n> \n> 另外，4月的拔线还在继续，不知道那些还没有推出客户端以保护最后一点线路的机场还能顶多久，以及拔线会不会持续下去，乃至变本加厉……\n> \n> 🙏 love and peace\n\n目前mac端可以正常使用了，但是他那个ios端，很难评，到现在还没把我的节点导入进去，看看今天过后能不能维护好，我还有大半年呢😅",
-        "createdAt": "2026-04-09T15:02:09Z"
       }
     ]
   },
@@ -18886,14 +18911,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/148",
     "createdAt": "2025-12-05T13:10:05Z",
-    "updatedAt": "2026-10-31T09:13:24Z",
+    "updatedAt": "2026-12-02T15:29:14Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】Gatern · 【不可用】1天 - ：Gatern ：https://shuttle.gt-all.com/ ：服务暂不可用 ：1年 ：如月 ：否 ：12.05.2025 ：1 ：无",
     "body": "**机场名称**：Gatern\n**机场网址**：https://shuttle.gt-all.com/\n**机场状态**：服务暂不可用\n**已使用时长**：1年\n**近期续费套餐时长**：如月\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：12.05.2025\n**1周内的不可用天数**：1\n\n**其他补充**：无",
-    "commentCount": 4,
+    "commentCount": 5,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "ryanlee789",
+        "text": "我刚买来速度比瓦工稳呢\n与楼上这些反差有点大呢",
+        "createdAt": "2026-12-02T15:29:14Z"
+      },
       {
         "author": "ZIHGY001",
         "text": "换完gatern更不稳定了，买了三年冤大头了",
@@ -22242,14 +22272,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/95",
     "createdAt": "2025-06-20T11:41:37Z",
-    "updatedAt": "2026-08-05T07:58:14Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-12-02T01:23:18Z",
+    "riskLevel": "high",
     "labels": [],
     "summary": "【机场】河对岸云服务 · 【不可用】大多数时间不能连接，但是有时能连上天 - ：河对岸云服务 ：https://www.heduian.cn ：超过一个礼拜无人回复 ：超过一年 ：年 ：否 ：6/14/2025到现在 ：大多数时间不能连接，但是有时能连上 ：网络差不多有两个礼拜有问题，但是我上个礼拜才去找客服， 工单",
     "body": "**机场名称**：河对岸云服务\n**机场网址**：https://www.heduian.cn\n**机场状态**：超过一个礼拜无人回复\n**已使用时长**：超过一年\n**近期续费套餐时长**：年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：6/14/2025到现在\n**1周内的不可用天数**：大多数时间不能连接，但是有时能连上\n\n**其他补充**：网络差不多有两个礼拜有问题，但是我上个礼拜才去找客服，\n\n<img width=\"1266\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/1cd15f4c-578e-4992-95fb-6321fb3d7ad4\" />\n\n<img width=\"1269\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/dcccde56-44b7-4183-8016-ddea2a1763a4\" />\n\n工单和在线客服都没有回复",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "0175angela",
+        "text": "好像是他们家改版了，恢复了",
+        "createdAt": "2026-12-02T01:23:18Z"
+      },
       {
         "author": "xiaokwai",
         "text": "工单无人回复，我由于是以前的老用户，充值了两年的套餐，客服联系上了，说早给我退了，实际没退款给我，现在装死不回复了。",

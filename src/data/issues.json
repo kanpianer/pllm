@@ -1,11 +1,51 @@
 [
   {
+    "id": 418,
+    "title": "[机场跑路/风险反馈]：天行DPN 疑似跑路",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/418",
+    "createdAt": "2026-12-06T02:02:28Z",
+    "updatedAt": "2026-12-06T02:04:41Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】天行DPN · 【现状】不能使用 · 【不可用】7天 · 【补充】官方的telegram已经消失了  但是网站还在 且可以充值 - 🏷️ ： 天行DPN 🔗 ： https://wt6xb.buzz/ 🔄 ： 服务暂不可用 ⏳ ：1年 💰 ：永久套餐 （定额的） 📖 ： 可以 📊 ： 不能使用 🕐 ：2026-11-01 20:00左右 ⏱️ ： 已有一个",
+    "body": "🏷️ **机场名称**：  天行DPN  \n🔗 **机场网址**：  https://wt6xb.buzz/  \n🔄 **机场状态**：  服务暂不可用  \n⏳ **已使用时长**：1年  \n💰 **近期续费套餐时长**：永久套餐  （定额的）  \n📖 **机场此前使用体验**：  可以\n📊 **机场当前使用体验**： 不能使用 \n🕐 **异常开始时间**：2026-11-01 20:00左右  \n⏱️ **近期不可用情况起止时间**：  已有一个多月\n📅 **1周内的不可用天数**：7  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无    \n📡 **所使用的运营商**：其他    \n💻 **所使用的客户端**：  Flclash  \n📌 **其他细节补充**：官方的telegram已经消失了  但是网站还在 且可以充值\nhttps://txdpn.top/这个是他的永久网站",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
+    "id": 417,
+    "title": "[机场跑路/风险反馈]：iNetS",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/417",
+    "createdAt": "2026-12-05T14:14:59Z",
+    "updatedAt": "2026-12-06T02:48:47Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】iNetS - 🏷️ ： iNetS 🔗 ： https://inets.io/ 🔄 ：服务暂不可用 ⏳ ：半年 💰 ：一个月 📖 ： 直连机场，之前一直稳，速度快，长期作为备用机场使用 🕐 ：26 年 12 月 5 日中午 12 点左右 ⏱️",
+    "body": "🏷️ **机场名称**：  iNetS\n🔗 **机场网址**：  https://inets.io/\n🔄 **机场状态**：服务暂不可用\n⏳ **已使用时长**：半年\n💰 **近期续费套餐时长**：一个月\n📖 **机场此前使用体验**：  直连机场，之前一直稳，速度快，长期作为备用机场使用\n🕐 **异常开始时间**：26 年 12 月 5 日中午 12 点左右\n⏱️ **近期不可用情况起止时间**：  面板和节点全部挂掉，镜像站也挂了\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：不确定 \n📝 **机场方给出的原因或说明**：否\n📡 **所使用的运营商**：移动/联通\n💻 **所使用的客户端**：  Clash verge rev、flclash\n\n<img width=\"3018\" height=\"1674\" alt=\"image\" src=\"https://github.com/user-attachments/assets/33acaae4-d73d-4293-a11a-4f10fb8df90b\" />\n\n<img width=\"3010\" height=\"1666\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a1059144-50bc-4573-9185-f7cc131ce159\" />\n\n外站多人反馈失联。官方tg群已解散",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 416,
     "title": "[机场跑路/风险反馈]：Tspeedcat",
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/416",
     "createdAt": "2026-12-04T09:34:04Z",
-    "updatedAt": "2026-12-04T10:46:28Z",
+    "updatedAt": "2026-12-06T00:15:19Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -15,9 +55,29 @@
     ],
     "summary": "【机场】Tspeedcat · 【现状】十天前开始无法更新，网址一直处于维护状态 · 【不可用】7天 - Tspeedcat 不知道咋了 🏷️ ： Tspeedcat 🔗 ： tspeedcat.top 🔄 ：服务暂不可用 ⏳ ：几个月 💰 ：1年 📖 ：还行 📊 ： 十天前开始无法更新，网址一直处于维护状态 🕐 ：2026-11",
     "body": "Tspeedcat 不知道咋了\n\n🏷️ **机场名称**：  Tspeedcat\n\n🔗 **机场网址**：  tspeedcat.top\n\n🔄 **机场状态**：服务暂不可用  \n\n⏳ **已使用时长**：几个月\n\n💰 **近期续费套餐时长**：1年 \n\n📖 **机场此前使用体验**：还行  \n\n📊 **机场当前使用体验**：  十天前开始无法更新，网址一直处于维护状态\n\n🕐 **异常开始时间**：2026-11-24 左右\n\n⏱️ **近期不可用情况起止时间**：10天  \n\n📅 **1周内的不可用天数**：  7\n\n📞 **是否能够与机场方取得联系**：否\n\n💬 **机场方是否有回应**：网址一直是我们正在进行网站维护，暂时无法提供正常服务。感谢你的耐心与理解。找不到联系方式",
-    "commentCount": 1,
+    "commentCount": 5,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "FLYR1chard",
+        "text": "已死。开香槟了。",
+        "createdAt": "2026-12-06T00:15:19Z"
+      },
+      {
+        "author": "Promise-zhang",
+        "text": "现在这情况是应该是跑路了呗😓",
+        "createdAt": "2026-12-05T17:16:50Z"
+      },
+      {
+        "author": "LMingAn",
+        "text": "这个机场由风花雪月acg进行推广的，该网站维护后这个机场也同时进行维护，2026.12.5 20点查看域名已经没了，但是风花雪月acg还在显示维护，可能后续会更换新域名，可能也和这个机场一起跑路了",
+        "createdAt": "2026-12-05T14:26:57Z"
+      },
+      {
+        "author": "jingqilen",
+        "text": "12月5号18点查看，我这边显示这个的域名已经没了",
+        "createdAt": "2026-12-05T10:47:12Z"
+      },
       {
         "author": "reader503181984",
         "text": "这是我收藏的那个网站的主页链接，一直处于维护状态，早就超过2天了\nhttps://www.tspeedcat.top/#/dashboard",
@@ -108,7 +168,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/410",
     "createdAt": "2026-11-30T07:51:08Z",
-    "updatedAt": "2026-12-02T07:11:38Z",
+    "updatedAt": "2026-12-06T05:57:00Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -149,7 +209,7 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/409",
     "createdAt": "2026-11-29T00:55:55Z",
-    "updatedAt": "2026-12-04T06:14:12Z",
+    "updatedAt": "2026-12-06T01:49:00Z",
     "riskLevel": "archive",
     "labels": [
       {
@@ -159,9 +219,14 @@
     ],
     "summary": "【机场】魔法喵 · 【现状】无法使用 · 【不可用】4天 - 🏷️ ： 魔法喵 🔗 ： mofacga.com 🔄 ：服务暂不可用 ⏳ ： 2个月 💰 ： 1月 📖 ： 经常节点全红,连接失败 📊 ： 无法使用 🕐 ：2026-11-26 12:00左右后就无法使用了 ⏱️ ： 4天 \ud83d",
     "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  mofacga.com\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**： 2个月 \n💰 **近期续费套餐时长**： 1月\n📖 **机场此前使用体验**：  经常节点全红,连接失败\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-11-26 12:00左右后就无法使用了 \n⏱️ **近期不可用情况起止时间**：  4天\n📅 **1周内的不可用天数**：  4\n📞 **是否能够与机场方取得联系**：不确定\n📝 **机场方给出的原因或说明**：说是网站维护中,两天前就是维护中界面  \n💻 **所使用的客户端**：  FlClash",
-    "commentCount": 16,
+    "commentCount": 17,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "yokoeson",
+        "text": "官网修复了，节点种类也恢复了，完结。话说为什么给了我30天的补偿",
+        "createdAt": "2026-12-06T01:49:00Z"
+      },
       {
         "author": "yokoeson",
         "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n我也是，重置时间也跟着改了",
@@ -811,7 +876,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/394",
     "createdAt": "2026-11-19T20:55:36Z",
-    "updatedAt": "2026-11-25T10:03:33Z",
+    "updatedAt": "2026-12-05T14:12:10Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -821,14 +886,9 @@
     ],
     "summary": "【机场】LinkCube · 【现状】非常垃圾 · 【不可用】2天 - 🏷️ ： LinkCube 🔗 ： https://www.linkcube.org/ 🔄 ：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。 📖 ： 非常垃圾 📊 ： 非常垃圾 ⏱️ ： 1 📅 ： 2 💻 ：",
     "body": "🏷️ **机场名称**：  LinkCube\n🔗 **机场网址**：  https://www.linkcube.org/\n🔄 **机场状态**：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。\n📖 **机场此前使用体验**：  非常垃圾\n📊 **机场当前使用体验**：  非常垃圾\n⏱️ **近期不可用情况起止时间**：  1\n📅 **1周内的不可用天数**：  2\n💻 **所使用的客户端**：clash",
-    "commentCount": 4,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
-      {
-        "author": "zxj2970187309",
-        "text": "用的好好的啊",
-        "createdAt": "2026-11-25T02:57:09Z"
-      },
       {
         "author": "Mghaoge",
         "text": "嗯，有没有已经连续72个小时无法正常使用了？好巧不巧，这家机场我上个月套餐刚结束的，现在已经不用了。",
@@ -2752,7 +2812,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/336",
     "createdAt": "2026-09-24T02:01:58Z",
-    "updatedAt": "2026-10-28T06:28:52Z",
+    "updatedAt": "2026-12-05T12:37:14Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2762,9 +2822,14 @@
     ],
     "summary": "【机场】FlyingBird飞鸟 · 【现状】无法使用，官网也无法登录 · 【不可用】全部天 - 🏷️ ： FlyingBird飞鸟 🔗 ： https://w01.fbwebd07.cc/ 🔄 ：服务暂不可用（官网维护中） ⏳ ：2年 💰 ：半年 📖 ： 时常需要更新节点，一周有半天左右不可用 📊 ： 无法使用，官网也无法",
     "body": "🏷️ **机场名称**：  FlyingBird飞鸟\n🔗 **机场网址**：  https://w01.fbwebd07.cc/\n🔄 **机场状态**：服务暂不可用（官网维护中）  \n⏳ **已使用时长**：2年\n💰 **近期续费套餐时长**：半年\n📖 **机场此前使用体验**：  时常需要更新节点，一周有半天左右不可用\n📊 **机场当前使用体验**：  无法使用，官网也无法登录\n🕐 **异常开始时间**： 2026/9/23\n⏱️ **近期不可用情况起止时间**：  2天\n📅 **1周内的不可用天数**：  全部\n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：不确定  \n📝 **机场方给出的原因或说明**：维护\n📡 **所使用的运营商**：不确定\n💻 **所使用的客户端**：  飞鸟自己的客户端",
-    "commentCount": 20,
+    "commentCount": 21,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "LuoXiaoQiua",
+        "text": "稳定性还是不如前半年，最近老10~20分钟左右的断连时间。",
+        "createdAt": "2026-12-05T12:37:13Z"
+      },
       {
         "author": "MayChan2005",
         "text": "今天发布了新的客户端，但断连问题更严重了。以前起码好几个小时断几个小时、还是能趁好用的时候用的，现在直接几分钟、几十秒地正常-断连-正常地切换，非常折腾人完全没法正常用……。",
@@ -3591,7 +3656,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/322",
     "createdAt": "2026-09-05T13:28:05Z",
     "updatedAt": "2026-09-06T13:39:21Z",
-    "riskLevel": "warning",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -19059,14 +19124,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/148",
     "createdAt": "2025-12-05T13:10:05Z",
-    "updatedAt": "2026-12-04T14:31:11Z",
+    "updatedAt": "2026-12-06T03:38:35Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】Gatern · 【不可用】1天 - ：Gatern ：https://shuttle.gt-all.com/ ：服务暂不可用 ：1年 ：如月 ：否 ：12.05.2025 ：1 ：无",
     "body": "**机场名称**：Gatern\n**机场网址**：https://shuttle.gt-all.com/\n**机场状态**：服务暂不可用\n**已使用时长**：1年\n**近期续费套餐时长**：如月\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：12.05.2025\n**1周内的不可用天数**：1\n\n**其他补充**：无",
-    "commentCount": 7,
+    "commentCount": 8,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "leric",
+        "text": "刚花了25，完全没法用，所有节点超时",
+        "createdAt": "2026-12-06T03:38:35Z"
+      },
       {
         "author": "Breexs",
         "text": "我26年11月买的，节点质量差的离谱，半数用不了，个别能用的速度只有2mbps，刷个网页都困难。几十块钱白瞎\n<img width=\"1880\" height=\"1402\" alt=\"22-15-47\" src=\"https://github.com/user-attachments/assets/52f9dedb-72f3-4151-b246-79670bdaefa2\" />",

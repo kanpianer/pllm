@@ -1,5 +1,25 @@
 [
   {
+    "id": 419,
+    "title": "[机场跑路/风险反馈]：速蜂swift-bee机场疑似跑路",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/419",
+    "createdAt": "2026-12-07T15:23:27Z",
+    "updatedAt": "2026-12-07T15:23:27Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】速蜂swift-bee · 【现状】没有站点，已经无法使用 · 【不可用】7天天 · 【补充】2026.9月开始原本7-8个节点就缩减剩下香港和日本两个节点，在11月期间有多次用WiFi节点就全部失效用数据流量就可以保持使用在官方提交工单半个多月都无人处理，工单自动关闭，2026.11.29号所有节点都无法使用，官方网站显示网站暂时维护，30号显示无法访问此页面，直到今天2026.12.7还是无法使用，且官方网站还是无法打开",
+    "body": "🏷️ **机场名称**：  速蜂swift-bee\n🔗 **机场网址**：  https://[www.swift-bee.top](https://www.swift-bee.top/)/\n🔄 **机场状态**：无法使用，全部节点失效  \n⏳ **已使用时长**：4个月\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  站点很多，速度很快\n📊 **机场当前使用体验**：  没有站点，已经无法使用\n🕐 **异常开始时间**：2026.9月\n⏱️ **近期不可用情况起止时间**：  2026.11.29-2026.12.7\n📅 **1周内的不可用天数**：  7天\n📞 **是否能够与机场方取得联系**：不确定 \n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：官方网站显示暂时维护\n💻 **所使用的客户端**：  安卓和windows\n📌 **其他细节补充**：2026.9月开始原本7-8个节点就缩减剩下香港和日本两个节点，在11月期间有多次用WiFi节点就全部失效用数据流量就可以保持使用在官方提交工单半个多月都无人处理，工单自动关闭，2026.11.29号所有节点都无法使用，官方网站显示网站暂时维护，30号显示无法访问此页面，直到今天2026.12.7还是无法使用，且官方网站还是无法打开",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 418,
     "title": "[机场跑路/风险反馈]：天行DPN 疑似跑路",
     "state": "OPEN",
@@ -1231,7 +1251,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/379",
     "createdAt": "2026-11-05T07:33:48Z",
-    "updatedAt": "2026-11-05T07:42:52Z",
+    "updatedAt": "2026-12-08T05:27:18Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1241,9 +1261,15 @@
     ],
     "summary": "【机场】ColaCloud／可乐云在线（ColaCloudNet） - ：ColaCloud／可乐云在线（ColaCloudNet） ：https://colacloud.online/ ：持续数日几乎无法使用，疑似跑路，待核实。 ：3 年。 ：58元／150GB，不限时按量流量包，非月付或年付。 ：每年续费一",
     "body": "**机场名称**：ColaCloud／可乐云在线（ColaCloudNet）\n**机场网址**：https://colacloud.online/\n**机场状态**：持续数日几乎无法使用，疑似跑路，待核实。\n**已使用时长**：3 年。\n**套餐**：58元／150GB，不限时按量流量包，非月付或年付。\n**购买或续费日期**：每年续费一次。\n\n长期可用性很差，个人体感一个月只有某几天的某几个小时能正常使用，严重影响体验。此为个人体验，并非连续监测统计。\n\n配置／订阅频繁更新，但配置中的全部节点仍显示 timeout／超时，网页打不开。近期已经持续好几天，几乎无法使用。\n\n**异常开始时间**：具体日期待补充，近期持续数日。\n**目前是否恢复**：截至2026年11月5日反馈时尚未恢复。\n**1周内不可用天数**：多日，暂无精确逐日记录。\n**是否联系过机场方及回应情况**：待补充，暂不认定客服失联。\n**所使用的运营商**：待补充。\n**所使用的客户端**：待补充。\n\n用户中心：https://colacloud.online/user/index.html#/order\n\n目前明确的现象是全部节点超时、网页打不开，以及配置频繁更新仍不可用。尚无跨设备、跨运营商对照测试，暂不能确认具体故障原因。\n\n“疑似跑路”是基于长期不可用产生的个人担忧，并非已确认停运。希望其他用户补充近期使用情况，也欢迎机场方面说明原因和恢复进展。",
-    "commentCount": 0,
+    "commentCount": 1,
     "reactionCount": 0,
-    "latestComments": []
+    "latestComments": [
+      {
+        "author": "IceFRain",
+        "text": "现在基本只有官方客户端可用，订阅给的节点基本不可用，之前一直用的挺稳的充了年费，可惜了",
+        "createdAt": "2026-12-08T05:27:18Z"
+      }
+    ]
   },
   {
     "id": 378,
@@ -1917,7 +1943,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/354",
     "createdAt": "2026-10-17T12:47:56Z",
-    "updatedAt": "2026-12-05T02:01:05Z",
+    "updatedAt": "2026-12-08T02:34:47Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2812,7 +2838,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/336",
     "createdAt": "2026-09-24T02:01:58Z",
-    "updatedAt": "2026-12-05T12:37:14Z",
+    "updatedAt": "2026-12-08T03:38:48Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2822,9 +2848,14 @@
     ],
     "summary": "【机场】FlyingBird飞鸟 · 【现状】无法使用，官网也无法登录 · 【不可用】全部天 - 🏷️ ： FlyingBird飞鸟 🔗 ： https://w01.fbwebd07.cc/ 🔄 ：服务暂不可用（官网维护中） ⏳ ：2年 💰 ：半年 📖 ： 时常需要更新节点，一周有半天左右不可用 📊 ： 无法使用，官网也无法",
     "body": "🏷️ **机场名称**：  FlyingBird飞鸟\n🔗 **机场网址**：  https://w01.fbwebd07.cc/\n🔄 **机场状态**：服务暂不可用（官网维护中）  \n⏳ **已使用时长**：2年\n💰 **近期续费套餐时长**：半年\n📖 **机场此前使用体验**：  时常需要更新节点，一周有半天左右不可用\n📊 **机场当前使用体验**：  无法使用，官网也无法登录\n🕐 **异常开始时间**： 2026/9/23\n⏱️ **近期不可用情况起止时间**：  2天\n📅 **1周内的不可用天数**：  全部\n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：不确定  \n📝 **机场方给出的原因或说明**：维护\n📡 **所使用的运营商**：不确定\n💻 **所使用的客户端**：  飞鸟自己的客户端",
-    "commentCount": 21,
+    "commentCount": 22,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Rongmoka",
+        "text": "今天打开的时候没有任何节点列表，刷新无用，退出重进大概5分钟之后才登陆成功，登录成功之后出现列表了",
+        "createdAt": "2026-12-08T03:38:48Z"
+      },
       {
         "author": "LuoXiaoQiua",
         "text": "稳定性还是不如前半年，最近老10~20分钟左右的断连时间。",
@@ -3395,7 +3426,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/328",
     "createdAt": "2026-09-08T03:08:39Z",
-    "updatedAt": "2026-09-16T08:59:35Z",
+    "updatedAt": "2026-12-08T01:27:18Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -3405,9 +3436,14 @@
     ],
     "summary": "【机场】聚盟云 · 【现状】无法使用 · 【不可用】完全不可用天 - 🏷️ ： 聚盟云 🔗 ： https://jujiasu.com/ ⏳ ：6个月 💰 ：1年 📖 ： 佳 📊 ： 无法使用 🕐 ：2026.8.30 ⏱️ ： 2026.8.30至今 📅 ： 完全不可用 🔄 ：否 📞 ：否",
     "body": "🏷️ **机场名称**：  聚盟云\n🔗 **机场网址**：  https://jujiasu.com/\n⏳ **已使用时长**：6个月\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  佳\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026.8.30\n⏱️ **近期不可用情况起止时间**：  2026.8.30至今\n📅 **1周内的不可用天数**：  完全不可用\n🔄 **目前是否已经恢复**：否\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：否\n📝 **机场方给出的原因或说明**：否  \n💻 **所使用的客户端**：  聚盟云",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "weisuyun666-debug",
+        "text": "QAQ",
+        "createdAt": "2026-12-08T01:27:18Z"
+      },
       {
         "author": "limbopro",
         "text": "没听说过…\n\n另外，所有机场均不建议年付。月付，季付即可，最多半年付。一定要视自身风险承受能力而定。",
@@ -6129,14 +6165,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/289",
     "createdAt": "2026-07-13T06:03:03Z",
-    "updatedAt": "2026-09-15T15:30:11Z",
+    "updatedAt": "2026-12-08T01:51:48Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】千速云 · 【现状】几乎一半节点断联，速度有点差 · 【不可用】无天 · 【补充】工单无法提交，节点一半超时 - ： 千速云 ： https://user1.1000ws.best ：一周 ：1 个月 几乎无节点断联，速度很好 ： 几乎一半节点断联，速度有点差 ：否，无法提交工单 ： 7月13日早一直到现在 ： 无 ： 联通，移动 ： clash ve",
     "body": "**机场名称**：  千速云\n**机场网址**：  https://user1.1000ws.best\n**已使用时长**：一周\n**近期续费套餐时长**：1 个月\n**机场此前使用体验：**   几乎无节点断联，速度很好\n**机场当前使用体验**：  几乎一半节点断联，速度有点差\n**机场当前能否与机场方取的联系**：否，无法提交工单\n**近期不可用情况起止时间**：  7月13日早一直到现在\n**1周内的不可用天数**：  无\n**所使用的运营商**：  联通，移动\n**所使用的客户端**：   clash verge rev\n**其他细节补充**：  工单无法提交，节点一半超时",
-    "commentCount": 3,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "gggyand",
+        "text": "能用  但是官网上不去",
+        "createdAt": "2026-12-08T01:51:48Z"
+      },
       {
         "author": "gggyand",
         "text": "扑街了，可用节点今天归零了",
@@ -6894,14 +6935,29 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/270",
     "createdAt": "2026-06-21T16:43:40Z",
-    "updatedAt": "2026-12-07T06:10:40Z",
+    "updatedAt": "2026-12-08T10:51:04Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】一元机场 · 【现状】无法使用 · 【不可用】4天天 - ： 一元机场 ： https://xn--4gq62f52gdss.com/#/login ：7天（如：1年） ：两年（如：1年） 一般 ： 无法使用 ：否 ： 6月17日 4天",
     "body": "**机场名称**：  一元机场\n**机场网址**：  https://xn--4gq62f52gdss.com/#/login\n**已使用时长**：7天（如：1年）  \n**近期续费套餐时长**：两年（如：1年）  \n**机场此前使用体验：**   一般\n**机场当前使用体验**：  无法使用\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  6月17日\n**1周内的不可用天数** 4天",
-    "commentCount": 56,
+    "commentCount": 59,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "haoshengli7758521-hue",
+        "text": "一元机场.asia买的是一整年的，昨天和今天都无法正常使用了，是跑路了吗？",
+        "createdAt": "2026-12-08T10:51:04Z"
+      },
+      {
+        "author": "SenyFish",
+        "text": "> > 已经跑路了，群都没了\n> \n> 我看网站还能上，一元机场.asia, 截止到我给你评论，还能用\n> \n> <img width=\"1151\" height=\"195\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10d5f2a1-874f-4cf4-b9bb-574e347adff9\" />\n\n使用到一定量，它会把你的账号给封禁",
+        "createdAt": "2026-12-08T08:15:30Z"
+      },
+      {
+        "author": "PiPi-happy",
+        "text": "俗话说便宜没好货",
+        "createdAt": "2026-12-08T03:29:22Z"
+      },
       {
         "author": "yu1ec",
         "text": "> 已经跑路了，群都没了\n\n我看网站还能上，一元机场.asia, 截止到我给你评论，还能用\n\n<img width=\"1151\" height=\"195\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10d5f2a1-874f-4cf4-b9bb-574e347adff9\" />",
@@ -10964,14 +11020,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/230",
     "createdAt": "2026-04-30T16:54:55Z",
-    "updatedAt": "2026-11-22T10:52:47Z",
+    "updatedAt": "2026-12-08T02:47:35Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】cyberguard - ：cyberguard ：cyberguard.best ：仅直连节点可用 ：半年 ：一个月 ：否 目前网址上的月付轻量套餐已经消失（本人与4.28续费月付轻量套餐，4.29晚发现中转节点不可用后登录官网发现此现象）； 提交工单已经失效（显",
     "body": "**机场名称**：cyberguard\n**机场网址**：cyberguard.best\n**机场状态**：仅直连节点可用\n**已使用时长**：半年\n**近期续费套餐时长**：一个月\n**能否与机场方取的联系**：否\n\n目前网址上的月付轻量套餐已经消失（本人与4.28续费月付轻量套餐，4.29晚发现中转节点不可用后登录官网发现此现象）；\n提交工单已经失效（显示超时并且提交失败）；\ntg频道禁言（最近一次官方发言为2025.12.19）；",
-    "commentCount": 17,
+    "commentCount": 18,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "riffraffs",
+        "text": "我观察这个机场快一年了，期间使用其他机场，这个做备份。\n基本就是工单无人回，节点可能偶尔回光返照一段时间，但是高峰速度慢，然后就是长时间大批量节点的timeout，避雷吧！",
+        "createdAt": "2026-12-08T02:47:35Z"
+      },
       {
         "author": "Ethan-ZZL",
         "text": "相较于之前确实垃圾了，好多节点都Time out并且持续时间长；现在勉强能用但是经常会断连",
@@ -12858,14 +12919,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/200",
     "createdAt": "2026-04-08T02:46:17Z",
-    "updatedAt": "2026-12-04T12:12:21Z",
+    "updatedAt": "2026-12-08T05:48:17Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】FAST-LINK · 【不可用】4天天 - ：FAST-LINK ：https://flaff9_cc.fastlink.pro/user## ：服务暂不可用 ：2年 ：1季度 ：否（已经有2天未有人回复） ：03.25.2026-04.08.2026（如08.15-08.29.20",
     "body": "**机场名称**：FAST-LINK\n**机场网址**：https://flaff9_cc.fastlink.pro/user##\n**机场状态**：服务暂不可用\n**已使用时长**：2年\n**近期续费套餐时长**：1季度\n**能否与机场方取的联系**：否（已经有2天未有人回复）\n**不可用情况起止时间**：03.25.2026-04.08.2026（如08.15-08.29.2024）\n**1周内的不可用天数**：4天\n\n我是一个使用Fastlink接近2年的老用户，最近一次的套餐是买的半年套餐。1年前，我觉得机场非常稳定，而且速度很快，我也向我周围的同学推荐，目前至少5个人都是我推荐过来买的fastlink机场，我很感谢他们的信任，我的佣金已经超过20。\n然而，近1个月以来，我们使用FASTLINK机场遇到了很多问题：\n1.在2026年4月7日，机场勉强还能使用，经常爆红；\n2.在2026年4月8日，机场订阅链接已经失效，已经无法进入youtube和github等网站，反复刷新没有用；\n3.找客服退款，解决问题已经有2天没人回复。\n到此为止，从我的判断来看，FAST-LINK机场有很高的跑路风险，大家无须相信所谓的“FastLink将在4月2号晚上11点59分 至 4月9号晚上 11点59分，进行维护”，这是在给他们跑路争取时间，请大家尽快找FAST-LINK客服协商退款，准备买FAST-LINK的同学，大家切勿入坑。\n这是我们的聊天记录：\n\n1.描述问题\n<img width=\"735\" height=\"901\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d42de738-81e4-4914-828d-44bb892fc65c\" />\n\n2.开始扯皮\n\n<img width=\"701\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0e8bab3b-9a4e-44ff-b6be-cbc4cc53590d\" />\n\n3.已经不看消息了，客服装死消失\n\n<img width=\"760\" height=\"934\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/04eb8d32-9ecd-4094-b1c5-7b2841e2ab21\" />\n\n<img width=\"710\" height=\"559\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2d743e0c-6b29-4b10-870a-b06158546c21\" />",
-    "commentCount": 136,
+    "commentCount": 137,
     "reactionCount": 3,
     "latestComments": [
+      {
+        "author": "sfqfirst",
+        "text": "最近Fastlink节点，已恢复",
+        "createdAt": "2026-12-08T05:48:16Z"
+      },
       {
         "author": "zolicat",
         "text": "网页500，客户端无法登陆\n\n20分钟后已恢复",
@@ -13360,11 +13426,6 @@
         "author": "Nemo-zxy",
         "text": "> <img alt=\"Image\" width=\"392\" height=\"832\" src=\"https://private-user-images.githubusercontent.com/70317209/576459146-3fbe97c3-b5f5-462d-ae5c-dbab26c37907.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU5OTkwNTMsIm5iZiI6MTc3NTk5ODc1MywicGF0aCI6Ii83MDMxNzIwOS81NzY0NTkxNDYtM2ZiZTk3YzMtYjVmNS00NjJkLWFlNWMtZGJhYjI2YzM3OTA3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEyVDEyNTkxM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRlMzE5NjY4YWU5ZjRkYmJiMmZjMGEwMmJhNGMzNWRiYjA5YTcwMmNmNjBiMzYxZmMzYjk0NWQ1N2Q5NWZjNjYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-bmSVKNxV17DE2EGLwmhhfk9gjsTGSoCPTzB_AtGMEQ\">安卓端有人遇到类似问题吗，如何解决？咨询客服无效\n\n在官网更新到1.33.11版本问题解决。要去官网下新版本，点app内的检查更新没用",
         "createdAt": "2026-04-12T13:00:14Z"
-      },
-      {
-        "author": "metsubou-craft",
-        "text": "> 我也是好几年的忠实用户，现在连不上去，客服也不回复\n> \n> <img alt=\"Image\" width=\"387\" height=\"711\" src=\"https://private-user-images.githubusercontent.com/20383963/577033266-8245a68a-96e4-41bb-97f0-2d7b3b91c5ca.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU5OTU4NTEsIm5iZiI6MTc3NTk5NTU1MSwicGF0aCI6Ii8yMDM4Mzk2My81NzcwMzMyNjYtODI0NWE2OGEtOTZlNC00MWJiLTk3ZjAtMmQ3YjNiOTFjNWNhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEyVDEyMDU1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTgzYzA5MTkwZjFkMTIzOWJkN2EyZWQwZGQ1NDk3NWIzZWQ5ZmNiZDIwMmM5NjE2ZTI1M2RmODIxNTM5ODlkN2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.uwMpVEgIcYcqcc44zbG1QDQ4hIme2thdhi0I4hcC0eE\"> <img alt=\"Image\" width=\"800\" height=\"1400\" src=\"https://private-user-images.githubusercontent.com/20383963/577033195-ac5c40f4-6938-4f50-ae49-296c30cd0baa.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU5OTU4NTEsIm5iZiI6MTc3NTk5NTU1MSwicGF0aCI6Ii8yMDM4Mzk2My81NzcwMzMxOTUtYWM1YzQwZjQtNjkzOC00ZjUwLWFlNDktMjk2YzMwY2QwYmFhLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEyVDEyMDU1MVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTQzNTg2YzUyN2YxNzRiYWM2NGE4ZDMzMmRlZmJkYTU5ZDU3ZjdjYTMwMjljNTVhNzFhNmNiOWU4NjFiMTYyY2YmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9._dqNgmyfyIMeyZFHtQ8c2HPCFI5ooMwEz3WLDGf8MJ0\">\n\n有没有更新App，我今天发现APP里面的更新检测好像不行，要从网站下载",
-        "createdAt": "2026-04-12T12:07:41Z"
       }
     ]
   },
@@ -13974,14 +14035,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/194",
     "createdAt": "2026-03-30T11:57:13Z",
-    "updatedAt": "2026-12-03T14:14:14Z",
+    "updatedAt": "2026-12-08T10:25:46Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】一云梯 · 【不可用】7天 - ：一云梯 ：https://1ytvipaffa08.cc/server_status ：服务长时不可用 ：半年 ：一年 ：否 ：03.20.2026-03.30.2026 ：7 ：全部节点无法使用，在线客服为ai回复，无法提交工单，TG群",
     "body": "**机场名称**：一云梯\n**机场网址**：https://1ytvipaffa08.cc/server_status\n**机场状态**：服务长时不可用\n**已使用时长**：半年\n**近期续费套餐时长**：一年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：03.20.2026-03.30.2026\n**1周内的不可用天数**：7\n\n**其他补充**：全部节点无法使用，在线客服为ai回复，无法提交工单，TG群无法添加，邮件无人回复\n\n<img width=\"1380\" height=\"1152\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/9b1dd30f-fd89-4d6f-8d0e-79e5dc314dda\" />",
-    "commentCount": 134,
+    "commentCount": 135,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "KEVINJ1E",
+        "text": "<img width=\"536\" height=\"868\" alt=\"image\" src=\"https://github.com/user-attachments/assets/817baf13-3cb8-45cf-ac76-e647d100e3bd\" />新的7.5.1客户端一直获取不到节点，拉完了。他到底想干什么？🤦‍♂️",
+        "createdAt": "2026-12-08T10:25:46Z"
+      },
       {
         "author": "avrilnoeme",
         "text": "限制要用专用客户端的都不推荐",
@@ -14476,11 +14542,6 @@
         "author": "reitep",
         "text": "又坏掉了，几天了都",
         "createdAt": "2026-04-11T02:23:42Z"
-      },
-      {
-        "author": "ptan216z",
-        "text": "佛了，这个机场现在属于无客服/无电报/无任何联系方式。 订阅链接还直接失效更换客户端了……现在还有能联系上场主的方式不",
-        "createdAt": "2026-04-10T16:09:34Z"
       }
     ]
   },
@@ -16958,7 +17019,7 @@
         "createdAt": "2026-07-01T06:25:28Z"
       },
       {
-        "author": "yhzhangchn",
+        "author": "RimeNimbus",
         "text": "https://t.me/v2naiyun 新的电报群，大伙往里进😊",
         "createdAt": "2026-07-01T05:38:52Z"
       },
@@ -21679,14 +21740,34 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/101",
     "createdAt": "2025-07-11T02:32:08Z",
-    "updatedAt": "2026-11-23T02:28:05Z",
+    "updatedAt": "2026-12-08T06:53:05Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】SSRDOG - ：SSRDOG ：https://dog.ssrdog.com/#/account/dashboard",
     "body": "**机场名称**：SSRDOG\n**机场网址**：https://dog.ssrdog.com/#/account/dashboard",
-    "commentCount": 192,
+    "commentCount": 196,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "mashirozx",
+        "text": "这家早就烂完了，又贵又不稳，套餐到期赶快跑吧",
+        "createdAt": "2026-12-08T06:49:22Z"
+      },
+      {
+        "author": "NameGad",
+        "text": "收到啦",
+        "createdAt": "2026-12-08T06:01:15Z"
+      },
+      {
+        "author": "wadaisy",
+        "text": "这是来自QQ邮箱的假期自动回复邮件。您好，我最近正在休假中，无法亲自回复您的邮件。我将在假期结束后，尽快给您回复。                 机器人-小T回答",
+        "createdAt": "2026-12-08T06:01:04Z"
+      },
+      {
+        "author": "D06F6E67",
+        "text": "<img width=\"1604\" height=\"675\" alt=\"image\" src=\"https://github.com/user-attachments/assets/98960743-cc9c-4557-a1db-02c2d040bfb8\" />\n\n<img width=\"660\" height=\"355\" alt=\"image\" src=\"https://github.com/user-attachments/assets/429a6b16-aa31-4ac3-81d7-b4cf097ba755\" />\n节点全部超时，网站订阅复制不了，关代理重启电脑、手机数据、换电脑全部都是所有代理不让复制订阅。工单提不了客服永远是机器人，没入坑的慎入",
+        "createdAt": "2026-12-08T06:00:31Z"
+      },
       {
         "author": "wadaisy",
         "text": "这是来自QQ邮箱的假期自动回复邮件。您好，我最近正在休假中，无法亲自回复您的邮件。我将在假期结束后，尽快给您回复。                 机器人-小T回答",
@@ -22166,26 +22247,6 @@
         "author": "arkxfly",
         "text": "> > 现在 已经完全连不上了 彻底倒闭 联系客服提交工单也是不回复 直接关闭\n> \n> 我觉得连基本的节点炸完去官网重置链接这种简单操作都不会确实很可惜，确实该跑路 <img alt=\"Image\" width=\"2000\" height=\"1311\" src=\"https://private-user-images.githubusercontent.com/205387588/570907332-322aa1e2-14f7-4ca6-bda5-9f0fb08c3d85.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzQ3NDE1NjUsIm5iZiI6MTc3NDc0MTI2NSwicGF0aCI6Ii8yMDUzODc1ODgvNTcwOTA3MzMyLTMyMmFhMWUyLTE0ZjctNGNhNi1iZGE1LTlmMGZiMDhjM2Q4NS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMzI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDMyOFQyMzQxMDVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xYzRhMDljOTY3YzlmNDU5ODYxMzI4YmM2MGRkN2Y3MjFkMWVkNzFmODFlOTdjY2JhNTc5NzJmZDQ5NTRhZmEyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.lIyLn38Fhky4jN8_8bnGoQvC0zobJ_jKM1KXl8HdkvM\">\n\n没什么用，延迟600ms以上。3月份以前延迟跟你这一样几十的，调整订阅只有五分钟有效，然后又总是断网。工单又不回复直接关了。用了几年了，这态度肯定跑路了。劝你也重新换一家。",
         "createdAt": "2026-03-28T23:54:27Z"
-      },
-      {
-        "author": "michaelandsummer",
-        "text": "现在 已经完全连不上了 彻底倒闭 联系客服提交工单也是不回复 直接关闭",
-        "createdAt": "2026-03-28T22:02:43Z"
-      },
-      {
-        "author": "arkxfly",
-        "text": "> 这个确定跑路了，我添加订阅后几小时就没办法使用了，提的工单完全不理，后面直接给关闭了。我不得不再买其他机场，买的比这个便宜的反而好用多了。希望大家避坑\n\n求推荐",
-        "createdAt": "2026-03-28T14:31:11Z"
-      },
-      {
-        "author": "kkkricosun",
-        "text": "都用机场了 谁手里没有一两家备用的 线路波动很正常 不管哪家机场都一样 一个是机房线路故障 另一个是中国防火墙的突击扫雷\n\n\n\nSolitary_Alter ***@***.***>于2026年3月26日 周四19:09写道：\n\n> *Solitary-KM* left a comment (limbopro/Paolujichang#101)\n> <https://github.com/limbopro/Paolujichang/issues/101#issuecomment-4133696353>\n>\n> 你确定你会添加订阅吗 使用很正常啊\n> Z.-L. Deng *@*.***>于2026年3月26日 周四17:57写道：\n> … <#m_8485417756848484947_>\n>\n> 订阅过几个小时就没法使用也无法更新，我需要重新生成订阅链接添加，但是也只能用一会. 用的其他机场没这个问题\n>\n> 1、还可以用。2、不行就重置链接。3、最近确实不稳定，会直接全炸红，时间少就换一家\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/101?email_source=notifications&email_token=A6DKLWJF7HHQGCZBD7HLVO34SUFXVA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTIMJTGM3DSNRTGUZ2M4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-4133696353>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/A6DKLWNG72AYVIABCKB6CD34SUFXVAVCNFSM6AAAAACBIS7VP2VHI2DSMVQWIX3LMV43OSLTON2WKQ3PNVWWK3TUHM2DCMZTGY4TMMZVGM>\n> .\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
-        "createdAt": "2026-03-27T02:37:22Z"
-      },
-      {
-        "author": "dawnmy",
-        "text": "> 你确定你会添加订阅吗 使用很正常啊\n> \n> \n> Z.-L. Deng ***@***.***>于2026年3月26日 周四17:57写道：\n> […](#)\n\n订阅过几个小时就没法使用也无法更新，我需要重新生成订阅链接添加，但是也只能用一会. 用的其他机场没这个问题",
-        "createdAt": "2026-03-26T11:07:02Z"
       }
     ]
   },

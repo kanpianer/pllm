@@ -45,9 +45,13 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/417",
     "createdAt": "2026-12-05T14:14:59Z",
-    "updatedAt": "2026-12-06T02:48:47Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-12-08T13:47:14Z",
+    "riskLevel": "runaway",
     "labels": [
+      {
+        "name": "已跑路 💀",
+        "color": "ef4444"
+      },
       {
         "name": "观察中 👀",
         "color": "5750e0"
@@ -55,9 +59,15 @@
     ],
     "summary": "【机场】iNetS - 🏷️ ： iNetS 🔗 ： https://inets.io/ 🔄 ：服务暂不可用 ⏳ ：半年 💰 ：一个月 📖 ： 直连机场，之前一直稳，速度快，长期作为备用机场使用 🕐 ：26 年 12 月 5 日中午 12 点左右 ⏱️",
     "body": "🏷️ **机场名称**：  iNetS\n🔗 **机场网址**：  https://inets.io/\n🔄 **机场状态**：服务暂不可用\n⏳ **已使用时长**：半年\n💰 **近期续费套餐时长**：一个月\n📖 **机场此前使用体验**：  直连机场，之前一直稳，速度快，长期作为备用机场使用\n🕐 **异常开始时间**：26 年 12 月 5 日中午 12 点左右\n⏱️ **近期不可用情况起止时间**：  面板和节点全部挂掉，镜像站也挂了\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：不确定 \n📝 **机场方给出的原因或说明**：否\n📡 **所使用的运营商**：移动/联通\n💻 **所使用的客户端**：  Clash verge rev、flclash\n\n<img width=\"3018\" height=\"1674\" alt=\"image\" src=\"https://github.com/user-attachments/assets/33acaae4-d73d-4293-a11a-4f10fb8df90b\" />\n\n<img width=\"3010\" height=\"1666\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a1059144-50bc-4573-9185-f7cc131ce159\" />\n\n外站多人反馈失联。官方tg群已解散",
-    "commentCount": 0,
+    "commentCount": 1,
     "reactionCount": 0,
-    "latestComments": []
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "基本确认跑路。",
+        "createdAt": "2026-12-08T13:46:57Z"
+      }
+    ]
   },
   {
     "id": 416,
@@ -1251,7 +1261,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/379",
     "createdAt": "2026-11-05T07:33:48Z",
-    "updatedAt": "2026-12-08T05:27:18Z",
+    "updatedAt": "2026-12-09T03:23:24Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1261,15 +1271,9 @@
     ],
     "summary": "【机场】ColaCloud／可乐云在线（ColaCloudNet） - ：ColaCloud／可乐云在线（ColaCloudNet） ：https://colacloud.online/ ：持续数日几乎无法使用，疑似跑路，待核实。 ：3 年。 ：58元／150GB，不限时按量流量包，非月付或年付。 ：每年续费一",
     "body": "**机场名称**：ColaCloud／可乐云在线（ColaCloudNet）\n**机场网址**：https://colacloud.online/\n**机场状态**：持续数日几乎无法使用，疑似跑路，待核实。\n**已使用时长**：3 年。\n**套餐**：58元／150GB，不限时按量流量包，非月付或年付。\n**购买或续费日期**：每年续费一次。\n\n长期可用性很差，个人体感一个月只有某几天的某几个小时能正常使用，严重影响体验。此为个人体验，并非连续监测统计。\n\n配置／订阅频繁更新，但配置中的全部节点仍显示 timeout／超时，网页打不开。近期已经持续好几天，几乎无法使用。\n\n**异常开始时间**：具体日期待补充，近期持续数日。\n**目前是否恢复**：截至2026年11月5日反馈时尚未恢复。\n**1周内不可用天数**：多日，暂无精确逐日记录。\n**是否联系过机场方及回应情况**：待补充，暂不认定客服失联。\n**所使用的运营商**：待补充。\n**所使用的客户端**：待补充。\n\n用户中心：https://colacloud.online/user/index.html#/order\n\n目前明确的现象是全部节点超时、网页打不开，以及配置频繁更新仍不可用。尚无跨设备、跨运营商对照测试，暂不能确认具体故障原因。\n\n“疑似跑路”是基于长期不可用产生的个人担忧，并非已确认停运。希望其他用户补充近期使用情况，也欢迎机场方面说明原因和恢复进展。",
-    "commentCount": 1,
+    "commentCount": 0,
     "reactionCount": 0,
-    "latestComments": [
-      {
-        "author": "IceFRain",
-        "text": "现在基本只有官方客户端可用，订阅给的节点基本不可用，之前一直用的挺稳的充了年费，可惜了",
-        "createdAt": "2026-12-08T05:27:18Z"
-      }
-    ]
+    "latestComments": []
   },
   {
     "id": 378,
@@ -1943,7 +1947,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/354",
     "createdAt": "2026-10-17T12:47:56Z",
-    "updatedAt": "2026-12-08T02:34:47Z",
+    "updatedAt": "2026-12-09T00:15:00Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1953,9 +1957,19 @@
     ],
     "summary": "【机场】星岛梦 · 【现状】糟糕 · 【不可用】7天天 · 【补充】客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题 - 🏷️ ： 星岛梦 🔗 ： https://xdmgw.top/ 🔄 ：教育网无法使用 ⏳ ：1周 💰 ：1年 （192元） 📖 ： 糟糕 📊 ： 糟糕 🕐 ：自购买时间起 ⏱️ ： 自购买时间起 📅 ： 7天 📞 ：困难 ",
     "body": "🏷️ **机场名称**：  星岛梦\n🔗 **机场网址**：  https://xdmgw.top/\n🔄 **机场状态**：教育网无法使用\n⏳ **已使用时长**：1周\n💰 **近期续费套餐时长**：1年 （192元） \n📖 **机场此前使用体验**：  糟糕\n📊 **机场当前使用体验**：  糟糕\n🕐 **异常开始时间**：自购买时间起\n⏱️ **近期不可用情况起止时间**：  自购买时间起\n📅 **1周内的不可用天数**：  7天\n📞 **是否能够与机场方取得联系**：困难 \n💬 **机场方是否有回应**：部分回应 \n📝 **机场方给出的原因或说明**：教育网被屏蔽了\n📡 **所使用的运营商**：教育网\n💻 **所使用的客户端**：  windows、安卓\n📌 **其他细节补充**：客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题",
-    "commentCount": 12,
+    "commentCount": 14,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "stwater243",
+        "text": "稳定性太差了 还贵...定了一个月 几乎没能用几天 今天又timeout了...",
+        "createdAt": "2026-12-09T00:14:59Z"
+      },
+      {
+        "author": "nailao423",
+        "text": "<img width=\"1170\" height=\"2532\" alt=\"1796739806656_d\" src=\"https://github.com/user-attachments/assets/6b96a143-5ec3-4d19-ba43-e0107b10e7a1\" />\n在支付宝举报了，看到这人的名字，有没有有办法的，不然一直骗人",
+        "createdAt": "2026-12-08T14:25:46Z"
+      },
       {
         "author": "yyzzx",
         "text": "全节点不可用，避雷，估计已经跑路",
@@ -2969,7 +2983,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/335",
     "createdAt": "2026-09-24T01:27:36Z",
-    "updatedAt": "2026-12-07T02:31:30Z",
+    "updatedAt": "2026-12-09T12:39:39Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -12919,14 +12933,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/200",
     "createdAt": "2026-04-08T02:46:17Z",
-    "updatedAt": "2026-12-08T05:48:17Z",
+    "updatedAt": "2026-12-08T16:34:36Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】FAST-LINK · 【不可用】4天天 - ：FAST-LINK ：https://flaff9_cc.fastlink.pro/user## ：服务暂不可用 ：2年 ：1季度 ：否（已经有2天未有人回复） ：03.25.2026-04.08.2026（如08.15-08.29.20",
     "body": "**机场名称**：FAST-LINK\n**机场网址**：https://flaff9_cc.fastlink.pro/user##\n**机场状态**：服务暂不可用\n**已使用时长**：2年\n**近期续费套餐时长**：1季度\n**能否与机场方取的联系**：否（已经有2天未有人回复）\n**不可用情况起止时间**：03.25.2026-04.08.2026（如08.15-08.29.2024）\n**1周内的不可用天数**：4天\n\n我是一个使用Fastlink接近2年的老用户，最近一次的套餐是买的半年套餐。1年前，我觉得机场非常稳定，而且速度很快，我也向我周围的同学推荐，目前至少5个人都是我推荐过来买的fastlink机场，我很感谢他们的信任，我的佣金已经超过20。\n然而，近1个月以来，我们使用FASTLINK机场遇到了很多问题：\n1.在2026年4月7日，机场勉强还能使用，经常爆红；\n2.在2026年4月8日，机场订阅链接已经失效，已经无法进入youtube和github等网站，反复刷新没有用；\n3.找客服退款，解决问题已经有2天没人回复。\n到此为止，从我的判断来看，FAST-LINK机场有很高的跑路风险，大家无须相信所谓的“FastLink将在4月2号晚上11点59分 至 4月9号晚上 11点59分，进行维护”，这是在给他们跑路争取时间，请大家尽快找FAST-LINK客服协商退款，准备买FAST-LINK的同学，大家切勿入坑。\n这是我们的聊天记录：\n\n1.描述问题\n<img width=\"735\" height=\"901\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/d42de738-81e4-4914-828d-44bb892fc65c\" />\n\n2.开始扯皮\n\n<img width=\"701\" height=\"591\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/0e8bab3b-9a4e-44ff-b6be-cbc4cc53590d\" />\n\n3.已经不看消息了，客服装死消失\n\n<img width=\"760\" height=\"934\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/04eb8d32-9ecd-4094-b1c5-7b2841e2ab21\" />\n\n<img width=\"710\" height=\"559\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/2d743e0c-6b29-4b10-870a-b06158546c21\" />",
-    "commentCount": 137,
+    "commentCount": 138,
     "reactionCount": 3,
     "latestComments": [
+      {
+        "author": "aka-andysman",
+        "text": "网站新做了个ui，但是线路质量价格还是那样，不会续的。去年续了就上当一年。",
+        "createdAt": "2026-12-08T16:34:36Z"
+      },
       {
         "author": "sfqfirst",
         "text": "最近Fastlink节点，已恢复",
@@ -13421,11 +13440,6 @@
         "author": "DrakLu",
         "text": "用专属app福利节点都没有了",
         "createdAt": "2026-04-13T06:18:10Z"
-      },
-      {
-        "author": "Nemo-zxy",
-        "text": "> <img alt=\"Image\" width=\"392\" height=\"832\" src=\"https://private-user-images.githubusercontent.com/70317209/576459146-3fbe97c3-b5f5-462d-ae5c-dbab26c37907.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU5OTkwNTMsIm5iZiI6MTc3NTk5ODc1MywicGF0aCI6Ii83MDMxNzIwOS81NzY0NTkxNDYtM2ZiZTk3YzMtYjVmNS00NjJkLWFlNWMtZGJhYjI2YzM3OTA3LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTIlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDEyVDEyNTkxM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTRlMzE5NjY4YWU5ZjRkYmJiMmZjMGEwMmJhNGMzNWRiYjA5YTcwMmNmNjBiMzYxZmMzYjk0NWQ1N2Q5NWZjNjYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.-bmSVKNxV17DE2EGLwmhhfk9gjsTGSoCPTzB_AtGMEQ\">安卓端有人遇到类似问题吗，如何解决？咨询客服无效\n\n在官网更新到1.33.11版本问题解决。要去官网下新版本，点app内的检查更新没用",
-        "createdAt": "2026-04-12T13:00:14Z"
       }
     ]
   },

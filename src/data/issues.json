@@ -1,5 +1,25 @@
 [
   {
+    "id": 422,
+    "title": "[机场跑路/风险反馈]：灵龙云疑似跑路",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/422",
+    "createdAt": "2026-12-12T21:50:09Z",
+    "updatedAt": "2026-12-13T00:59:49Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】灵龙云 · 【不可用】都不可使用天 · 【补充】疑似改名为灵动云 - 🏷️ ： 灵龙云 🔗 ： https://dgloong.com/ 🔄 ： 登不进去，注册不了新账号，所有节点不可用 💰 ：3个月 🕐 ：2026年12月份 ⏱️ ： 最后一次能使用的日期是2026年11月份 📅 ： 都不可使用",
+    "body": "🏷️ **机场名称**：  灵龙云\n🔗 **机场网址**：  https://dgloong.com/\n🔄 **机场状态**：  登不进去，注册不了新账号，所有节点不可用\n💰 **近期续费套餐时长**：3个月 \n🕐 **异常开始时间**：2026年12月份  \n⏱️ **近期不可用情况起止时间**：  最后一次能使用的日期是2026年11月份\n📅 **1周内的不可用天数**：  都不可使用\n📞 **是否能够与机场方取得联系**：否 \n💬 **机场方是否有回应**：否   \n📝 **机场方给出的原因或说明**：无 \n📡 **所使用的运营商**：其他\n💻 **所使用的客户端**：  小火箭\n📌 **其他细节补充**：疑似改名为灵动云",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 421,
     "title": "[机场跑路/风险反馈]：飞鸟云疑似跑路",
     "state": "OPEN",
@@ -36,7 +56,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/420",
     "createdAt": "2026-12-10T04:59:55Z",
-    "updatedAt": "2026-12-12T09:46:32Z",
+    "updatedAt": "2026-12-13T15:12:45Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -46,9 +66,19 @@
     ],
     "summary": "【机场】u1s1 · 【现状】无法使用 · 【不可用】全天天 - 🏷️ ： u1s1 🔗 ： https://u1s1.fazuttt.co/#/dashboard 🔄 ： 客户端无法使用 ⏳ ：因无法使用未使用 💰 ：一个月 📖 ： 无法使用 📊 ： 无法使用 🕐 ：未知 ⏱️ ： 未知 ",
     "body": "🏷️ **机场名称**：  u1s1\n🔗 **机场网址**：  https://u1s1.fazuttt.co/#/dashboard\n🔄 **机场状态**：  客户端无法使用\n⏳ **已使用时长**：因无法使用未使用\n💰 **近期续费套餐时长**：一个月\n📖 **机场此前使用体验**：  无法使用\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：未知\n⏱️ **近期不可用情况起止时间**：  未知\n📅 **1周内的不可用天数**：  全天\n📞 **是否能够与机场方取得联系**：能\n💬 **机场方是否有回应**：有\n📝 **机场方给出的原因或说明**：未回应\n📡 **所使用的运营商**：未知\n💻 **所使用的客户端**：  他们给的客户端\n\n官方不让用clash订阅，必须用他们的客户端，结果他们的linux客户端根本就用不了\n\n还得我自己手动引用系统库才能使用\n\nkefei@archlinux ~/下载/dist ❯ ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:32 ./u1s1cloud: usr/lib/libstdc++.so.6: version `GLIBCXX_3.4.30&amp;apos; not found (required by /usr/lib/libicuuc.so.78)\nkefei@archlinux ~/下载/dist ❯ strings /usr/lib/libstdc++.so.6 | grep GLIBCXX_3.4.30 13:32 GLIBCXX_3.4.30\nkefei@archlinux ~/下载/dist ❯ LD_PRELOAD=/usr/lib/libstdc++.so.6 ./u1s1cloud-2.2.3-linux-amd64.AppImage 13:33 Gdk-Message: 13:33:26.843: Unable to load from the cursor theme\n\n结果加速根本没效果加速了个滚木\n\n我去问客服，客服每次还没解决我的问题就关闭工单了\n\n<img width=\"1016\" height=\"1021\" alt=\"屏幕截图_20261210_125607\" src=\"https://github.com/user-attachments/assets/489bbbae-ce12-421b-b418-a4bafa96c6ec\" />\n\n<img width=\"948\" height=\"435\" alt=\"屏幕截图_20261210_125616\" src=\"https://github.com/user-attachments/assets/ac059222-baf4-459f-8564-df0a63898cb6\" />\n\n我用支付宝支付的，我在支付宝上找到他们联系方式也不回我，退款完全没地方退",
-    "commentCount": 2,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "TheMatrixSpace",
+        "text": "两周前我这边节点就全部显示timeout了，发工单找客服均回复刷新节点，但是刷新节点后仍然是timeout。且官网无法使用clash，要求使用专门软件Nextin，",
+        "createdAt": "2026-12-13T15:12:45Z"
+      },
+      {
+        "author": "Karisgrahh123",
+        "text": "现在他们的官网都炸了彻底打不开，节点也全部timeout，我都发不了工单现在，如果能够发工单的友友可以工单反馈一下",
+        "createdAt": "2026-12-13T14:35:04Z"
+      },
       {
         "author": "TATyKeFei",
         "text": "> 买的时候有说不支持订阅吗\n\n他们公告有写但没写时间日期，但下面推荐客户端又写支持clash，我还以为这当时严打时期的公告忘改了\n\n<img width=\"1438\" height=\"749\" alt=\"图片\" src=\"https://github.com/user-attachments/assets/bd356b12-2570-43a0-9bbb-9c9bdeec78ed\" />\n\n但是他们客户端卵用没有，啥网站都上不了，客服也不帮忙\n\n<img width=\"1785\" height=\"1181\" alt=\"屏幕截图_20261210_143433\" src=\"https://github.com/user-attachments/assets/170643b4-30c7-4fc6-8d82-e63522edd699\" />",
@@ -258,11 +288,11 @@
   {
     "id": 412,
     "title": "[机场跑路/风险反馈]：",
-    "state": "OPEN",
+    "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/412",
     "createdAt": "2026-12-01T12:18:11Z",
-    "updatedAt": "2026-12-01T12:18:11Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-12-13T01:28:12Z",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -1196,19 +1226,28 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/386",
     "createdAt": "2026-11-12T10:33:07Z",
-    "updatedAt": "2026-12-10T23:14:22Z",
+    "updatedAt": "2026-12-13T02:23:46Z",
     "riskLevel": "warning",
     "labels": [
       {
         "name": "观察中 👀",
         "color": "5750e0"
+      },
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
       }
     ],
     "summary": "【机场】极连云（果冻云） · 【现状】非常糟糕一直超时，之前连客户端都进不去 · 【不可用】全不可用天 - 🏷️ ： 极连云（果冻云） 🔗 ： https://vip.jilianclou.com/，https://jiliancloud.org/ 🔄 ：服务不可用 ⏳ ：半年左右 💰 ：1年 📖 ： 大概六月份左右勉强能用，之后续费年",
     "body": "🏷️ **机场名称**：  极连云（果冻云）\n🔗 **机场网址**：  https://vip.jilianclou.com/，https://jiliancloud.org/\n🔄 **机场状态**：服务不可用\n⏳ **已使用时长**：半年左右\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  大概六月份左右勉强能用，之后续费年付，就头一两天能用，之后再也用不了了\n📊 **机场当前使用体验**：  非常糟糕一直超时，之前连客户端都进不去\n🕐 **异常开始时间**：2026-08-13 \n⏱️ **近期不可用情况起止时间**：  2026-08-13 -2026-11-12\n📅 **1周内的不可用天数**：  全不可用\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：移动\n💻 **所使用的客户端**：  官方客户端",
-    "commentCount": 3,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "1312313423423",
+        "text": "这家跑路了，节点全是超时",
+        "createdAt": "2026-12-13T01:40:14Z"
+      },
       {
         "author": "chenanann123456-design",
         "text": "已经跑路了，我的用不了",
@@ -2429,7 +2468,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/351",
     "createdAt": "2026-10-16T06:52:30Z",
-    "updatedAt": "2026-12-01T03:49:14Z",
+    "updatedAt": "2026-12-13T13:52:21Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2439,9 +2478,14 @@
     ],
     "summary": "【机场】微风网络 · 【现状】全部节点持续 Timeout（连接超时），完全无法连通 · 【不可用】持续不可用天 · 【补充】购买了 1 个月 200G 的套餐，实际仅消耗了 2.95G 流量后，所有节点便全部出现持续 Timeout，服务彻底中断。随后在后台提交工单反馈异常并申请退款，但全程无任何人工客服接入，仅有机器人自动回复要求发送邮箱；在按要求提交邮箱后便彻底杳无音信，没有任何进展与退款回应。",
     "body": "🏷️ **机场名称**：微风网络\n\n🔗 **机场网址**：[https://getdocs.breezenetttt.sbs/#/dashboard](https://getdocs.breezenetttt.sbs/#/dashboard)\n\n🔄 **机场状态**：服务暂不可用（全节点超时，工单无人处理）\n\n⏳ **已使用时长**：已经2周左右（累计仅使用约 2.95G，过了两天之后就根本不能正常使用）\n\n💰 **近期续费套餐时长**：1个月（200G）\n\n📖 **机场此前使用体验**：刚购买不久，仅跑了 2.95G 流量\n\n📊 **机场当前使用体验**：全部节点持续 Timeout（连接超时），完全无法连通\n\n🕐 **异常开始时间**：近期（刚使用 2.95G 流量后即出现全面异常）\n\n⏱️ **近期不可用情况起止时间**：持续至今无法使用\n\n📅 **1周内的不可用天数**：持续不可用\n\n📞 **是否能够与机场方取得联系**：否（无法联系到人工客服）\n\n💬 **机场方是否有回应**：部分回应（仅有机器人自动应答）\n\n📝 **机场方给出的原因或说明**：无实质解释。提交工单仅有机器人自动回复索要邮箱，发送邮箱后便没有任何下文\n\n📡 **所使用的运营商**：电信\n\n💻 **所使用的客户端**：自研客户端\n\n📌 **其他细节补充**：购买了 1 个月 200G 的套餐，实际仅消耗了 2.95G 流量后，所有节点便全部出现持续 Timeout，服务彻底中断。随后在后台提交工单反馈异常并申请退款，但全程无任何人工客服接入，仅有机器人自动回复要求发送邮箱；在按要求提交邮箱后便彻底杳无音信，没有任何进展与退款回应。",
-    "commentCount": 7,
+    "commentCount": 8,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "wanghaojiecn",
+        "text": "使用第一天就断网五次，要求退款被拒，不提供订阅链接，必须安装APP很不方便，非常不推荐",
+        "createdAt": "2026-12-13T13:52:21Z"
+      },
       {
         "author": "Ethanyzc",
         "text": "刚买的时候也是全部超时，客服回答网内部维修，一样的，年付套餐也是账号被停用了。 梯子有风险使用需要格外谨慎。。哎 Same here—my annual plan account got suspended too. Using a VPN carries risks, so you really have to be extra careful... sigh.",
@@ -6664,14 +6708,39 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/283",
     "createdAt": "2026-07-07T09:06:37Z",
-    "updatedAt": "2026-12-01T11:28:20Z",
-    "riskLevel": "high",
-    "labels": [],
+    "updatedAt": "2026-12-13T14:26:59Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
+      }
+    ],
     "summary": "： ： ：1天",
     "body": "**光速云**：  \n**https://buf7fuf.gsaat.my/#/home**：  \n**已使用时长**：1天\n\n<img width=\"608\" height=\"551\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/39034ac9-36f0-48e6-8130-fd92e92431c3\" />",
-    "commentCount": 22,
+    "commentCount": 26,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "asen127",
+        "text": "我这支付宝显示已记录观察好久了，估计是退不了了\n\n---- 回复的原邮件 ----\n| 发件人 | ***@***.***> |\n| 发送日期 | 2026年12月13日 22:21 |\n| 收件人 | limbopro/Paolujichang ***@***.***> |\n| 抄送人 | asen127 ***@***.***>,\nComment ***@***.***> |\n| 主题 | Re: [limbopro/Paolujichang] [机场跑路/预警] 光速云 (Issue #283) |\njingssl left a comment (limbopro/Paolujichang#283)\n\n上上周充的一年99，刚刚退款成功了，参考这个方法\n\n—\nReply to this email directly, view it on GitHub or unsubscribe.\nYou are receiving this email because you commented on the thread.\n\nTriage notifications on the go with GitHub Mobile for iOS or Android.",
+        "createdAt": "2026-12-13T14:26:59Z"
+      },
+      {
+        "author": "jingssl",
+        "text": "上上周充的一年99，刚刚退款成功了，参考这个方法",
+        "createdAt": "2026-12-13T14:21:22Z"
+      },
+      {
+        "author": "jingssl",
+        "text": "我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。",
+        "createdAt": "2026-12-13T14:20:50Z"
+      },
+      {
+        "author": "tiro8183",
+        "text": "已经跑路了，网站都打不开了",
+        "createdAt": "2026-12-13T13:18:58Z"
+      },
       {
         "author": "liukuan97",
         "text": "> > > > > > > > md我也刚买了一年，一直不给退\n> > > > > > > \n> > > > > > > \n> > > > > > > 给退了吗\n> > > > > > \n> > > > > > \n> > > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > > \n> > > > > \n> > > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > > \n> > > > \n> > > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > > \n> > > \n> > > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> > \n> > \n> > 我没显示举报成立，只显示已处理\n> \n> 举报成立应该也没用，估计是时间过了，都一周了\n\n/\n\n> > > > > > > md我也刚买了一年，一直不给退\n> > > > > > \n> > > > > > \n> > > > > > 给退了吗\n> > > > > \n> > > > > \n> > > > > 退不了，每个创建工单都不回，直接给你关了，有人退成功了吗\n> > > > \n> > > > \n> > > > 兄弟我去支付宝申诉已经退款成功了你们可以试试！！直接对订单有疑问发起申诉\n> > > \n> > > \n> > > 我支付宝申诉一直显示已记录观察，你所说的提交了哪些材料方便透露下吗？\n> > \n> > \n> > 我这也是，显示举报成立，会持续观察对方账户，但没有退款，感觉时间还没到\n> \n> 我没显示举报成立，只显示已处理\n\n我的现在显示退款成功了，可能有延迟，周日申诉的，申诉时我把所有提的工单都截图了",
@@ -8841,14 +8910,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/252",
     "createdAt": "2026-06-03T12:40:04Z",
-    "updatedAt": "2026-07-11T11:46:13Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-12-13T04:32:22Z",
+    "riskLevel": "high",
     "labels": [],
     "summary": "【机场】忍者云 · 【现状】完全不可用 · 【不可用】6.1至今天 - ： 忍者云 ： https://renzhe.cloud/ ：7年 ：1年 还可以，之前4月份炸过一次，后来更新了节点，稳定了一段时间，现在又炸了 ： 完全不可用 ：否 ： 6月1号 ： 6.1至今 ： 联通 ： clash verge",
     "body": "**机场名称**：  忍者云\n**机场网址**：  https://renzhe.cloud/\n**已使用时长**：7年\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   还可以，之前4月份炸过一次，后来更新了节点，稳定了一段时间，现在又炸了\n**机场当前使用体验**：  完全不可用\n**机场当前能否与机场方取的联系**：否\n**近期不可用情况起止时间**：  6月1号\n**1周内的不可用天数**：  6.1至今\n**所使用的运营商**：  联通\n**所使用的客户端**：   clash verge",
-    "commentCount": 11,
+    "commentCount": 12,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "TheDevNiko",
+        "text": "开得好好的",
+        "createdAt": "2026-12-13T04:32:22Z"
+      },
       {
         "author": "chuangshu",
         "text": "这会儿真跑了\n\n<img width=\"2684\" height=\"1524\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/72145fbc-7240-4966-a18d-2e8719f6dbfe\" />",
@@ -11299,14 +11373,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/228",
     "createdAt": "2026-04-27T17:08:31Z",
-    "updatedAt": "2026-10-13T15:25:21Z",
+    "updatedAt": "2026-12-13T15:13:02Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】涅槃云 · 【不可用】7天 - ：涅槃云 ：https://zero.revival.baby/ ：可用，网速大幅降低 ：1年 ：不限时补充套餐 ：否，工单不回 ：2.xx-4.28.2026 ：7 ：更换网址模板，发送4次工单均不回，2025年末开始不回工单",
     "body": "**机场名称**：涅槃云\n**机场网址**：https://zero.revival.baby/\n**机场状态**：可用，网速大幅降低\n**已使用时长**：1年\n**近期续费套餐时长**：不限时补充套餐\n**能否与机场方取的联系**：否，工单不回\n**不可用情况起止时间**：2.xx-4.28.2026\n**1周内的不可用天数**：7\n\n**其他补充**：更换网址模板，发送4次工单均不回，2025年末开始不回工单",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "CNCoreSteb",
+        "text": "青森云老板到底出什么事了，依旧是未解之谜，以前挺好使的，可惜了",
+        "createdAt": "2026-12-13T15:13:02Z"
+      },
       {
         "author": "hotbob011",
         "text": "<img width=\"404\" height=\"380\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/c4c1e40a-b93d-4743-994c-f494c613c140\" />   \n跑了\n提现一直没有到账。也没有工单回复",
@@ -18489,12 +18568,12 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/161",
     "createdAt": "2026-01-01T00:55:23Z",
-    "updatedAt": "2026-11-18T06:03:49Z",
+    "updatedAt": "2026-12-13T00:47:11Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】大哥云 - ：大哥云 ：一周不可用，节点属于断连状态 ：半个月 ：1 ：工单不回",
     "body": "**机场名称**：大哥云\n**机场状态**：一周不可用，节点属于断连状态\n**已使用时长**：半个月\n**近期续费套餐时长**：1\n**能否与机场方取的联系**：工单不回",
-    "commentCount": 21,
+    "commentCount": 20,
     "reactionCount": 1,
     "latestComments": [
       {
@@ -18576,11 +18655,6 @@
         "author": "zuozhu625",
         "text": "网站已经打不开了",
         "createdAt": "2026-09-25T10:23:23Z"
-      },
-      {
-        "author": "MeJinx",
-        "text": "像一坨💩一样垃圾",
-        "createdAt": "2026-08-16T09:03:22Z"
       },
       {
         "author": "Bradjfarrell",

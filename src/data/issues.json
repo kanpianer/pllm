@@ -1,5 +1,25 @@
 [
   {
+    "id": 433,
+    "title": "[机场跑路/风险反馈]：Nfcloud疑似摆烂",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/433",
+    "createdAt": "2026-12-16T14:13:49Z",
+    "updatedAt": "2026-12-16T14:13:49Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】NFcloud · 【现状】所有节点非常卡顿，经常断线 · 【不可用】时断时续天 · 【补充】从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
+    "body": "🏷️ **机场名称**：  NFcloud  \n🔗 **机场网址**：  https://nfcloud.one/  & https://cn1.nfcloud2025.xyz/#/\n🔄 **机场状态**：疑似摆烂状态 \n⏳ **已使用时长**：1年半  \n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  26年6月之前一切正常，6月中旬突然几乎全部节点均不可用/延迟极高。7月初开始主推官方客户端后稍有缓解，但自从12月开始官方客户端也开始经常断。\n📊 **机场当前使用体验**：  所有节点非常卡顿，经常断线\n🕐 **异常开始时间**：2026-12-10\n⏱️ **近期不可用情况起止时间**：  2026-12-10\n📅 **1周内的不可用天数**：  时断时续\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：12月16日客服回复：近期部分线路波动，影响了大家的使用体验，我们向大家致歉。我们已为北京时间 12 月 7 日上午 8 点仍在期的正常账号自动延长套餐 10 天，无需手动续期。请打开客户端刷新节点列表，再选择节点连接。如到期时间没有变化，请联系客服。\n\n但是仍然只有解释，实际节点仍然经常超时断线。\n\n——NFCLOUD \n📡 **所使用的运营商**：中国广电\n💻 **所使用的客户端**：  官方客户端v1.4.35\n📌 **其他细节补充**：从7.1之后，几乎所有反馈“全部节点掉线/延迟测试均为较慢”，“Chatgpt上不去，报ERR_CONNECTION_CLOSED”等发起的工单支持，客服9月底之前通常只会统一回复“您好，客户端x.x.xx版本已发布，请先更新至后重试”；10月1日之后，发起的工单几乎均不回复。",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 432,
     "title": "[机场跑路/风险反馈]：曝光CrossWall付费订阅未到期被停号踢群且无退款（服务期至2027-07-26）",
     "state": "OPEN",
@@ -187,7 +207,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/423",
     "createdAt": "2026-12-14T02:47:49Z",
-    "updatedAt": "2026-12-16T06:20:13Z",
+    "updatedAt": "2026-12-17T02:11:58Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -197,9 +217,14 @@
     ],
     "summary": "【机场】全球云（GLOBAL CLOUD） · 【现状】无法使用 · 【不可用】2天天 · 【补充】共有两个账号，但是刚订阅的1年账号被封禁，半年内使用过程中节点timeout频率高",
     "body": "🏷️ **机场名称**：  全球云（GLOBAL CLOUD）\n🔗 **机场网址**：  dv2dsdgf.quanqiugttt1.club  \n🔄 **机场状态**：服务暂不可用,官网无法登录，客户端无法登录  \n⏳ **已使用时长**：半年  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**：  节点经常timeout，但是纯净度高  \n📊 **机场当前使用体验**：  无法使用  \n🕐 **异常开始时间**：已知是在2026.12.13 23:00  \n⏱️ **近期不可用情况起止时间**：  202612.13 ：23:00 - 2026.12.14 10.43  \n📅 **1周内的不可用天数**：  2天  \n📞 **是否能够与机场方取得联系**：否，官网进不去  \n💬 **机场方是否有回应**：否  \n📝 **机场方给出的原因或说明**：无  \n📡 **所使用的运营商**：移动  \n💻 **所使用的客户端**：  全球云自带客户端  \n📌 **其他细节补充**：共有两个账号，但是刚订阅的1年账号被封禁，半年内使用过程中节点timeout频率高",
-    "commentCount": 5,
+    "commentCount": 6,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "zz447625",
+        "text": "2026.12.17 情况同上述 2026.12.15 15:37 ，没有解决问题",
+        "createdAt": "2026-12-17T02:11:58Z"
+      },
       {
         "author": "WHAYL",
         "text": "<img width=\"905\" height=\"873\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b21b0b2f-d8a9-4004-8b67-5bd30d1e9220\" />",
@@ -253,7 +278,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/421",
     "createdAt": "2026-12-11T02:59:27Z",
-    "updatedAt": "2026-12-11T03:33:09Z",
+    "updatedAt": "2026-12-17T07:31:12Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -263,9 +288,19 @@
     ],
     "summary": "【机场】飞鸟云 · 【现状】用不了 · 【不可用】1天天 - 🏷️ ： 飞鸟云 🔗 ： https://feiniaoyun.xyz/ 🔄 ：疑似跑路，节点统统打不开，官网免翻也是统统都打不开 ⏳ ：2个月 💰 ：200G/次 📖 ： 台湾节点可以，美国节点就不行 📊 ： 用不了 🕐 ：",
     "body": "🏷️ **机场名称**：  飞鸟云\n🔗 **机场网址**：  https://feiniaoyun.xyz/\n🔄 **机场状态**：疑似跑路，节点统统打不开，官网免翻也是统统都打不开\n⏳ **已使用时长**：2个月\n💰 **近期续费套餐时长**：200G/次\n📖 **机场此前使用体验**：  台湾节点可以，美国节点就不行\n📊 **机场当前使用体验**：  用不了\n🕐 **异常开始时间**：2026-12-11 7:00左右\n⏱️ **近期不可用情况起止时间**：  2026-12-11 早上开始\n📅 **1周内的不可用天数**：  1天\n📞 **是否能够与机场方取得联系**：联系不上\n💬 **机场方是否有回应**：联系不上，电报没有加联系不了\n📝 **机场方给出的原因或说明**：没有说明\n\n有同样用这个机场的吗？能不能联系上他们？",
-    "commentCount": 2,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "kimfunglau-debug",
+        "text": "你要不要看看这个帖子是什么时候的\n\nZafkiel1129 ***@***.***> 于2026年12月17日周四 15:29写道：\n\n> *Zafkiel1129* left a comment (limbopro/Paolujichang#421)\n> <https://github.com/limbopro/Paolujichang/issues/421#issuecomment-7798605975>\n>\n> 飞鸟有GitHub仓库更新免翻地址的 不过说良心话 人家1块钱一个月跑路也没话说好吧\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/421?email_source=notifications_comment_author&email_token=CXU4376YLC2TBHZDFGFN5D356ODNLBFGORXXA2LDOOJIFJLWMFWHKZNJGMYTQMRYGM2DAMFEOR4XAZNKOJSXA33TNF2G64TZQKSXMYLMOVS2UNRZGM2TONBSGY4TTJDUPFYGLJLJONZXKZNKMF2HI4TJMJ2XIZLTSWBKK5TBNR2WLJDUOJ2WLJDOMFWWLO3UNBZGKYLEL5YGC4TUNFRWS4DBNZ2F6YLDORUXM2LUPGBKK5TBNR2WLJDUOJ2WLJDOMFWWLLTXMF2GG2C7MFRXI2LWNF2HTAVFOZQWY5LFUVUXG43VMWSG4YLNMWVXI2DSMVQWIX3UPFYGLAVFOZQWY5LFVA2TQMZSGM4TIN5ENZQW2ZNIMFRXI33SL5UWJAVFOZQWY5LFVMYTCOBYGY2TSMRWHA42I3TBNVS2S2DBONPWYYLCMVWKY43VMJVGKY3UL52HS4DFVREXG43VMVBW63LNMVXHJJ3UOJUWOZ3FOKTGG4TFMF2GK&notification_id=%2Flimbopro%2FPaolujichang%2Fissues%2F421%23issuecomment-7798605975#issuecomment-7798605975>\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/CXU437676B5AJOS7VDRTFSD56ODNLBFGORXXA2LDOOJIFJLWMFWHKZNJGMYTQMRYGM2DAMFEOR4XAZNKOJSXA33TNF2G64TZQKSXMYLMOVS2UNRZGM2TONBSGY4TTJDUPFYGLJLJONZXKZNKMF2HI4TJMJ2XIZLTSWBKK5TBNR2WLJDUOJ2WLJDOMFWWLO3UNBZGKYLEL5YGC4TUNFRWS4DBNZ2F6YLDORUXM2LUPGBKK5TBNR2WLJDUOJ2WLJDOMFWWLLTXMF2GG2C7MFRXI2LWNF2HTAVFOZQWY5LFUVUXG43VMWSG4YLNMWVXI2DSMVQWIX3UPFYGLAVFOZQWY5LFVA2TQMZSGM4TIN5ENZQW2ZNIMFRXI33SL5UWJAVFOZQWY5LFVMYTCOBYGY2TSMRWHA42I3TBNVS2S2DBONPWYYLCMVWKY43VMJVGKY3UL52HS4DFVREXG43VMVBW63LNMVXHJJ3UOJUWOZ3FOKTGG4TFMF2GK>\n> .\n> You are receiving this email because you commented on the thread.\n>\n> Triage notifications on the go with GitHub Mobile for iOS\n> <https://apps.apple.com/app/apple-store/id1477376905?ct=notification-email&mt=8&pt=524675>\n> or Android\n> <https://play.google.com/store/apps/details?id=com.github.android&referrer=utm_campaign%3Dnotification-email%26utm_medium%3Demail%26utm_source%3Dgithub>\n> .\n>\n>",
+        "createdAt": "2026-12-17T07:31:12Z"
+      },
+      {
+        "author": "Zafkiel1129",
+        "text": "飞鸟有GitHub仓库更新免翻地址的  不过说良心话 人家1块钱一个月跑路也没话说好吧",
+        "createdAt": "2026-12-17T07:29:03Z"
+      },
       {
         "author": "kimfunglau-debug",
         "text": "回来了，继续用用看👀",
@@ -330,7 +365,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/419",
     "createdAt": "2026-12-07T15:23:27Z",
-    "updatedAt": "2026-12-12T16:37:27Z",
+    "updatedAt": "2026-12-16T14:00:48Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -340,9 +375,14 @@
     ],
     "summary": "【机场】速蜂swift-bee · 【现状】没有站点，已经无法使用 · 【不可用】7天天 · 【补充】2026.9月开始原本7-8个节点就缩减剩下香港和日本两个节点，在11月期间有多次用WiFi节点就全部失效用数据流量就可以保持使用在官方提交工单半个多月都无人处理，工单自动关闭，2026.11.29号所有节点都无法使用，官方网站显示网站暂时维护，30号显示无法访问此页面，直到今天2026.12.7还是无法使用，且官方网站还是无法打开",
     "body": "🏷️ **机场名称**：  速蜂swift-bee\n🔗 **机场网址**：  https://[www.swift-bee.top](https://www.swift-bee.top/)/\n🔄 **机场状态**：无法使用，全部节点失效  \n⏳ **已使用时长**：4个月\n💰 **近期续费套餐时长**：1年\n📖 **机场此前使用体验**：  站点很多，速度很快\n📊 **机场当前使用体验**：  没有站点，已经无法使用\n🕐 **异常开始时间**：2026.9月\n⏱️ **近期不可用情况起止时间**：  2026.11.29-2026.12.7\n📅 **1周内的不可用天数**：  7天\n📞 **是否能够与机场方取得联系**：不确定 \n💬 **机场方是否有回应**：无\n📝 **机场方给出的原因或说明**：官方网站显示暂时维护\n💻 **所使用的客户端**：  安卓和windows\n📌 **其他细节补充**：2026.9月开始原本7-8个节点就缩减剩下香港和日本两个节点，在11月期间有多次用WiFi节点就全部失效用数据流量就可以保持使用在官方提交工单半个多月都无人处理，工单自动关闭，2026.11.29号所有节点都无法使用，官方网站显示网站暂时维护，30号显示无法访问此页面，直到今天2026.12.7还是无法使用，且官方网站还是无法打开",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "lizifu114",
+        "text": "我也是月费用觉的不错才直接年费的，干他娘的谁想到不到半年就跑路了",
+        "createdAt": "2026-12-16T14:00:48Z"
+      },
       {
         "author": "Cintser",
         "text": "靠北，我买了两三次月费感觉问题不大才买的年费，结果才俩月就崩了",
@@ -356,7 +396,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/418",
     "createdAt": "2026-12-06T02:02:28Z",
-    "updatedAt": "2026-12-14T07:11:03Z",
+    "updatedAt": "2026-12-16T15:43:05Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -366,9 +406,14 @@
     ],
     "summary": "【机场】天行DPN · 【现状】不能使用 · 【不可用】7天 · 【补充】官方的telegram已经消失了  但是网站还在 且可以充值 - 🏷️ ： 天行DPN 🔗 ： https://wt6xb.buzz/ 🔄 ： 服务暂不可用 ⏳ ：1年 💰 ：永久套餐 （定额的） 📖 ： 可以 📊 ： 不能使用 🕐 ：2026-11-01 20:00左右 ⏱️ ： 已有一个",
     "body": "🏷️ **机场名称**：  天行DPN  \n🔗 **机场网址**：  https://wt6xb.buzz/  \n🔄 **机场状态**：  服务暂不可用  \n⏳ **已使用时长**：1年  \n💰 **近期续费套餐时长**：永久套餐  （定额的）  \n📖 **机场此前使用体验**：  可以\n📊 **机场当前使用体验**： 不能使用 \n🕐 **异常开始时间**：2026-11-01 20:00左右  \n⏱️ **近期不可用情况起止时间**：  已有一个多月\n📅 **1周内的不可用天数**：7  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无    \n📡 **所使用的运营商**：其他    \n💻 **所使用的客户端**：  Flclash  \n📌 **其他细节补充**：官方的telegram已经消失了  但是网站还在 且可以充值\nhttps://txdpn.top/这个是他的永久网站",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Lumarex",
+        "text": "> 如何了？\n\n依旧是不能使用",
+        "createdAt": "2026-12-16T15:43:05Z"
+      },
       {
         "author": "limbopro",
         "text": "如何了？",
@@ -7098,7 +7143,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/283",
     "createdAt": "2026-07-07T09:06:37Z",
-    "updatedAt": "2026-12-14T03:37:37Z",
+    "updatedAt": "2026-12-17T01:02:06Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -7108,9 +7153,14 @@
     ],
     "summary": "： ： ：1天",
     "body": "**光速云**：  \n**https://buf7fuf.gsaat.my/#/home**：  \n**已使用时长**：1天\n\n<img width=\"608\" height=\"551\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/39034ac9-36f0-48e6-8130-fd92e92431c3\" />",
-    "commentCount": 27,
+    "commentCount": 28,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Daniel-Jiao",
+        "text": "> 我这边也登录不上了，估计是跑路了。如果用微信或者支付宝付的钱，直接去那一笔交易申请退款，或者让他们提供提供给我们服务的证明。你就当你不知道这笔交易莫名其妙被收了一笔钱，他们拿不出证据那你就有优势。\n\n请问举报类型应该选什么呀？昨天开始连客户端都登陆不了了",
+        "createdAt": "2026-12-17T01:02:06Z"
+      },
       {
         "author": "but666",
         "text": "**我这支付宝显示已记录观察，没有显示退款之类的**\n\n<img width=\"1260\" height=\"3170\" alt=\"ebe02fc067af530a585fd535a068062\" src=\"https://github.com/user-attachments/assets/2b0dcbd8-4d60-46df-a0d3-37f13e0aba74\" />",
@@ -9069,7 +9119,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/255",
     "createdAt": "2026-06-09T10:50:24Z",
     "updatedAt": "2026-09-17T17:14:28Z",
-    "riskLevel": "warning",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -11579,14 +11629,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/233",
     "createdAt": "2026-05-06T08:13:17Z",
-    "updatedAt": "2026-12-11T04:25:25Z",
+    "updatedAt": "2026-12-17T02:41:32Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】Luckin · 【不可用】NaN天 - ：Luckin ：https://user.susucloud.net/dashboard ：服务暂不可用 ：周 ：月 ：否 ：2026.4.30 ：NaN *P.S. 4.30买了一个月试用，但是无法拉取订阅内容，clash、shadow",
     "body": "**机场名称**：Luckin\n**机场网址**：https://user.susucloud.net/dashboard\n**机场状态**：服务暂不可用\n**已使用时长**：周\n**近期续费套餐时长**：月\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：2026.4.30\n**1周内的不可用天数**：NaN\n\n*P.S. 4.30买了一个月试用，但是无法拉取订阅内容，clash、shadowrocket、surge直连、挂代理都无法拉取订阅，当场就提交了工单，到5.6都没有回复，大概率跑路",
-    "commentCount": 11,
+    "commentCount": 12,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "1307991811-source",
+        "text": "我的还能用哎，而且最近节点状况好了不少，但手机端好像没法用",
+        "createdAt": "2026-12-17T02:41:32Z"
+      },
       {
         "author": "chen-xiaoyao",
         "text": "> 今天买了也是发现全部节点连不通，让 AI 调查了一下发现是clash默认的DNS配置解析不出来，让AI修复了一下就能连上了。\n\n这个只能是权宜之计了，反正以后的人就别买这个了，这个已经是半跑路状态了",
@@ -24157,7 +24212,7 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/91",
     "createdAt": "2025-05-13T03:05:02Z",
-    "updatedAt": "2026-07-31T11:49:35Z",
+    "updatedAt": "2026-12-16T14:26:52Z",
     "riskLevel": "resolved",
     "labels": [
       {
@@ -24167,9 +24222,14 @@
     ],
     "summary": "【机场】白月光机场（byg） · 【不可用】3天天 - 更新一下！！！白月光机场 2025年5.13号傍晚左右，恢复了正常使用，不知道后续怎么样。 ：白月光机场（byg） ：https://www.bygcloud.com/dashboard ：官网目前还能进去，但是所有节点都不可用，重新导入订",
     "body": "**更新**\n                            更新一下！！！白月光机场 2025年5.13号傍晚左右，恢复了正常使用，不知道后续怎么样。\n\n**机场名称**：白月光机场（byg）\n**机场网址**：https://www.bygcloud.com/dashboard\n**机场状态**：官网目前还能进去，但是所有节点都不可用，重新导入订阅链接也不行。这种状况我目前出现了两天。\n**已使用时长**：1年\n**近期续费套餐时长**：半年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：我遇到的情况（2025.5.11至今，但是中途2025.5.12白天好用了，我以为是我自己的问题，但是从12号晚上到现在一直不好用）\n**1周内的不可用天数**：3天\n\n我提交了工单，工单明明没有人给我任何回复，但是只要提交了，就自动显示已回复，并且要求我对这次工单解决问题做出评价。\n图片：\n\n![Image](https://github.com/user-attachments/assets/fd11620a-3538-4aee-98eb-669af70b9d02)\n\n![Image](https://github.com/user-attachments/assets/db261a66-992f-4321-84db-97064d5e07f3)\n\n所有节点都用不了的截图：\n\n![Image](https://github.com/user-attachments/assets/2d383661-01a0-4262-8428-ae363d72c15c)\n\n客服长时间不回信息截图：（中间有一次回复了一下，所示节点遭受攻击，正在抢修，在提问就不回复了）\n\n![Image](https://github.com/user-attachments/assets/5650547a-0e13-4a28-9f56-ab392e321c0c)\n\n![Image](https://github.com/user-attachments/assets/43e34a50-62c7-4e82-aa1b-c9b8a29c2932)\n\n出现这样的问题，我已善用搜索，我在youtube上，看到了一个有关于白月光机场的视频评论区下面和我遇到同样问题的网友。在另外一个帖子下面，一个贴主在2021年的时候发布了白月光机场的相关信息（因为白月光机场是2021年有的）但是就在最近，2025年4月30号，这个贴主更新了，说白月光机场正在遭受攻击，目前处于不可使用阶段，大部分使用者都会因此受到影响。大家可以搜索一下，目前这篇帖子和youtube上的视频都还在。",
-    "commentCount": 64,
+    "commentCount": 65,
     "reactionCount": 3,
     "latestComments": [
+      {
+        "author": "brebbocoblank",
+        "text": "现在这个机场怎么样了，好用？",
+        "createdAt": "2026-12-16T14:26:52Z"
+      },
       {
         "author": "limbopro",
         "text": "> > 我也一样，以前用的还行，买之前问了还正常运行，一付3月亏大了，两天就全部掉线，不是被攻击，它转接别人家的T子，有人付费就开，不付费就关闭，畜生\n> \n> “买之前问了还正常运行”，一付费完用了两天就不能用了？\n\n我刚刚从别的机场切换到白月光用了30分钟了，到现在还没掉线 🤡 感谢有人付费🙏",

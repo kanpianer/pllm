@@ -591,7 +591,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/414",
     "createdAt": "2026-12-03T08:28:54Z",
-    "updatedAt": "2026-12-17T16:34:23Z",
+    "updatedAt": "2026-12-19T15:27:08Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -601,9 +601,14 @@
     ],
     "summary": "【机场】二猫云 · 【现状】尤其差 · 【不可用】7天 · 【补充】充值前比对了很多家，二猫云是很多机场推荐的前几位，有几个还是榜首，登陆官网以后感觉很卡，因为贪便宜买了一年96的套餐，即8月每个月，不然要25元每月，下载windows以后登录即发现所有节点都是timeout，网页版本所有节点都是绿色，明显是假的节点，试过了有线无线手机网络，都没法搜索到哪怕一个可用的节点，同时在官网提交工单和机器人对话均无法取得联系。连续在机器人账号下",
     "body": "🏷️ **机场名称**：  二猫云  \n🔗 **机场网址**：  https://rfmtfhrb.erercatbiu.ink  \n🔄 **机场状态**：已跑路    \n⏳ **已使用时长**：0小时  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**： 首次充值即跑路  \n📊 **机场当前使用体验**：  尤其差  \n🕐 **异常开始时间**：2026年12月1日  \n⏱️ **近期不可用情况起止时间**：  2026年12月1日  \n📅 **1周内的不可用天数**：  7  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：没有回应  \n📡 **所使用的运营商**：电信  \n📌 **其他细节补充**：充值前比对了很多家，二猫云是很多机场推荐的前几位，有几个还是榜首，登陆官网以后感觉很卡，因为贪便宜买了一年96的套餐，即8月每个月，不然要25元每月，下载windows以后登录即发现所有节点都是timeout，网页版本所有节点都是绿色，明显是假的节点，试过了有线无线手机网络，都没法搜索到哪怕一个可用的节点，同时在官网提交工单和机器人对话均无法取得联系。连续在机器人账号下沟通无果，点击付款查看别的套餐情况，看了一下目前100元100G的和年付的价格，点第一个时候会显示扣减，点到第二个，发现账号被拉黑，不确定是否是主观行为。目前处于服了一年的前一秒钟都没使用的状态，大家避雷这家。千万不要相信机场推荐。",
-    "commentCount": 5,
+    "commentCount": 6,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Zake95",
+        "text": "一样是从帖子推荐看到的，不过每个帖子上的所谓官网链接都是跳到一个线路检测页面，那个地址我看着都不是正经地址，然后去搜了二猫云官网，啥地址都有，还是pass这家吧",
+        "createdAt": "2026-12-19T15:27:08Z"
+      },
       {
         "author": "xttpaopao",
         "text": "这个和星岛梦一个套路啊，还有那些推荐站感觉都是托啊（这些网站注册都不用邮箱验证码的？）",
@@ -1179,18 +1184,18 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/403",
     "createdAt": "2026-11-24T09:07:57Z",
-    "updatedAt": "2026-11-27T13:48:59Z",
+    "updatedAt": "2026-12-19T09:10:59Z",
     "riskLevel": "archive",
     "labels": [],
     "summary": "Go 都不用 sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生 sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生 sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生 sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生 sb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生 sb流量光，他妈第三方订阅不能用还他",
     "body": "# Go 都不用\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生\n\nsb流量光，他妈第三方订阅不能用还他妈不给退钱，真是你吗出生",
     "commentCount": 2,
-    "reactionCount": 1,
+    "reactionCount": 4,
     "latestComments": [
       {
-        "author": "eoirwt",
-        "text": "这种傻屌发言直接关闭吧",
-        "createdAt": "2026-11-27T01:50:59Z"
+        "author": "limbopro",
+        "text": "该 issue 暂时锁定🔒，后续可至 流量光活跃issue讨论 https://github.com/limbopro/Paolujichang/issues/135",
+        "createdAt": "2026-12-19T09:10:50Z"
       },
       {
         "author": "limbopro",
@@ -1391,7 +1396,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/394",
     "createdAt": "2026-11-19T20:55:36Z",
-    "updatedAt": "2026-12-05T14:12:10Z",
+    "updatedAt": "2026-12-19T15:13:44Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1401,9 +1406,19 @@
     ],
     "summary": "【机场】LinkCube · 【现状】非常垃圾 · 【不可用】2天 - 🏷️ ： LinkCube 🔗 ： https://www.linkcube.org/ 🔄 ：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。 📖 ： 非常垃圾 📊 ： 非常垃圾 ⏱️ ： 1 📅 ： 2 💻 ：",
     "body": "🏷️ **机场名称**：  LinkCube\n🔗 **机场网址**：  https://www.linkcube.org/\n🔄 **机场状态**：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。\n📖 **机场此前使用体验**：  非常垃圾\n📊 **机场当前使用体验**：  非常垃圾\n⏱️ **近期不可用情况起止时间**：  1\n📅 **1周内的不可用天数**：  2\n💻 **所使用的客户端**：clash",
-    "commentCount": 3,
+    "commentCount": 5,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "furret2333",
+        "text": "找不到人管理啊",
+        "createdAt": "2026-12-19T15:13:44Z"
+      },
+      {
+        "author": "furret2333",
+        "text": "又断了。。。",
+        "createdAt": "2026-12-19T15:13:29Z"
+      },
       {
         "author": "Mghaoge",
         "text": "嗯，有没有已经连续72个小时无法正常使用了？好巧不巧，这家机场我上个月套餐刚结束的，现在已经不用了。",
@@ -2940,19 +2955,28 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/351",
     "createdAt": "2026-10-16T06:52:30Z",
-    "updatedAt": "2026-12-14T13:49:08Z",
+    "updatedAt": "2026-12-19T16:49:01Z",
     "riskLevel": "warning",
     "labels": [
       {
         "name": "观察中 👀",
         "color": "5750e0"
+      },
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
       }
     ],
     "summary": "【机场】微风网络 · 【现状】全部节点持续 Timeout（连接超时），完全无法连通 · 【不可用】持续不可用天 · 【补充】购买了 1 个月 200G 的套餐，实际仅消耗了 2.95G 流量后，所有节点便全部出现持续 Timeout，服务彻底中断。随后在后台提交工单反馈异常并申请退款，但全程无任何人工客服接入，仅有机器人自动回复要求发送邮箱；在按要求提交邮箱后便彻底杳无音信，没有任何进展与退款回应。",
     "body": "🏷️ **机场名称**：微风网络\n\n🔗 **机场网址**：[https://getdocs.breezenetttt.sbs/#/dashboard](https://getdocs.breezenetttt.sbs/#/dashboard)\n\n🔄 **机场状态**：服务暂不可用（全节点超时，工单无人处理）\n\n⏳ **已使用时长**：已经2周左右（累计仅使用约 2.95G，过了两天之后就根本不能正常使用）\n\n💰 **近期续费套餐时长**：1个月（200G）\n\n📖 **机场此前使用体验**：刚购买不久，仅跑了 2.95G 流量\n\n📊 **机场当前使用体验**：全部节点持续 Timeout（连接超时），完全无法连通\n\n🕐 **异常开始时间**：近期（刚使用 2.95G 流量后即出现全面异常）\n\n⏱️ **近期不可用情况起止时间**：持续至今无法使用\n\n📅 **1周内的不可用天数**：持续不可用\n\n📞 **是否能够与机场方取得联系**：否（无法联系到人工客服）\n\n💬 **机场方是否有回应**：部分回应（仅有机器人自动应答）\n\n📝 **机场方给出的原因或说明**：无实质解释。提交工单仅有机器人自动回复索要邮箱，发送邮箱后便没有任何下文\n\n📡 **所使用的运营商**：电信\n\n💻 **所使用的客户端**：自研客户端\n\n📌 **其他细节补充**：购买了 1 个月 200G 的套餐，实际仅消耗了 2.95G 流量后，所有节点便全部出现持续 Timeout，服务彻底中断。随后在后台提交工单反馈异常并申请退款，但全程无任何人工客服接入，仅有机器人自动回复要求发送邮箱；在按要求提交邮箱后便彻底杳无音信，没有任何进展与退款回应。",
-    "commentCount": 10,
+    "commentCount": 11,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "faailo",
+        "text": "真没招了， 每天找客服解决问题，跟鬼打墙一样，一天只回答一句话，再问就没下文了",
+        "createdAt": "2026-12-19T16:39:48Z"
+      },
       {
         "author": "fjr000",
         "text": "昨天手机端、今天电脑端，全部都用不了了。\n\n<img width=\"356\" height=\"45\" alt=\"image\" src=\"https://github.com/user-attachments/assets/2fa588a7-9364-42b8-9fcf-f4698f4970d2\" />",
@@ -3011,7 +3035,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/350",
     "createdAt": "2026-10-14T05:59:27Z",
-    "updatedAt": "2026-12-16T10:31:54Z",
+    "updatedAt": "2026-12-19T15:00:00Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -3019,11 +3043,16 @@
         "color": "5750e0"
       }
     ],
-    "summary": "【机场】唯兔云 · 【现状】无法使用 · 【补充】之前经常无法用，退费不给退！现在完全不可用，联系不上！ - 🏷️ ： 唯兔云 🔗 ： https://yyo649929.v2yunvipaff.com/#/?code=0rioEOd3 🔄 ：服务暂不可用 ⏳ ：半个月 💰 ： 3年 📖 ： 差，经常用不了 📊 ： 无法使用 🕐 ： ",
-    "body": "🏷️ **机场名称**：  唯兔云\n🔗 **机场网址**：  https://yyo649929.v2yunvipaff.com/#/?code=0rioEOd3\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：半个月\n💰 **近期续费套餐时长**： 3年  \n📖 **机场此前使用体验**：   差，经常用不了\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**： 九月底\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无\n📡 **所使用的运营商**：移动、电信  \n💻 **所使用的客户端**：  mac、android\n📌 **其他细节补充**：之前经常无法用，退费不给退！现在完全不可用，联系不上！",
-    "commentCount": 14,
+    "summary": "【机场】唯兔云 · 【现状】无法使用 · 【补充】之前经常无法用，退费不给退！现在完全不可用，联系不上！ - 🏷️ ： 唯兔云 🔗 ： https://yyo649929.v2yunvipaff.com/#/ 🔄 ：服务暂不可用 ⏳ ：半个月 💰 ： 3年 📖 ： 差，经常用不了 📊 ： 无法使用 🕐 ： 九月底 📞 ：不确定 💬",
+    "body": "🏷️ **机场名称**：  唯兔云\n🔗 **机场网址**：  https://yyo649929.v2yunvipaff.com/#/\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：半个月\n💰 **近期续费套餐时长**： 3年  \n📖 **机场此前使用体验**：   差，经常用不了\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**： 九月底\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无\n📡 **所使用的运营商**：移动、电信  \n💻 **所使用的客户端**：  mac、android\n📌 **其他细节补充**：之前经常无法用，退费不给退！现在完全不可用，联系不上！",
+    "commentCount": 15,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "huwenbo266-crypto",
+        "text": "亲测，只能连10分钟，晚上必连不上，持续2个月了，基本死了。说跑路吧，还在卖，也就等再圈一波钱就要跑路了。",
+        "createdAt": "2026-12-19T14:38:21Z"
+      },
       {
         "author": "johnnysheng0109",
         "text": "还是不行",
@@ -10570,14 +10599,24 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/239",
     "createdAt": "2026-05-21T04:28:06Z",
-    "updatedAt": "2026-12-13T17:16:51Z",
+    "updatedAt": "2026-12-20T07:24:46Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】红海pro · 【不可用】7天 - ：红海pro ：https://honghai.xn--cesw6hd3s99f.com/#/login ：服务长时不可用 ：2年 ：年 ：否 ：04.10-目前250621 ：7 无法联系到客服，并且无法订阅",
     "body": "**机场名称**：红海pro \n**机场网址**：https://honghai.xn--cesw6hd3s99f.com/#/login\n**机场状态**：服务长时不可用\n**已使用时长**：2年\n**近期续费套餐时长**：年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.10-目前250621\n**1周内的不可用天数**：7\n\n无法联系到客服，并且无法订阅",
-    "commentCount": 15,
+    "commentCount": 17,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "shinshagenseki",
+        "text": "<img width=\"350\" height=\"414\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0afb4742-2ca9-4192-8d6b-6b9acb2e135b\" /> 手机和电脑都能用了更新了最新的app和桌面端。但是速度好像没有以前快？我是4k流畅，现在下载东西在2~3mb/s",
+        "createdAt": "2026-12-20T07:24:46Z"
+      },
+      {
+        "author": "qiaoannihao",
+        "text": "现在大家还能用吗？\n\n<img width=\"397\" height=\"510\" alt=\"image\" src=\"https://github.com/user-attachments/assets/b1268db5-41c8-4cc1-bd73-d8be8e3eb3b5\" />\n切换线路完全是空的，启动不了",
+        "createdAt": "2026-12-20T03:33:55Z"
+      },
       {
         "author": "xxx1320",
         "text": "你们速度是多少？我是买的1080p的，现在最高下载速度是1.3MB，10月底挂掉恢复后速度变得跟早期一样很快的，但2026.12.5更新客户端后变得和挂掉前一样慢。",
@@ -16390,14 +16429,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/188",
     "createdAt": "2026-03-25T01:46:34Z",
-    "updatedAt": "2026-09-19T14:39:19Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-12-20T07:18:48Z",
+    "riskLevel": "warning",
     "labels": [],
     "summary": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
     "body": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
-    "commentCount": 13,
+    "commentCount": 14,
     "reactionCount": 4,
     "latestComments": [
+      {
+        "author": "Tworldfree",
+        "text": "我早就换了，现在用的毒蜘蛛这家，老板说他家布置了26条中转线路，反正用着一直都挺稳定",
+        "createdAt": "2026-12-20T07:18:48Z"
+      },
       {
         "author": "limbopro",
         "text": "> clash verge上所有节点已失效，只能通过他们自己的app连上\n\n狗狗加速也封端了...吗",
@@ -20366,16 +20410,16 @@
   },
   {
     "id": 135,
-    "title": "流量光机场现在是不是又可以用了",
+    "title": "[机场跑路/预警] 流量光机场",
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/135",
     "createdAt": "2025-11-06T11:44:40Z",
-    "updatedAt": "2026-10-20T17:28:34Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-12-19T09:19:40Z",
+    "riskLevel": "high",
     "labels": [],
     "summary": "今天我原本用的sodacloud机场全部爆红了，然后我发现流量光机场的官网好像没问题，但是看到之前已经写是跑路了。方便查看下情况吗",
     "body": "今天我原本用的sodacloud机场全部爆红了，然后我发现流量光机场的官网好像没问题，但是看到之前已经写是跑路了。方便查看下情况吗",
-    "commentCount": 179,
+    "commentCount": 176,
     "reactionCount": 9,
     "latestComments": [
       {
@@ -20454,16 +20498,6 @@
         "createdAt": "2026-04-23T09:11:24Z"
       },
       {
-        "author": "qiyu99",
-        "text": "目前得五月份才能支持第三方订阅，现在官方的APP还挺好用的，安卓和windows亲测可用\n\nLilMosey ***@***.***> 于2026年4月23日周四 11:25写道：\n\n> *LilMosey* left a comment (limbopro/Paolujichang#135)\n> <https://github.com/limbopro/Paolujichang/issues/135#issuecomment-4301533928>\n>\n> 兄弟们别搞了，流量光机场我去年4月份买的年费，去年还行，勉勉强强可以用，今年经常用不了，节点各种崩。各种换配置，我现在已经用了一个其他的老牌✈️\n> ，大家想要可以留言。或者直接github去搜，选那种老牌✈️。 这个issue我退订了，烦得很\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/135?email_source=notifications&email_token=BASWNIIS32MRF6ZMPE4JZ7L4XGELHA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTIMZQGE2TGMZZGI4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-4301533928>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BASWNINRZZ2HL6RG2K5VKHT4XGELHAVCNFSM6AAAAACLKI4ZPWVHI2DSMVQWIX3LMV43OSLTON2WKQ3PNVWWK3TUHM2DGMBRGUZTGOJSHA>\n> .\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
-        "createdAt": "2026-04-23T06:53:40Z"
-      },
-      {
-        "author": "LilMosey",
-        "text": "兄弟们别搞了，流量光机场我去年4月份买的年费，去年还行，勉勉强强可以用，今年经常用不了，节点各种崩。各种换配置，我现在已经用了一个其他的老牌✈️，大家想要可以留言。或者直接github去搜，选那种老牌✈️。 这个issue我退订了，烦得很",
-        "createdAt": "2026-04-23T03:25:12Z"
-      },
-      {
         "author": "573867494",
         "text": "流量光机场已由永乐互联网络工作室正式接管并负责后续运营与维护\n即日起，本机场由永乐互联网络工作室正式接管。\n\n当前恢复计划如下：\n\n2026年4月16日至4月17日：优先恢复官方客户端的完整网络访问\n自接管起20天内：逐步恢复第三方订阅链接的完整网络访问\n\n后续我们将持续进行线路修复、服务优化与稳定性提升。\n感谢各位用户的耐心等待与理解支持。",
         "createdAt": "2026-04-22T12:34:43Z"
@@ -20472,11 +20506,6 @@
         "author": "573867494",
         "text": "没有跑路，网站改了\nhttps://gitee.com/quicweb/llg-url",
         "createdAt": "2026-04-22T12:32:41Z"
-      },
-      {
-        "author": "jacky464",
-        "text": "下载他最新版本的软件，今天好像又更新了，安卓我试了一下，也可以用了。\n\nyming72 ***@***.***>于2026年4月21日 周二15:48写道：\n\n> *yming72* left a comment (limbopro/Paolujichang#135)\n> <https://github.com/limbopro/Paolujichang/issues/135#issuecomment-4286798838>\n>\n> 看网站昨晚更新了Andriod 版本\n>\n> 订阅没了，不知道会不会恢复\n>\n> 订阅回来了，但是安卓app打开是白板\n>\n> 我也是一样\n>\n> 看网站昨晚更新了安卓 版本, 重新安装成功, 但运行后出现\" 在手机App中打开\n> 设置连接TV\", 不知如何操作?\n>\n> —\n> Reply to this email directly, view it on GitHub\n> <https://github.com/limbopro/Paolujichang/issues/135?email_source=notifications&email_token=BZ6CRZ7C7TB6FA26CGAU5NL4W4RUXA5CNFSNUABFM5UWIORPF5TWS5BNNB2WEL2JONZXKZKDN5WW2ZLOOQXTIMRYGY3TSOBYGM4KM4TFMFZW63VHMNXW23LFNZ2KKZLWMVXHJLDGN5XXIZLSL5RWY2LDNM#issuecomment-4286798838>,\n> or unsubscribe\n> <https://github.com/notifications/unsubscribe-auth/BZ6CRZZIV2YWODNVX3UAULL4W4RUXAVCNFSM6AAAAACLKI4ZPWVHI2DSMVQWIX3LMV43OSLTON2WKQ3PNVWWK3TUHM2DEOBWG44TQOBTHA>\n> .\n> You are receiving this because you commented.Message ID:\n> ***@***.***>\n>",
-        "createdAt": "2026-04-22T11:47:29Z"
       },
       {
         "author": "yming72",
@@ -20877,6 +20906,21 @@
         "author": "wugxxj",
         "text": "> 好家伙，今天突然想起来套餐还有点时间想尝试，直接就登不上了，没想到今年头还有直接删除旧套餐账户的。\n> \n> 服气，第一次见到这样的，比直接跑路嘴脸还吃饭。\n\n能用是能用，手机的app是坏的，不能用了，得用另外一一个机场做引荐，不过最好的话就是去官网更新一下最新的订阅，这软件老是更新官网和重置一下那个订阅",
         "createdAt": "2026-04-04T01:52:14Z"
+      },
+      {
+        "author": "Fjyyyyy",
+        "text": "好家伙，今天突然想起来套餐还有点时间想试试，直接就登不上了，没想到这年头还有直接删旧套餐账户的。\n\n服气，第一次见到这样的，比直接跑路嘴脸还恶心。",
+        "createdAt": "2026-04-01T22:27:27Z"
+      },
+      {
+        "author": "coy19891020",
+        "text": "登录一直提示“邮箱或密码错误”，新用户也不能注册了",
+        "createdAt": "2026-03-31T07:19:53Z"
+      },
+      {
+        "author": "rhh8043-arch",
+        "text": "> 刚冲的年会\n\n任何一家都不敢买年会，都是一个月一个月的买",
+        "createdAt": "2026-03-25T03:52:43Z"
       }
     ]
   },
@@ -20886,34 +20930,14 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/134",
     "createdAt": "2025-11-06T09:26:29Z",
-    "updatedAt": "2026-06-12T01:37:22Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-12-19T09:24:30Z",
+    "riskLevel": "high",
     "labels": [],
     "summary": "【机场】苏打云SodaCloud · 【不可用】暂未考察天 - ：苏打云SodaCloud ：https://sodacloud.one ：服务暂不可用 ：半年 ：200G流量不限时长 ：否 ：今日（2025.11.6）下午 ：暂未考察 2025.11.6，节点全红，官网无法访问。",
     "body": "**机场名称**：苏打云SodaCloud\n**机场网址**：https://sodacloud.one\n**机场状态**：服务暂不可用\n**已使用时长**：半年\n**近期续费套餐时长**：200G流量不限时长\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：今日（2025.11.6）下午\n**1周内的不可用天数**：暂未考察\n\n2025.11.6，节点全红，官网无法访问。",
-    "commentCount": 27,
+    "commentCount": 23,
     "reactionCount": 0,
     "latestComments": [
-      {
-        "author": "toszyrt",
-        "text": "> https://v2.suda.moe/ 跟这个是同一个吗，因为我看官网说，他们只是同名，不是同一个机场，但是我看楼上有人说，有些换个名字就又开始了，不知道是不是一个呢\n\nsuda.moe这个已经运营挺久了叭，我大概19年研二开始用的（挺喜欢网站上的ac娘哈哈",
-        "createdAt": "2026-03-02T01:57:59Z"
-      },
-      {
-        "author": "ghxiaoym",
-        "text": "> > https://v2.suda.moe/ 跟这个是同一个吗，因为我看官网说，他们只是同名，不是同一个机场，但是我看楼上有人说，有些换个名字就又开始了，不知道是不是一个呢\n> \n> 看网站的界面不像，但也可能是换皮了\n\n3q",
-        "createdAt": "2025-12-05T04:19:40Z"
-      },
-      {
-        "author": "cnzzr",
-        "text": "> https://v2.suda.moe/ 跟这个是同一个吗，因为我看官网说，他们只是同名，不是同一个机场，但是我看楼上有人说，有些换个名字就又开始了，不知道是不是一个呢\n\n看网站的界面不像，但也可能是换皮了",
-        "createdAt": "2025-12-05T01:49:32Z"
-      },
-      {
-        "author": "ghxiaoym",
-        "text": "https://v2.suda.moe/\n跟这个是同一个吗，因为我看官网说，他们只是同名，不是同一个机场，但是我看楼上有人说，有些换个名字就又开始了，不知道是不是一个呢",
-        "createdAt": "2025-12-04T04:31:36Z"
-      },
       {
         "author": "liujingboplus",
         "text": "> 那这种可以怎么维权吗？才用了没多久，无语了\n\n挂梯子就是违法的你还想维权😂",

@@ -1,5 +1,31 @@
 [
   {
+    "id": 435,
+    "title": "[机场跑路/风险反馈]：红杏云",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/435",
+    "createdAt": "2026-12-21T02:12:21Z",
+    "updatedAt": "2026-12-21T02:52:28Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】红杏云 · 【现状】无法使用 · 【不可用】7天 · 【补充】询问客服，但是客服一直用ai回复，不解决问题 - 🏷️ ： 红杏云 🔗 ： hxlove28s.cc ⏳ ：1月 💰 ：1月 📖 ： 无 📊 ： 无法使用 🕐 ：2026-12-15 ⏱️ ： 2026-12-15到现在 📅 ： 7 📞 ：否 💬 ：只有ai回应 📝 ：",
+    "body": "🏷️ **机场名称**：  红杏云\n🔗 **机场网址**：  hxlove28s.cc\n⏳ **已使用时长**：1月\n💰 **近期续费套餐时长**：1月\n📖 **机场此前使用体验**：  无\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-12-15\n⏱️ **近期不可用情况起止时间**：  2026-12-15到现在\n📅 **1周内的不可用天数**：  7\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：只有ai回应\n📝 **机场方给出的原因或说明**：无 \n📡 **所使用的运营商**：电信\n💻 **所使用的客户端**：  clash verge\n📌 **其他细节补充**：询问客服，但是客服一直用ai回复，不解决问题",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "xifeng-sama",
+        "text": "![Screenshot_20261221_100251.jpg](https://github.com/user-attachments/assets/f824a332-58a2-498a-aef3-8233d514a4c2)",
+        "createdAt": "2026-12-21T02:14:50Z"
+      }
+    ]
+  },
+  {
     "id": 434,
     "title": "[机场跑路/风险反馈]：",
     "state": "CLOSED",
@@ -236,11 +262,11 @@
   {
     "id": 423,
     "title": "[机场跑路/风险反馈]：全球云疑似跑路",
-    "state": "OPEN",
+    "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/423",
     "createdAt": "2026-12-14T02:47:49Z",
-    "updatedAt": "2026-12-18T08:57:15Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-12-21T01:10:38Z",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -249,9 +275,14 @@
     ],
     "summary": "【机场】全球云（GLOBAL CLOUD） · 【现状】无法使用 · 【不可用】2天天 · 【补充】共有两个账号，但是刚订阅的1年账号被封禁，半年内使用过程中节点timeout频率高",
     "body": "🏷️ **机场名称**：  全球云（GLOBAL CLOUD）\n🔗 **机场网址**：  dv2dsdgf.quanqiugttt1.club  \n🔄 **机场状态**：服务暂不可用,官网无法登录，客户端无法登录  \n⏳ **已使用时长**：半年  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**：  节点经常timeout，但是纯净度高  \n📊 **机场当前使用体验**：  无法使用  \n🕐 **异常开始时间**：已知是在2026.12.13 23:00  \n⏱️ **近期不可用情况起止时间**：  202612.13 ：23:00 - 2026.12.14 10.43  \n📅 **1周内的不可用天数**：  2天  \n📞 **是否能够与机场方取得联系**：否，官网进不去  \n💬 **机场方是否有回应**：否  \n📝 **机场方给出的原因或说明**：无  \n📡 **所使用的运营商**：移动  \n💻 **所使用的客户端**：  全球云自带客户端  \n📌 **其他细节补充**：共有两个账号，但是刚订阅的1年账号被封禁，半年内使用过程中节点timeout频率高",
-    "commentCount": 10,
+    "commentCount": 11,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "zz447625",
+        "text": "2026.12.21 服务已恢复，问题解决",
+        "createdAt": "2026-12-21T01:10:12Z"
+      },
       {
         "author": "zz447625",
         "text": "2026.12.18已解决部分问题，可以登录网站与账号，桌面客户端可以使用！ \n\n但是封禁的账号仍然无法使用，不清楚原因，客服未回应\n\n<img width=\"1289\" height=\"803\" alt=\"image\" src=\"https://github.com/user-attachments/assets/32b00d4f-a923-46f0-9be1-c3dfb7b86d44\" />\n\n<img width=\"558\" height=\"797\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c6344894-8045-4a07-9ad9-da9842602224\" />",
@@ -3295,7 +3326,7 @@
     "summary": "【机场】三分机场 sanfennetwork · 【现状】超时的节点不少，性价比很低，购买及上当 · 【补充】[根据三分机场用户服务协议（Terms of Service）](https://sanfennetwork.github.io/tos.html)，新购套餐后24小时内，且已使用流量少于1GB，可申请全额退款。之前存在Vless协议的VIP1套餐现已无法购买，我买了VIP3的套餐并尝试退款遭到拒绝。",
     "body": "🏷️ **机场名称**：  三分机场 sanfennetwork\n🔗 **机场网址**：  三分机场.xyz / https://sanfen.gonghailin.xin/\n🔄 **机场状态**：vip1无法购买且已购买的vip3拒绝退款\n⏳ **已使用时长**：小于24小时  \n💰 **近期续费套餐时长**：1个月\n📊 **机场当前使用体验**：  超时的节点不少，性价比很低，购买及上当 \n📞 **是否能够与机场方取得联系**：能 \n💬 **机场方是否有回应**：有，但牛头不对马嘴，tg群聊禁言\n📝 **机场方给出的原因或说明**：无，单方面违约\n📌 **其他细节补充**：[根据三分机场用户服务协议（Terms of Service）](https://sanfennetwork.github.io/tos.html)，新购套餐后24小时内，且已使用流量少于1GB，可申请全额退款。之前存在Vless协议的VIP1套餐现已无法购买，我买了VIP3的套餐并尝试退款遭到拒绝。\n\n<img width=\"1570\" height=\"1420\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/247768b4-df29-4a45-b09e-a69f76e5ca79\" />\n\n<img width=\"1688\" height=\"740\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9948d09-331f-402a-80cf-1cd4510e76f5\" />\n\n<img width=\"1454\" height=\"1288\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/be60d084-0ba1-47ac-8bc3-bfede1f8f377\" />",
     "commentCount": 1,
-    "reactionCount": 2,
+    "reactionCount": 4,
     "latestComments": [
       {
         "author": "limbopro",
@@ -10599,14 +10630,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/239",
     "createdAt": "2026-05-21T04:28:06Z",
-    "updatedAt": "2026-12-20T07:24:46Z",
+    "updatedAt": "2026-12-21T03:51:43Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】红海pro · 【不可用】7天 - ：红海pro ：https://honghai.xn--cesw6hd3s99f.com/#/login ：服务长时不可用 ：2年 ：年 ：否 ：04.10-目前250621 ：7 无法联系到客服，并且无法订阅",
     "body": "**机场名称**：红海pro \n**机场网址**：https://honghai.xn--cesw6hd3s99f.com/#/login\n**机场状态**：服务长时不可用\n**已使用时长**：2年\n**近期续费套餐时长**：年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.10-目前250621\n**1周内的不可用天数**：7\n\n无法联系到客服，并且无法订阅",
-    "commentCount": 17,
+    "commentCount": 18,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "floraQWQ",
+        "text": "复活了但是不知道是不是给gpt地址屏蔽了 速度好慢总重连",
+        "createdAt": "2026-12-21T03:51:43Z"
+      },
       {
         "author": "shinshagenseki",
         "text": "<img width=\"350\" height=\"414\" alt=\"image\" src=\"https://github.com/user-attachments/assets/0afb4742-2ca9-4192-8d6b-6b9acb2e135b\" /> 手机和电脑都能用了更新了最新的app和桌面端。但是速度好像没有以前快？我是4k流畅，现在下载东西在2~3mb/s",
@@ -11841,14 +11877,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/232",
     "createdAt": "2026-05-05T02:02:55Z",
-    "updatedAt": "2026-07-04T10:35:12Z",
-    "riskLevel": "archive",
+    "updatedAt": "2026-12-21T03:19:18Z",
+    "riskLevel": "warning",
     "labels": [],
     "summary": "【机场】瀚海vpn · 【不可用】5天 - ：瀚海vpn ：https://hanhai.app/ ：服务暂不可用 ：刚刚 ：月 ：否 ：从买来到现在5天不能用 ：5 主要是避雷，这个vpn在推特上大肆宣传，什么延迟低（50ms）夸的天花乱坠的，如今机场大家也是知道什么现状，我就轻信",
     "body": "**机场名称**：瀚海vpn\n**机场网址**：https://hanhai.app/\n**机场状态**：服务暂不可用\n**已使用时长**：刚刚\n**近期续费套餐时长**：月\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：从买来到现在5天不能用\n**1周内的不可用天数**：5\n\n主要是避雷，这个vpn在推特上大肆宣传，什么延迟低（50ms）夸的天花乱坠的，如今机场大家也是知道什么现状，我就轻信了尝试购买一个月，拿到手后实际250+延迟，几乎所有节点都打不开谷歌，更别说gemini了，后续更是发现除了越南等少数节点外其余的倍率几乎都在3倍以上，什么概念，你20块买的100G实际只有30g，而且这个倍率在你买之前完全不知道，藏的很深。在x上说了这件事后立马被拉黑。\n后续我在工单申请退款，直至昨天没有回复，到现在我官网账号已经登不上（这个不知道是官网没了还是我账号直接被ban了），在x上能直接拉黑，就这一点这家不能买！中国人不骗中国人，以上无一句虚言。",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Lirica0",
+        "text": "登不上了才看到你",
+        "createdAt": "2026-12-21T03:19:18Z"
+      },
       {
         "author": "lexvega123",
         "text": "他家说更新了IEPL专线，那20块钱100GB流量节点3倍率其实正常，现在的专线挺贵的，前两天他家官网有点问题我登不上，今天发现正常了。",
@@ -11947,7 +11988,7 @@
         "createdAt": "2026-09-25T08:12:38Z"
       },
       {
-        "author": "flybutter-danm",
+        "author": "Fly-Butter-Hilda",
         "text": "9月25日节点全部timeout",
         "createdAt": "2026-09-25T08:07:31Z"
       },
@@ -16429,19 +16470,14 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/188",
     "createdAt": "2026-03-25T01:46:34Z",
-    "updatedAt": "2026-12-20T07:18:48Z",
+    "updatedAt": "2026-12-20T07:53:29Z",
     "riskLevel": "warning",
     "labels": [],
     "summary": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
     "body": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
-    "commentCount": 14,
+    "commentCount": 13,
     "reactionCount": 4,
     "latestComments": [
-      {
-        "author": "Tworldfree",
-        "text": "我早就换了，现在用的毒蜘蛛这家，老板说他家布置了26条中转线路，反正用着一直都挺稳定",
-        "createdAt": "2026-12-20T07:18:48Z"
-      },
       {
         "author": "limbopro",
         "text": "> clash verge上所有节点已失效，只能通过他们自己的app连上\n\n狗狗加速也封端了...吗",
@@ -22031,7 +22067,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/114",
     "createdAt": "2025-08-06T07:14:23Z",
-    "updatedAt": "2026-11-26T10:07:38Z",
+    "updatedAt": "2026-12-21T06:15:23Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -22041,9 +22077,14 @@
     ],
     "summary": "【机场】海獭vpn · 【不可用】7天 - ：海獭vpn ：https://cdn.haita.org/dashboard ：跑路 ：半年 ：月付 ：否 ：上个月 ：7",
     "body": "**机场名称**：海獭vpn\n**机场网址**：https://cdn.haita.org/dashboard\n**机场状态**：跑路\n**已使用时长**：半年\n**近期续费套餐时长**：月付\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：上个月\n**1周内的不可用天数**：7\n\n<img width=\"1728\" height=\"996\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/a9a8c740-b526-441e-ae31-16c0985f4790\" />",
-    "commentCount": 46,
+    "commentCount": 47,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "ALazyLearner",
+        "text": "确实没法用",
+        "createdAt": "2026-12-21T06:15:23Z"
+      },
       {
         "author": "limbopro",
         "text": "<img width=\"1170\" height=\"1598\" alt=\"IMG_2194\" src=\"https://github.com/user-attachments/assets/db6d6161-b029-4b0a-b077-b045e7edca8d\" />\n\n提醒🔔",

@@ -1,5 +1,57 @@
 [
   {
+    "id": 444,
+    "title": "[机场跑路/风险反馈]：星岛梦",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/444",
+    "createdAt": "2026-12-25T12:14:53Z",
+    "updatedAt": "2026-12-25T12:51:55Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】星岛梦 · 【不可用】一周七天都不能用天 - 🏷️ ： 星岛梦 🔄 ：（已跑路 ⏳ ：一个月 💰 ：一年付费小包/96元 🕐 ：（如：2026-10月左右 📅 ： 一周七天都不能用 📞 ：否 💬 ：无 💻 ： 官方客户端",
+    "body": "🏷️ **机场名称**：  星岛梦\n🔄 **机场状态**：（已跑路\n⏳ **已使用时长**：一个月\n💰 **近期续费套餐时长**：一年付费小包/96元\n🕐 **异常开始时间**：（如：2026-10月左右\n📅 **1周内的不可用天数**：  一周七天都不能用\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：无\n💻 **所使用的客户端**：  官方客户端",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "统一至星岛梦活跃issue讨论 https://github.com/limbopro/Paolujichang/issues/354#issuecomment-8065783166",
+        "createdAt": "2026-12-25T12:51:46Z"
+      }
+    ]
+  },
+  {
+    "id": 443,
+    "title": "[机场跑路/风险反馈]：YKKCloud",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/443",
+    "createdAt": "2026-12-25T08:48:00Z",
+    "updatedAt": "2026-12-25T12:53:10Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】YKKCloud - 🏷️ ： YKKCloud 🔗 ： https://panel.ykkk.best/#/dashboard 🔄 ：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充） ⏳ ：1个月（如：1年） 💰",
+    "body": "🏷️ **机场名称**：  YKKCloud\n🔗 **机场网址**：  https://panel.ykkk.best/#/dashboard\n🔄 **机场状态**：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充）  \n⏳ **已使用时长**：1个月（如：1年）  \n💰 **近期续费套餐时长**：1月（如：1年）  \n🕐 **异常开始时间**：20261225 16:30左右（如：2026-08-15 20:00左右）",
+    "commentCount": 1,
+    "reactionCount": 0,
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "波动 恢复啦 圣诞快乐anyway 🎄",
+        "createdAt": "2026-12-25T12:53:10Z"
+      }
+    ]
+  },
+  {
     "id": 442,
     "title": "[机场跑路/风险反馈]：星梦岛",
     "state": "OPEN",
@@ -1548,7 +1600,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/394",
     "createdAt": "2026-11-19T20:55:36Z",
-    "updatedAt": "2026-12-23T11:12:42Z",
+    "updatedAt": "2026-12-25T15:59:37Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1558,9 +1610,14 @@
     ],
     "summary": "【机场】LinkCube · 【现状】非常垃圾 · 【不可用】2天 - 🏷️ ： LinkCube 🔗 ： https://www.linkcube.org/ 🔄 ：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。 📖 ： 非常垃圾 📊 ： 非常垃圾 ⏱️ ： 1 📅 ： 2 💻 ：",
     "body": "🏷️ **机场名称**：  LinkCube\n🔗 **机场网址**：  https://www.linkcube.org/\n🔄 **机场状态**：服务暂不可用，谷歌都用不了，时不时断线，拖慢我工作进度一整天。\n📖 **机场此前使用体验**：  非常垃圾\n📊 **机场当前使用体验**：  非常垃圾\n⏱️ **近期不可用情况起止时间**：  1\n📅 **1周内的不可用天数**：  2\n💻 **所使用的客户端**：clash",
-    "commentCount": 4,
+    "commentCount": 5,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "fly282",
+        "text": "工单有人回的，官方通过工单能联系上，每月有几次全线timeout正常，暂未发现跑路风险，个人使用体验目前最佳，已使用9个月。",
+        "createdAt": "2026-12-25T15:59:37Z"
+      },
       {
         "author": "Wideseali",
         "text": "2026.12.23，很多节点timeout",
@@ -1947,7 +2004,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/380",
     "createdAt": "2026-11-05T12:13:02Z",
-    "updatedAt": "2026-12-24T14:10:25Z",
+    "updatedAt": "2026-12-25T11:58:18Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -1957,9 +2014,14 @@
     ],
     "summary": "原贴未提供详细文字描述，请前往 GitHub 查看原贴讨论。",
     "body": "原贴未提供详细文字描述，请前往 GitHub 查看原贴讨论。",
-    "commentCount": 3,
+    "commentCount": 4,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Oliver0xfe",
+        "text": "官网能登录 能充值 但是客服端登录不了",
+        "createdAt": "2026-12-25T11:58:17Z"
+      },
       {
         "author": "Realhachi",
         "text": "2026.12.24平安夜，可以确认购买飞猫星耀版套餐，手机/电脑皆会出现用不到半个小时就节点全部掉线的情况，而且当前订单禁止提交工单反馈。避大雷各位！！\n\n<img width=\"801\" height=\"618\" alt=\"图片\" src=\"https://github.com/user-attachments/assets/15f653ac-ccaa-4110-9ff0-3cf47d30b938\" />",
@@ -2402,7 +2464,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/360",
     "createdAt": "2026-10-20T16:19:46Z",
-    "updatedAt": "2026-12-17T11:08:10Z",
+    "updatedAt": "2026-12-25T13:04:18Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2412,9 +2474,14 @@
     ],
     "summary": "【机场】飞鸟云 · 【现状】不能用 · 【不可用】1谈天 · 【补充】半个月都不稳定勉强用 - 🏷️ ： 飞鸟云 🔗 ： https://github.com/feiniaoyun/feiniaoyun 🔄 ：服务暂不可用/节点全红，工单半个月不回复，官网失效 ⏳ ：2年 💰 ：2年 📖 ： 偶有波动，总体稳定 📊 ： 不",
     "body": "🏷️ **机场名称**：  飞鸟云\n🔗 **机场网址**： https://github.com/feiniaoyun/feiniaoyun \n🔄 **机场状态**：服务暂不可用/节点全红，工单半个月不回复，官网失效 \n⏳ **已使用时长**：2年\n💰 **近期续费套餐时长**：2年  \n📖 **机场此前使用体验**：  偶有波动，总体稳定\n📊 **机场当前使用体验**：  不能用\n🕐 **异常开始时间**：2026-10-01左右，2026年10月20号全红，官网失效\n⏱️ **近期不可用情况起止时间**：2026-09月底至今  \n📅 **1周内的不可用天数**：  1谈\n📞 **是否能够与机场方取得联系**：不能  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无，工单半个月0回复\n📡 **所使用的运营商**：移动/联通/电信/  都不能用\n💻 **所使用的客户端**：  小火箭，karing，NEKOBOX\n📌 **其他细节补充**：半个月都不稳定勉强用",
-    "commentCount": 17,
+    "commentCount": 18,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "@DylanBolin42 你是不是搞错了 飞鸟云应该是这个",
+        "createdAt": "2026-12-25T13:04:18Z"
+      },
       {
         "author": "limbopro",
         "text": "<img width=\"585\" height=\"1266\" alt=\"IMG_5232\" src=\"https://github.com/user-attachments/assets/4a320bf3-23e0-425a-9200-cd232afec192\" />\n\nhttps://github.com/feiniaoyun/feiniaoyun/issues 飞鸟云仓库issue",
@@ -2718,7 +2785,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/354",
     "createdAt": "2026-10-17T12:47:56Z",
-    "updatedAt": "2026-12-18T13:59:08Z",
+    "updatedAt": "2026-12-26T04:00:58Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2728,9 +2795,24 @@
     ],
     "summary": "【机场】星岛梦 · 【现状】糟糕 · 【不可用】7天天 · 【补充】客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题 - 🏷️ ： 星岛梦 🔗 ： https://xdmgw.top/ 🔄 ：教育网无法使用 ⏳ ：1周 💰 ：1年 （192元） 📖 ： 糟糕 📊 ： 糟糕 🕐 ：自购买时间起 ⏱️ ： 自购买时间起 📅 ： 7天 📞 ：困难 ",
     "body": "🏷️ **机场名称**：  星岛梦\n🔗 **机场网址**：  https://xdmgw.top/\n🔄 **机场状态**：教育网无法使用\n⏳ **已使用时长**：1周\n💰 **近期续费套餐时长**：1年 （192元） \n📖 **机场此前使用体验**：  糟糕\n📊 **机场当前使用体验**：  糟糕\n🕐 **异常开始时间**：自购买时间起\n⏱️ **近期不可用情况起止时间**：  自购买时间起\n📅 **1周内的不可用天数**：  7天\n📞 **是否能够与机场方取得联系**：困难 \n💬 **机场方是否有回应**：部分回应 \n📝 **机场方给出的原因或说明**：教育网被屏蔽了\n📡 **所使用的运营商**：教育网\n💻 **所使用的客户端**：  windows、安卓\n📌 **其他细节补充**：客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题",
-    "commentCount": 23,
+    "commentCount": 26,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "FRATILE",
+        "text": "他妈的刚付的年费啊，用一次就用不了了，疑似诈骗，还没买的千万谨慎，96打水漂了",
+        "createdAt": "2026-12-26T04:00:58Z"
+      },
+      {
+        "author": "SUzhouTaoTao",
+        "text": "这家的稳定性就是  我说穿了 比1元的还要垃圾  什么专线都是虚假宣传",
+        "createdAt": "2026-12-26T03:22:41Z"
+      },
+      {
+        "author": "tiancizhang789-droid",
+        "text": "已经跑路了呢，节点全部timeout",
+        "createdAt": "2026-12-25T12:15:55Z"
+      },
       {
         "author": "ZS888463",
         "text": "补充一条 **2026-12-18** 的个人实测（只代表我本机/我的线路，不据此断言机场是否跑路，也不代表其他地区用户）：\n\n**机场名称**：星岛梦  \n**套餐**：超量150G 月付，优惠后实付 **¥21.25**  \n**付款时间**：2026-12-18 20:11:25（支付宝账单；收款方显示为「华阴市果鼎商贸有限公司」）  \n**使用环境**：Windows，官方客户端 xdmcloud 3.0.0\n\n### 实测情况（20:45–21:58）\n- 官方客户端能正常登录，也能看到套餐：150GB，到期 2027-01-18，共 **26 个节点**（香港、台湾、新加坡、日本、美国、马来西亚、英国）。\n- 点击连接后客户端上下行一直显示 **0 B**，本地代理端口返回 **502**；客户端节点测速 **全部 Timeout**。\n- 节点域名 `xdmsd0.jiedianwork.ink` 当时解析为 `18.177.78.215`；对该域名的 `30101–30126` 节点端口做 TCP 连接测试 **全部超时**（直连和换其他出口结果一样，DNS 未变）。\n- 用 mihomo 对 26 个节点做延迟测试，**全部返回 504**。\n- 官网公告/知识库没看到与此次不可用相关的维护或故障说明。\n- 21:58 复测 30101、30108、30113、30120、30126，仍然 TCP 超时。\n\n### 客服与退款\n- 尝试通过后台接口提交工单，提示「**当前套餐不允许发起工单**」。\n- **20:57** 在官网在线客服（Crisp）发送故障说明并申请退款 ¥21.25。\n- 截至 **21:30** 左右检查：\n  - 在线客服只有两条自动消息（“Looks like we are taking time to reply.” / “Thanks! We should reply in a few moments.”），**没有人工回复**；\n  - 刷新 QQ 邮箱收件箱（21:31）并查看垃圾箱，**没有星岛梦/Crisp 的回信**；\n  - 没有收到退款，也没有收到拒绝说明。\n- 客服页写“通常 2 小时内回复”，但到我发这条评论时还没有接到人工处理。\n\n**截图：支付宝账单（付款方式等已打码）**\n\n![星岛梦 ¥21.25 支付宝账单（已打码）](https://raw.githubusercontent.com/ZS888463/airport-review-evidence/main/evidence/xingdaomeng_alipay_bill_redacted.png)\n\n> 更新：截至 2026-12-18 21:58 仍全部超时，未恢复。后续有进展会回来更新。",
@@ -4079,11 +4161,6 @@
         "createdAt": "2026-09-28T01:34:20Z"
       },
       {
-        "author": "dinglongyuan-lijiang",
-        "text": "> 今天发现已经恢复正常了，虚惊一场。\n\n延迟太卡而且还是不稳定，频繁timeout",
-        "createdAt": "2026-09-28T01:34:20Z"
-      },
-      {
         "author": "HappyLiuXJ",
         "text": "今天发现已经恢复正常了，虚惊一场。",
         "createdAt": "2026-09-27T06:27:29Z"
@@ -4661,7 +4738,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/321",
     "createdAt": "2026-09-05T07:08:41Z",
-    "updatedAt": "2026-12-25T08:34:24Z",
+    "updatedAt": "2026-12-25T08:48:11Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -4671,9 +4748,19 @@
     ],
     "summary": "【机场】Mitce · 【现状】完全无法使用 · 【不可用】7天 - 🏷️ ： Mitce 🔗 ： mitce.io ⏳ ：一年） 💰 ：3月） 📖 ： 还行 📊 ： 完全无法使用 🕐 ：2026-08-30 12:00左右 ⏱️ ： 2026-9-5 📅 ： 7 🔄 ：是 📞 ：是 💬 ",
     "body": "🏷️ **机场名称**：  Mitce\n🔗 **机场网址**：  mitce.io\n⏳ **已使用时长**：一年）  \n💰 **近期续费套餐时长**：3月）  \n📖 **机场此前使用体验**：  还行\n📊 **机场当前使用体验**：  完全无法使用\n🕐 **异常开始时间**：2026-08-30 12:00左右\n⏱️ **近期不可用情况起止时间**：  2026-9-5\n📅 **1周内的不可用天数**：  7\n🔄 **目前是否已经恢复**：是\n📞 **是否能够与机场方取得联系**：是\n💬 **机场方是否有回应**：是\n📝 **机场方给出的原因或说明**：风控导致现在已经恢复\n📡 **所使用的运营商**：联通  \n💻 **所使用的客户端**：  Clash",
-    "commentCount": 77,
+    "commentCount": 79,
     "reactionCount": 2,
     "latestComments": [
+      {
+        "author": "Lik-Lee",
+        "text": "我当钱扔了 看小丑表演",
+        "createdAt": "2026-12-25T08:48:11Z"
+      },
+      {
+        "author": "Lik-Lee",
+        "text": "割到最后 哈哈",
+        "createdAt": "2026-12-25T08:47:34Z"
+      },
       {
         "author": "delicatemashedpotato",
         "text": "2.0之后订阅方式大改价格也大涨，节点稳定性也不如出事之前",
@@ -5909,14 +5996,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/307",
     "createdAt": "2026-08-18T01:17:40Z",
-    "updatedAt": "2026-12-25T08:30:07Z",
+    "updatedAt": "2026-12-25T08:53:03Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】龙猫云机场 · 【现状】今年开始经常断链，很卡很慢 · 【不可用】3天 · 【补充】我还在年卡内尚可使用，但是朋友在app内续费月卡后未到账，也联系不到客服，代为提交Issues，请大家谨慎续费！！！！",
     "body": "**机场名称**：  龙猫云机场\n**机场网址**：  www.totorocloud.net\n**已使用时长**：2.68年\n**近期续费套餐时长**：1年\n**机场此前使用体验：**   前两年很顺畅\n**机场当前使用体验**：  今年开始经常断链，很卡很慢\n**机场当前能否与机场方取的联系**：不能\n**近期不可用情况起止时间**：  尚可使用\n**1周内的不可用天数**：  3\n**所使用的运营商**：  电信/移动/广电\n**所使用的客户端**：   Nextin / 龙猫云_Lite\n**其他细节补充**：  我还在年卡内尚可使用，但是朋友在app内续费月卡后未到账，也联系不到客服，代为提交Issues，请大家谨慎续费！！！！",
-    "commentCount": 103,
+    "commentCount": 104,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "ariessamuelto",
+        "text": "刚刚试了一下，此刻官网打开页面失败。",
+        "createdAt": "2026-12-25T08:53:03Z"
+      },
       {
         "author": "laurallee340-bit",
         "text": "为什么app无法安装，是直接不可以用了吗",
@@ -6411,11 +6503,6 @@
         "author": "limbopro",
         "text": "> 用户 + 1。以前是一天之中总有一点时间能连通，现在是所有节点 timeout 持续 2 天了，2 天时间里没有任何一个时间能 timeout。跑路预警！\n\n官方是否有公告或者能联系上吗？",
         "createdAt": "2026-09-02T04:01:23Z"
-      },
-      {
-        "author": "luckyzachary",
-        "text": "用户 + 1。以前是一天之中总有一点时间能连通，现在是所有节点 timeout 持续 2 天了，2 天时间里没有任何一个时间能 timeout。跑路预警！",
-        "createdAt": "2026-09-02T03:14:51Z"
       }
     ]
   },
@@ -9894,14 +9981,24 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/249",
     "createdAt": "2026-05-30T16:46:54Z",
-    "updatedAt": "2026-12-25T08:45:44Z",
+    "updatedAt": "2026-12-25T08:52:31Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】飞鸟机场 · 【现状】用了它自己的客户端，安不安全不说，节点全是红的，大概从三四天前开始就这样了。它官网有一个lite版我也试了，刷新不了节点。我昨天找了客服现在还没回，估计凉了 · 【不可用】3天",
     "body": "**机场名称**： 飞鸟机场\n**机场网址**：https://web01.fbbapp.cc/\n**已使用时长**：2年（如：1年）  \n**近期续费套餐时长**：1年（如：1年）  \n**机场此前使用体验：**   体验很好，clash秒开\n**机场当前使用体验**：用了它自己的客户端，安不安全不说，节点全是红的，大概从三四天前开始就这样了。它官网有一个lite版我也试了，刷新不了节点。我昨天找了客服现在还没回，估计凉了\n**机场当前能否与机场方取的联系**：否（能/否）  \n**近期不可用情况起止时间**：2026.5.28  \n**1周内的不可用天数**： 3\n**所使用的运营商**：移动  \n**所使用的客户端**：飞鸟官网下载的客户端",
-    "commentCount": 85,
+    "commentCount": 87,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "DylanBolin42",
+        "text": "今天 16:50，飞鸟云官网登录正常，订阅更新正常，节点部分正常![Screenshot_2026-12-25-16-52-05-198_com.github.metacubex.clash.meta.jpg](https://github.com/user-attachments/assets/416f1758-353c-4257-84f1-045935651cc6)",
+        "createdAt": "2026-12-25T08:50:35Z"
+      },
+      {
+        "author": "DylanBolin42",
+        "text": "截至今天下午 16:48：\n\n1. 飞鸟云代理无法更新，报错显示找不到路由。但目前处于 6 天前更新的节点状态部分正常，仍有十余个可用。\n2. 官网依旧无法登录。\n3. Cloudflare 路由正常，但显示主机响应超时。",
+        "createdAt": "2026-12-25T08:49:47Z"
+      },
       {
         "author": "DylanBolin42",
         "text": "官方网站已显示响应超时，节点无法更新",
@@ -10488,14 +10585,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/243",
     "createdAt": "2026-05-22T12:31:16Z",
-    "updatedAt": "2026-12-25T07:58:38Z",
+    "updatedAt": "2026-12-25T09:16:27Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】Bywave · 【不可用】7天天 - 机场名称：Bywave 机场网址：https://u.bws.lol 机场状态：节点全部失效超过1个月，大概率已跑路 已使用时长：3年 近期续费套餐时长：1年 能否与机场方取的联系：TG无响应，官网只有机器人回复 不可用情况起止时间：202",
     "body": "机场名称：Bywave\n机场网址：https://u.bws.lol\n机场状态：节点全部失效超过1个月，大概率已跑路\n已使用时长：3年\n近期续费套餐时长：1年\n能否与机场方取的联系：TG无响应，官网只有机器人回复\n不可用情况起止时间：2026.03.01\n1周内的不可用天数：7天\n\n25年下半年起断连频率逐步增加，26年3月起可用节点逐步减少，4月起机场基本处于不可用状态\nemby站所有资源全挂，官网只剩机器人客服，TG无人响应",
-    "commentCount": 57,
+    "commentCount": 58,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "spoon-lz",
+        "text": "> > [@maxfong](https://github.com/maxfong) 我挂了代理也打不开啊，你用的官网地址是哪个啊\n> \n> https://u.bws.lol/\n\n我能打开推，但是打不开这个网站",
+        "createdAt": "2026-12-25T09:16:27Z"
+      },
       {
         "author": "maxfong",
         "text": "> [@maxfong](https://github.com/maxfong) 我挂了代理也打不开啊，你用的官网地址是哪个啊\n\nhttps://u.bws.lol/",
@@ -14640,7 +14742,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/199",
     "createdAt": "2026-04-07T13:16:09Z",
     "updatedAt": "2026-09-26T08:52:46Z",
-    "riskLevel": "high",
+    "riskLevel": "archive",
     "labels": [],
     "summary": "【机场】呆鹅云 · 【不可用】7天 - ：呆鹅云 ：https://fws.trysillygoose.xyz/#/login ：服务不可用 ：一季度 ：一月 ：否 ：4.1.2026 起就经常节点全红 ：7",
     "body": "**机场名称**：呆鹅云\n**机场网址**：https://fws.trysillygoose.xyz/#/login\n**机场状态**：服务不可用\n**已使用时长**：一季度\n**近期续费套餐时长**：一月\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：4.1.2026  起就经常节点全红\n**1周内的不可用天数**：7",

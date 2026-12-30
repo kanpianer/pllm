@@ -46,32 +46,12 @@
     ]
   },
   {
-    "id": 446,
-    "title": "[机场跑路/风险反馈]：飞鸟",
-    "state": "OPEN",
-    "url": "https://github.com/limbopro/Paolujichang/issues/446",
-    "createdAt": "2026-12-27T08:01:39Z",
-    "updatedAt": "2026-12-27T08:01:39Z",
-    "riskLevel": "warning",
-    "labels": [
-      {
-        "name": "观察中 👀",
-        "color": "5750e0"
-      }
-    ],
-    "summary": "【机场】Flyingbird · 【现状】糟糕 · 【补充】昨天晚上用的挺好 去充了1年费用 冲完windows和安卓版就无法使用了 获取不到任何节点。但是ios版能照常使用。重装软件 更换电脑 更换手机 更换网络都无法恢复。找客服，客服给了公式化的答复就再也不回答了。用ai查询说是",
-    "body": "🏷️ **机场名称**：  Flyingbird\n🔗 **机场网址**：  https://flyingbird.cc/\n🔄 **机场状态**：非ios都无法用\n⏳ **已使用时长**：2年\n💰 **近期续费套餐时长**：527天\n📖 **机场此前使用体验**：  一般\n📊 **机场当前使用体验**：  糟糕\n🕐 **异常开始时间**：2026年12月27日1点15分左右\n💬 **机场方是否有回应**：不回应 \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通/电信\n💻 **所使用的客户端**：  windows android ios\n📌 **其他细节补充**：昨天晚上用的挺好 去充了1年费用 冲完windows和安卓版就无法使用了 获取不到任何节点。但是ios版能照常使用。重装软件 更换电脑 更换手机 更换网络都无法恢复。找客服，客服给了公式化的答复就再也不回答了。用ai查询说是\n===================================================\n如果联系飞鸟客服，可以直接把这段发给对方：\n\nWindows 客户端已正常登录，套餐有效，但节点更新提示“配置文件下载失败，请检查订阅链接是否正确”。本地 profiles[0].url 为空，保存的订阅域名 fbdyv1.fadr501.com 已无法解析。请检查账号订阅域名是否已迁移，并重新下发有效的订阅地址。\nfbaxapi.apiv2.a047.com → 超时\nfbaxsub.web.ak005.com → 超时\n====================================================\n\n发给客服完全没有回应",
-    "commentCount": 0,
-    "reactionCount": 0,
-    "latestComments": []
-  },
-  {
     "id": 445,
-    "title": "[机场跑路/风险反馈]：飞鸟",
+    "title": "[机场跑路/风险反馈]：飞鸟机场",
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/445",
     "createdAt": "2026-12-26T14:02:10Z",
-    "updatedAt": "2026-12-26T14:14:42Z",
+    "updatedAt": "2026-12-29T13:01:50Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -80,10 +60,21 @@
       }
     ],
     "summary": "【机场】flyingbird · 【现状】现在流量异常，就算我退出所有客户端都会扣流量，改了密码也没有用，不停的扣，直到扣完为止 - 🏷️ ： flyingbird 🔗 ： https://w04.fbwebd07.cc/#/ ⏳ ： 3年 💰 ： 1年 📖 ：所有节点时不时就timeout 📊 ： 现在流量异常，就算我退出所有客户端都会扣流量，改了密码也没有用",
-    "body": "🏷️ **机场名称**：  flyingbird\n🔗 **机场网址**：  https://w04.fbwebd07.cc/#/\n⏳ **已使用时长**：  3年\n💰 **近期续费套餐时长**：  1年\n📖 **机场此前使用体验**：所有节点时不时就timeout  \n📊 **机场当前使用体验**：  现在流量异常，就算我退出所有客户端都会扣流量，改了密码也没有用，不停的扣，直到扣完为止\n🕐 **异常开始时间**：2026-12-10\n📞 **是否能够与机场方取得联系**：能联系客服，但是客户回消息很慢，态度很傲慢，不是很想解决问题，一直拖延\n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通  \n💻 **所使用的客户端**：  飞鸟官方app\n\n<img width=\"1115\" height=\"617\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f99ac087-f50d-4e58-b812-950bcd1963cf\" />\n\n<img width=\"1119\" height=\"238\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bd4b8aa7-7485-4635-b831-4d217c377e02\" />",
-    "commentCount": 0,
+    "body": "🏷️ **机场名称**：  flyingbird\n🔗 **机场网址**：  https://w04.fbwebd07.cc/#/\n⏳ **已使用时长**：  3年\n💰 **近期续费套餐时长**：  1年\n📖 **机场此前使用体验**：所有节点时不时就timeout  \n📊 **机场当前使用体验**：  现在流量异常，就算我退出所有客户端都会扣流量，改了密码也没有用，不停的扣，直到扣完为止\n🕐 **异常开始时间**：2026-12-10\n📞 **是否能够与机场方取得联系**：能联系客服，但是客户回消息很慢，态度很傲慢，不是很想解决问题，一直拖延\n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无\n📡 **所使用的运营商**：联通  \n💻 **所使用的客户端**：  飞鸟官方app\n\n<img width=\"1115\" height=\"617\" alt=\"image\" src=\"https://github.com/user-attachments/assets/f99ac087-f50d-4e58-b812-950bcd1963cf\" />\n\n<img width=\"1119\" height=\"238\" alt=\"image\" src=\"https://github.com/user-attachments/assets/bd4b8aa7-7485-4635-b831-4d217c377e02\" />\n\n***",
+    "commentCount": 2,
     "reactionCount": 0,
-    "latestComments": []
+    "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "> 🏷️ 机场名称： Flyingbird\n🔗 机场网址： https://flyingbird.cc/\n🔄 机场状态：非ios都无法用\n⏳ 已使用时长：2年\n💰 近期续费套餐时长：527天\n📖 机场此前使用体验： 一般\n📊 机场当前使用体验： 糟糕\n🕐 异常开始时间：2026年12月27日1点15分左右\n⏱️ 近期不可用情况起止时间：\n📅 1周内的不可用天数：\n📞 是否能够与机场方取得联系：\n💬 机场方是否有回应：不回应\n📝 机场方给出的原因或说明：无\n📡 所使用的运营商：联通/电信\n💻 所使用的客户端： windows android ios\n📌 其他细节补充：昨天晚上用的挺好 去充了1年费用 冲完windows和安卓版就无法使用了 获取不到任何节点。但是ios版能照常使用。重装软件 更换电脑 更换手机 更换网络都无法恢复。找客服，客服给了公式化的答复就再也不回答了。用ai查询说是\n如果联系飞鸟客服，可以直接把这段发给对方：\nWindows 客户端已正常登录，套餐有效，但节点更新提示“配置文件下载失败，请检查订阅链接是否正确”。本地 profiles[0].url 为空，保存的订阅域名 [fbdyv1.fadr501.com](http://fbdyv1.fadr501.com/) 已无法解析。请检查账号订阅域名是否已迁移，并重新下发有效的订阅地址。\n[fbaxapi.apiv2.a047.com](http://fbaxapi.apiv2.a047.com/) → 超时\n[fbaxsub.web.ak005.com](http://fbaxsub.web.ak005.com/) → 超时\n发给客服完全没有回应\n\n@catalysia 12.27.2026",
+        "createdAt": "2026-12-29T13:01:50Z"
+      },
+      {
+        "author": "limbopro",
+        "text": "> 🏷️ 机场名称： 飞鸟\n🔗 机场网址： https://flyingbird.pro/\n🔄 机场状态：服务暂不可用\n⏳ 已使用时长：2年\n💰 近期续费套餐时长：1年\n📖 机场此前使用体验： 高峰时间段不行，平时还可以\n📊 机场当前使用体验： 无法使用\n🕐 异常开始时间：2026-12-27 14:00左右\n⏱️ 近期不可用情况起止时间： 2026-12-27 -至今\n📅 1周内的不可用天数： 偶尔使用，12-27发现无法获取节点\n📞 是否能够与机场方取得联系：能\n💬 机场方是否有回应：模板回复\n📝 机场方给出的原因或说明：网路恢复，没有问题，可更新节点。\n无可用节点请用管理模式（电脑右键，打开以管理员模式）进行登录\n切换自己本地网络联通移动wifi.\n退出重新登录，卸载重新安装，重启设备，都可以获取到节点线路。\n📡 所使用的运营商：（移动/联通/电信/其他）\n💻 所使用的客户端： 飞鸟官方app最新版\n📌 其他细节补充：\n\n@superpenshine",
+        "createdAt": "2026-12-29T12:53:40Z"
+      }
+    ]
   },
   {
     "id": 444,
@@ -117,7 +108,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/443",
     "createdAt": "2026-12-25T08:48:00Z",
-    "updatedAt": "2026-12-25T12:53:10Z",
+    "updatedAt": "2026-12-30T05:10:57Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -127,9 +118,14 @@
     ],
     "summary": "【机场】YKKCloud - 🏷️ ： YKKCloud 🔗 ： https://panel.ykkk.best/#/dashboard 🔄 ：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充） ⏳ ：1个月（如：1年） 💰",
     "body": "🏷️ **机场名称**：  YKKCloud\n🔗 **机场网址**：  https://panel.ykkk.best/#/dashboard\n🔄 **机场状态**：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充）  \n⏳ **已使用时长**：1个月（如：1年）  \n💰 **近期续费套餐时长**：1月（如：1年）  \n🕐 **异常开始时间**：20261225 16:30左右（如：2026-08-15 20:00左右）",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "AMAwatermelon",
+        "text": "全红了",
+        "createdAt": "2026-12-30T05:10:57Z"
+      },
       {
         "author": "limbopro",
         "text": "波动 恢复啦 圣诞快乐anyway 🎄",
@@ -1559,11 +1555,11 @@
   {
     "id": 397,
     "title": "[机场跑路/风险反馈]：红叶机场",
-    "state": "OPEN",
+    "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/397",
     "createdAt": "2026-11-22T03:32:50Z",
-    "updatedAt": "2026-11-23T08:05:35Z",
-    "riskLevel": "warning",
+    "updatedAt": "2026-12-30T07:17:34Z",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -1572,9 +1568,14 @@
     ],
     "summary": "【机场】红叶机场 · 【现状】无法使用 · 【不可用】2周天 - 🏷️ ： 红叶机场 🔗 ： www.红叶.site 🔄 ：已跑路 ⏳ ：半年 💰 ：三个月 📖 ： 一般 📊 ： 无法使用 🕐 ：2026年11月 ⏱️ ： 2026年11月 📅 ： 2周 📞 ：否 💬 ：否 📝 ：否",
     "body": "🏷️ **机场名称**：  红叶机场\n🔗 **机场网址**：  www.红叶.site\n🔄 **机场状态**：已跑路\n⏳ **已使用时长**：半年\n💰 **近期续费套餐时长**：三个月\n📖 **机场此前使用体验**：  一般\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026年11月\n⏱️ **近期不可用情况起止时间**：  2026年11月\n📅 **1周内的不可用天数**：  2周\n📞 **是否能够与机场方取得联系**：否\n💬 **机场方是否有回应**：否\n📝 **机场方给出的原因或说明**：否",
-    "commentCount": 1,
+    "commentCount": 2,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "qoderwork",
+        "text": "还能用",
+        "createdAt": "2026-12-29T11:02:55Z"
+      },
       {
         "author": "trrywui",
         "text": "确实跑路了，我上午付完款发现全超时，有坛友给我发这个仓库我才看到这个issue，机场现在就6个节点，全超时。不用观察了，防止更多人付款被骗。\n<img width=\"1179\" height=\"1788\" alt=\"IMG_2478\" src=\"https://github.com/user-attachments/assets/d0efebb1-0dab-447a-acf9-1413db17ff26\" />",
@@ -3385,19 +3386,32 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/350",
     "createdAt": "2026-10-14T05:59:27Z",
-    "updatedAt": "2026-12-24T07:07:49Z",
+    "updatedAt": "2026-12-30T03:41:17Z",
     "riskLevel": "warning",
     "labels": [
       {
         "name": "观察中 👀",
         "color": "5750e0"
+      },
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
+      },
+      {
+        "name": "跑路预警 🚨",
+        "color": "f97316"
       }
     ],
     "summary": "【机场】唯兔云 · 【现状】无法使用 · 【补充】之前经常无法用，退费不给退！现在完全不可用，联系不上！ - 🏷️ ： 唯兔云 🔗 ： https://yyo649929.v2yunvipaff.com/#/ 🔄 ：服务暂不可用 ⏳ ：半个月 💰 ： 3年 📖 ： 差，经常用不了 📊 ： 无法使用 🕐 ： 九月底 📞 ：不确定 💬",
     "body": "🏷️ **机场名称**：  唯兔云\n🔗 **机场网址**：  https://yyo649929.v2yunvipaff.com/#/\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**：半个月\n💰 **近期续费套餐时长**： 3年  \n📖 **机场此前使用体验**：   差，经常用不了\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**： 九月底\n📞 **是否能够与机场方取得联系**：不确定  \n💬 **机场方是否有回应**：无\n📡 **所使用的运营商**：移动、电信  \n💻 **所使用的客户端**：  mac、android\n📌 **其他细节补充**：之前经常无法用，退费不给退！现在完全不可用，联系不上！",
-    "commentCount": 16,
+    "commentCount": 17,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "ititchuan",
+        "text": "确实都在准备跑路了，全部不能用，一到晚上就不行，真是不该买包年的，还是换其他的吧。",
+        "createdAt": "2026-12-30T02:24:57Z"
+      },
       {
         "author": "K1763928",
         "text": "已经长久无法使用了，官网显示线路畅通是假的，实际全部time out ,强制让用私人软件不让导出的基本都是待跑路",
@@ -6142,7 +6156,7 @@
         "createdAt": "2026-11-03T14:15:05Z"
       },
       {
-        "author": "1111esaese",
+        "author": "ghost",
         "text": "win11更新最新客户端后连续两天全节点超时",
         "createdAt": "2026-11-02T12:02:35Z"
       },
@@ -6547,7 +6561,7 @@
         "createdAt": "2026-09-04T07:13:46Z"
       },
       {
-        "author": "1111esaese",
+        "author": "ghost",
         "text": "> 2026-9-4日，我是龙猫云年会员，3天节点打不开，和人工客服咨询，还封禁我IP，我怎么维权？\n\n没办法，只能认栽，科学上网本不合法",
         "createdAt": "2026-09-04T07:12:05Z"
       },
@@ -11099,14 +11113,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/239",
     "createdAt": "2026-05-21T04:28:06Z",
-    "updatedAt": "2026-12-21T03:51:43Z",
+    "updatedAt": "2026-12-29T14:29:13Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】红海pro · 【不可用】7天 - ：红海pro ：https://honghai.xn--cesw6hd3s99f.com/#/login ：服务长时不可用 ：2年 ：年 ：否 ：04.10-目前250621 ：7 无法联系到客服，并且无法订阅",
     "body": "**机场名称**：红海pro \n**机场网址**：https://honghai.xn--cesw6hd3s99f.com/#/login\n**机场状态**：服务长时不可用\n**已使用时长**：2年\n**近期续费套餐时长**：年\n**能否与机场方取的联系**：否\n**不可用情况起止时间**：04.10-目前250621\n**1周内的不可用天数**：7\n\n无法联系到客服，并且无法订阅",
-    "commentCount": 18,
+    "commentCount": 19,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "xxx1320",
+        "text": "今天更新了5.1.0，照样是一坨屎。",
+        "createdAt": "2026-12-29T14:29:13Z"
+      },
       {
         "author": "floraQWQ",
         "text": "复活了但是不知道是不是给gpt地址屏蔽了 速度好慢总重连",
@@ -15095,7 +15114,7 @@
         "createdAt": "2026-11-02T12:05:12Z"
       },
       {
-        "author": "1111esaese",
+        "author": "ghost",
         "text": "win11更新了最新的肥猫云客户端，已经全部节点超时两天了",
         "createdAt": "2026-11-02T12:00:28Z"
       },
@@ -16994,14 +17013,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/188",
     "createdAt": "2026-03-25T01:46:34Z",
-    "updatedAt": "2026-12-20T07:53:29Z",
+    "updatedAt": "2026-12-29T12:21:00Z",
     "riskLevel": "warning",
     "labels": [],
     "summary": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
     "body": "本着相信clash verge的推荐,刚开始试用的时候感觉还不错,比流量光快,可是当买了套餐后,那节点垃圾的,连谷歌都上不去,不是在更新节点,就是在换节点,巨垃圾",
-    "commentCount": 13,
+    "commentCount": 14,
     "reactionCount": 4,
     "latestComments": [
+      {
+        "author": "iiaa123",
+        "text": "一个打广告的不要相信，收着钱，他们清楚呢",
+        "createdAt": "2026-12-29T12:21:00Z"
+      },
       {
         "author": "limbopro",
         "text": "> clash verge上所有节点已失效，只能通过他们自己的app连上\n\n狗狗加速也封端了...吗",

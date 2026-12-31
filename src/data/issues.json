@@ -1,5 +1,25 @@
 [
   {
+    "id": 451,
+    "title": "[机场跑路/风险反馈]：边缘节点 EdgeNova 严重避坑：连上不走流量、服务完全不可用、拒绝退款",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/451",
+    "createdAt": "2026-12-31T07:17:01Z",
+    "updatedAt": "2026-12-31T07:20:30Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】边缘节点 EdgeNova - 🏷️ ：边缘节点 EdgeNova 🔗 ：edgenova.top / edgenova.cc 🔄 ：服务完全不可用，售后拒绝退款（风险反馈，非跑路定性） ⏳ ：购买当天即不可用，一分钟都没正常用上 💰 ：限时体验月付小包，2026",
+    "body": "🏷️ **机场名称**：边缘节点 EdgeNova\n🔗 **机场网址**：edgenova.top / edgenova.cc\n🔄 **机场状态**：服务完全不可用，售后拒绝退款（风险反馈，非跑路定性）\n⏳ **已使用时长**：购买当天即不可用，一分钟都没正常用上\n💰 **套餐**：限时体验月付小包，2026-12-31 支付宝购买\n📖 **使用体验**：极差。购买后才发现不支持 Shadowrocket 订阅导入，只能用自家客户端；客户端装上就是摆设。\n📊 **当前情况**：Mac 客户端连接日本节点显示延迟 68ms，纯属假象——流量始终为 0B，网页全部打不开，测速直接为 0。智能分流、全局代理、更换节点，全部无效，节点一律 timeout。同一网络下其他代理服务日本节点完全正常，问题百分之百在这家自己。套餐流量用量为 0，因为根本用不了。\n🕐 **异常开始时间**：2026-12-31 购买后立即出现，至今未恢复\n💬 **机场方回应**：客服先甩锅本地网络，被事实打脸后称“上报”，拖了数小时最后回复“虚拟产品暂不支持退款”，让用户自己去找支付宝。态度敷衍，毫无解决意愿。\n📝 **特别指出**：其官网 FAQ 白纸黑字写明购买 7 天内、流量用量不超过 10GB 可申请退款。本人购买当天、用量为 0，完全符合其公布条件，照样被拒绝。官网条款形同虚设，写出来就是骗人下单的。\n📡 **所使用的运营商**：上海电信千兆宽带\n💻 **所使用的客户端**：官方 Mac 客户端 V2.2.3\n📌 **警告后来者**：已向支付宝提交申诉，订单、0 流量、测速失败、客服拒绝退款的截图证据齐全。这家的客户端可能连上不走流量，售后拒绝退款，官网退款承诺不兑现。强烈不建议购买，尤其不要年付、不要买永久流量包，钱进去就别想拿回来。\n\n---\n\n## English Version\n\n🏷️ **Provider**: EdgeNova （边缘节点）\n🔗 **Website**: edgenova.top / edgenova.cc\n🔄 **Status**: Service completely unusable, refund refused (risk report, not a confirmed exit scam)\n⏳ **Usage period**: Unusable from day one; never worked for a single minute\n💰 **Plan**: Limited-time trial monthly package, purchased via Alipay on 2026-12-31\n📖 **Experience**: Terrible. Only after paying did I find out it does not support Shadowrocket subscription import; you are forced to use their own client, and the client is useless.\n📊 **Current situation**: The Mac client connects to a Japan node showing 68ms latency, which is fake — traffic stays at 0B, no web page loads, speed test reads 0. Smart routing, global proxy, and switching nodes all fail; every node times out. Other proxy services work perfectly on the same network, so the problem is entirely on their side. My data usage is 0 because the service simply does not work.\n🕐 **Problem started**: Immediately after purchase on 2026-12-31, still unresolved\n💬 **Provider response**: Support first blamed my local network, then said they would \"escalate\", and after hours replied \"virtual products are non-refundable\" and told me to go to Alipay myself. Dismissive, with zero intention to fix anything.\n📝 **Key point**: Their own website FAQ clearly states refunds are available within 7 days of purchase if data usage is under 10GB. I bought it the same day with 0 usage, fully meeting their stated conditions, and was still refused. Their published refund policy is a lie to get people to pay.\n📡 **ISP**: Shanghai Telecom gigabit broadband\n💻 **Client**: Official Mac client V2.2.3\n📌 **Warning**: I have filed a dispute with Alipay. Screenshots of the order, 0 traffic, failed speed tests, and the refund refusal are all saved. This provider's client may connect without passing any traffic, support refuses refunds, and their refund promise is not honored. Strongly do not buy, especially not annual plans or lifetime data packages — once your money goes in, you will not get it back.",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 449,
     "title": "[机场跑路/风险反馈] 帆桥（fanqiao.net）",
     "state": "OPEN",
@@ -108,7 +128,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/443",
     "createdAt": "2026-12-25T08:48:00Z",
-    "updatedAt": "2026-12-30T05:10:57Z",
+    "updatedAt": "2026-12-30T12:57:39Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -118,9 +138,14 @@
     ],
     "summary": "【机场】YKKCloud - 🏷️ ： YKKCloud 🔗 ： https://panel.ykkk.best/#/dashboard 🔄 ：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充） ⏳ ：1个月（如：1年） 💰",
     "body": "🏷️ **机场名称**：  YKKCloud\n🔗 **机场网址**：  https://panel.ykkk.best/#/dashboard\n🔄 **机场状态**：服务暂不可用，所有节点断连，官网大量报错（已跑路/服务暂不可用/或在其他细节补充处补充）  \n⏳ **已使用时长**：1个月（如：1年）  \n💰 **近期续费套餐时长**：1月（如：1年）  \n🕐 **异常开始时间**：20261225 16:30左右（如：2026-08-15 20:00左右）",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "> 全红了\n\n波动或短时维护 我下午用是好的 。\n\n如果到现在你还是全红建议优先提交工单反馈让机场协助排查，官网-更多-工单系统(**特别是新用户**)，⚠️注意不要与他人共享订阅，可能触发风控。如果还没提交工单，可按下述模版提交工单让机场协助排查解决。\n\n\n\n模版仅作示例，*工单尽量提供尽可能多的有用信息 \n```\n\n标题 【网络故障反馈】地区 运营商 问题描述等等 \n使用设备：\n操作系统：\n使用客户端及版本：\n所在地区：\n网络运营商：电信/移动/联通\n网络类型：Wi-Fi / 4G / 5G\n故障节点：\n故障发生时间：\n故障现象：\n影响范围：全部节点 / 部分节点\n是否切换网络测试：\n切换网络后的结果：\n错误提示如有：\n请协助排查是否存在节点故障、线路拥塞、运营商路由异常或其他网络连接问题。\n```",
+        "createdAt": "2026-12-30T12:57:39Z"
+      },
       {
         "author": "AMAwatermelon",
         "text": "全红了",
@@ -984,7 +1009,7 @@
     "state": "CLOSED",
     "url": "https://github.com/limbopro/Paolujichang/issues/409",
     "createdAt": "2026-11-29T00:55:55Z",
-    "updatedAt": "2026-12-22T12:43:48Z",
+    "updatedAt": "2026-12-30T13:58:19Z",
     "riskLevel": "archive",
     "labels": [
       {
@@ -994,9 +1019,14 @@
     ],
     "summary": "【机场】魔法喵 · 【现状】无法使用 · 【不可用】4天 - 🏷️ ： 魔法喵 🔗 ： mofacga.com 🔄 ：服务暂不可用 ⏳ ： 2个月 💰 ： 1月 📖 ： 经常节点全红,连接失败 📊 ： 无法使用 🕐 ：2026-11-26 12:00左右后就无法使用了 ⏱️ ： 4天 \ud83d",
     "body": "🏷️ **机场名称**：  魔法喵\n🔗 **机场网址**：  mofacga.com\n🔄 **机场状态**：服务暂不可用  \n⏳ **已使用时长**： 2个月 \n💰 **近期续费套餐时长**： 1月\n📖 **机场此前使用体验**：  经常节点全红,连接失败\n📊 **机场当前使用体验**：  无法使用\n🕐 **异常开始时间**：2026-11-26 12:00左右后就无法使用了 \n⏱️ **近期不可用情况起止时间**：  4天\n📅 **1周内的不可用天数**：  4\n📞 **是否能够与机场方取得联系**：不确定\n📝 **机场方给出的原因或说明**：说是网站维护中,两天前就是维护中界面  \n💻 **所使用的客户端**：  FlClash",
-    "commentCount": 18,
+    "commentCount": 19,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "eryang524",
+        "text": "这傻逼机场每到月底就不稳定,成片的红",
+        "createdAt": "2026-12-30T13:58:19Z"
+      },
       {
         "author": "tjsky",
         "text": "> 今天上线发现给我续了15天,不知道是bug还是什么\n\n公告说是维护补偿，统一给了15天时长和30%的流量额度。",
@@ -2856,7 +2886,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/354",
     "createdAt": "2026-10-17T12:47:56Z",
-    "updatedAt": "2026-12-28T13:03:45Z",
+    "updatedAt": "2026-12-31T01:33:28Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2878,9 +2908,29 @@
     ],
     "summary": "【机场】星岛梦 · 【现状】糟糕 · 【不可用】7天天 · 【补充】客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题 - 🏷️ ： 星岛梦 🔗 ： https://xdmgw.top/ 🔄 ：教育网无法使用 ⏳ ：1周 💰 ：1年 （192元） 📖 ： 糟糕 📊 ： 糟糕 🕐 ：自购买时间起 ⏱️ ： 自购买时间起 📅 ： 7天 📞 ：困难 ",
     "body": "🏷️ **机场名称**：  星岛梦\n🔗 **机场网址**：  https://xdmgw.top/\n🔄 **机场状态**：教育网无法使用\n⏳ **已使用时长**：1周\n💰 **近期续费套餐时长**：1年 （192元） \n📖 **机场此前使用体验**：  糟糕\n📊 **机场当前使用体验**：  糟糕\n🕐 **异常开始时间**：自购买时间起\n⏱️ **近期不可用情况起止时间**：  自购买时间起\n📅 **1周内的不可用天数**：  7天\n📞 **是否能够与机场方取得联系**：困难 \n💬 **机场方是否有回应**：部分回应 \n📝 **机场方给出的原因或说明**：教育网被屏蔽了\n📡 **所使用的运营商**：教育网\n💻 **所使用的客户端**：  windows、安卓\n📌 **其他细节补充**：客服回复及其缓慢，基本一两个小时回一句话，退款迟迟无法解决，不正面回答问题",
-    "commentCount": 28,
+    "commentCount": 32,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Cevoiy",
+        "text": "> 甚至月付订单不让我创建工单？都不用感觉，100%跑路了\n\n我前几个小时还用了一会 然后完全用不了了 去支付宝申诉一下吧",
+        "createdAt": "2026-12-30T19:25:43Z"
+      },
+      {
+        "author": "Cevoiy",
+        "text": "> 甚至月付订单不让我创建工单？都不用感觉，100%跑路了\n\n我前几个小时还用了一会 然后完全用不了了 去支付宝申诉一下吧",
+        "createdAt": "2026-12-30T19:25:20Z"
+      },
+      {
+        "author": "Wangwingy",
+        "text": "甚至月付订单不让我创建工单？都不用感觉，100%跑路了",
+        "createdAt": "2026-12-30T15:49:00Z"
+      },
+      {
+        "author": "Wangwingy",
+        "text": "woc我刚买了月付，也是全部timeout，我以为是新疆地区的问题没想到大家这么多都是这种情况，服了，真恶心啊这种骗子",
+        "createdAt": "2026-12-30T15:37:02Z"
+      },
       {
         "author": "zhaixiaowai",
         "text": "> 他妈的刚付的年费啊，用一次就用不了了，疑似诈骗，还没买的千万谨慎，96打水漂了\n\n去支付渠道那边申请退款,对订单发起异议",
@@ -5326,7 +5376,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/319",
     "createdAt": "2026-09-04T08:32:38Z",
-    "updatedAt": "2026-12-01T14:42:16Z",
+    "updatedAt": "2026-12-31T05:45:34Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -5336,9 +5386,14 @@
     ],
     "summary": "【机场】良心云 - 🏷️ ： 良心云 🔗 ： https://xn--9kqz23b19z.com/",
     "body": "<img width=\"858\" height=\"958\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/f81a286f-e0c7-4246-8f9d-56482066f401\" />\n\n🏷️ **机场名称**：  良心云\n🔗 **机场网址**：  https://xn--9kqz23b19z.com/",
-    "commentCount": 28,
+    "commentCount": 29,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "devy502",
+        "text": "查完了：是良心云那边拒绝，不是本机问题。\n\n证据很清楚：\n\n- 我点了一次良心云更新，报错是 403 Forbidden。意思是请求已经到了良心云服务器，服务器明确拒绝给订阅。不是网络不通、不是域名被挡，也不是你脚本规则的问题，那些报错长得完全不一样。\n- 订阅页只有一份良心云卡，最后更新是 13 天前，流量还是旧的，到期时间是空的。也就是说你说的\"已导入\"没落到这张卡上——要么导入时就失败了，要么卡里存的还是重置前的旧链接。重置后旧链接作废，服务器就回 403，这个嫌疑最大。",
+        "createdAt": "2026-12-31T05:45:34Z"
+      },
       {
         "author": "PATB2425110",
         "text": "11月买了，有半个月用不了，后面一周倒是畅快",
@@ -16410,14 +16465,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/191",
     "createdAt": "2026-03-26T05:48:52Z",
-    "updatedAt": "2026-11-03T00:04:36Z",
+    "updatedAt": "2026-12-30T09:11:54Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】忍者云（Renzhe Cloud） - ：忍者云（Renzhe Cloud） ：renzhe.cloud ：服务暂不可用 全部连接爆红，是不是这机场不能用了。上来问一下。",
     "body": "**机场名称**：忍者云（Renzhe Cloud）\n**机场网址**：renzhe.cloud\n**机场状态**：服务暂不可用\n全部连接爆红，是不是这机场不能用了。上来问一下。",
-    "commentCount": 76,
+    "commentCount": 75,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "yuantongkang",
+        "text": "很垃圾 又挂了，",
+        "createdAt": "2026-12-30T09:11:54Z"
+      },
       {
         "author": "CC-Barbie77",
         "text": "> 31\\. 挂 2 天了\n我老用户又傻傻的更新了他们的什么甄选版本，前几周网速只有100多kbs，受不了，自己搭了一个，再也不用求别人了，和机场说再见了",

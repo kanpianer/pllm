@@ -743,7 +743,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/418",
     "createdAt": "2026-12-06T02:02:28Z",
-    "updatedAt": "2026-12-29T03:24:15Z",
+    "updatedAt": "2027-01-01T01:10:14Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -753,9 +753,14 @@
     ],
     "summary": "【机场】天行DPN · 【现状】不能使用 · 【不可用】7天 · 【补充】官方的telegram已经消失了  但是网站还在 且可以充值 - 🏷️ ： 天行DPN 🔗 ： https://wt6xb.buzz/ 🔄 ： 服务暂不可用 ⏳ ：1年 💰 ：永久套餐 （定额的） 📖 ： 可以 📊 ： 不能使用 🕐 ：2026-11-01 20:00左右 ⏱️ ： 已有一个",
     "body": "🏷️ **机场名称**：  天行DPN  \n🔗 **机场网址**：  https://wt6xb.buzz/  \n🔄 **机场状态**：  服务暂不可用  \n⏳ **已使用时长**：1年  \n💰 **近期续费套餐时长**：永久套餐  （定额的）  \n📖 **机场此前使用体验**：  可以\n📊 **机场当前使用体验**： 不能使用 \n🕐 **异常开始时间**：2026-11-01 20:00左右  \n⏱️ **近期不可用情况起止时间**：  已有一个多月\n📅 **1周内的不可用天数**：7  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：无    \n📡 **所使用的运营商**：其他    \n💻 **所使用的客户端**：  Flclash  \n📌 **其他细节补充**：官方的telegram已经消失了  但是网站还在 且可以充值\nhttps://txdpn.top/这个是他的永久网站",
-    "commentCount": 2,
+    "commentCount": 3,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "Lumarex",
+        "text": "现在连订阅和购买订阅也不见了，其他的网站连登录都登录不上了",
+        "createdAt": "2027-01-01T01:10:14Z"
+      },
       {
         "author": "Lumarex",
         "text": "> 如何了？\n\n依旧是不能使用",
@@ -871,19 +876,38 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/414",
     "createdAt": "2026-12-03T08:28:54Z",
-    "updatedAt": "2026-12-19T15:27:08Z",
+    "updatedAt": "2027-01-01T02:21:43Z",
     "riskLevel": "warning",
     "labels": [
       {
         "name": "观察中 👀",
         "color": "5750e0"
+      },
+      {
+        "name": "持续异常 ⚠️",
+        "color": "f59e0b"
       }
     ],
     "summary": "【机场】二猫云 · 【现状】尤其差 · 【不可用】7天 · 【补充】充值前比对了很多家，二猫云是很多机场推荐的前几位，有几个还是榜首，登陆官网以后感觉很卡，因为贪便宜买了一年96的套餐，即8月每个月，不然要25元每月，下载windows以后登录即发现所有节点都是timeout，网页版本所有节点都是绿色，明显是假的节点，试过了有线无线手机网络，都没法搜索到哪怕一个可用的节点，同时在官网提交工单和机器人对话均无法取得联系。连续在机器人账号下",
     "body": "🏷️ **机场名称**：  二猫云  \n🔗 **机场网址**：  https://rfmtfhrb.erercatbiu.ink  \n🔄 **机场状态**：已跑路    \n⏳ **已使用时长**：0小时  \n💰 **近期续费套餐时长**：1年  \n📖 **机场此前使用体验**： 首次充值即跑路  \n📊 **机场当前使用体验**：  尤其差  \n🕐 **异常开始时间**：2026年12月1日  \n⏱️ **近期不可用情况起止时间**：  2026年12月1日  \n📅 **1周内的不可用天数**：  7  \n📞 **是否能够与机场方取得联系**：否  \n💬 **机场方是否有回应**：无  \n📝 **机场方给出的原因或说明**：没有回应  \n📡 **所使用的运营商**：电信  \n📌 **其他细节补充**：充值前比对了很多家，二猫云是很多机场推荐的前几位，有几个还是榜首，登陆官网以后感觉很卡，因为贪便宜买了一年96的套餐，即8月每个月，不然要25元每月，下载windows以后登录即发现所有节点都是timeout，网页版本所有节点都是绿色，明显是假的节点，试过了有线无线手机网络，都没法搜索到哪怕一个可用的节点，同时在官网提交工单和机器人对话均无法取得联系。连续在机器人账号下沟通无果，点击付款查看别的套餐情况，看了一下目前100元100G的和年付的价格，点第一个时候会显示扣减，点到第二个，发现账号被拉黑，不确定是否是主观行为。目前处于服了一年的前一秒钟都没使用的状态，大家避雷这家。千万不要相信机场推荐。",
-    "commentCount": 6,
+    "commentCount": 9,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "zx05130105",
+        "text": "已跑路节点一点都连不上",
+        "createdAt": "2026-12-31T19:31:34Z"
+      },
+      {
+        "author": "crowHacker",
+        "text": "<img width=\"1557\" height=\"295\" alt=\"image\" src=\"https://github.com/user-attachments/assets/ba2377b9-a3f4-4ed7-a146-ce80a4a3eba6\" />\n\n<img width=\"2072\" height=\"1211\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c1979550-816a-4092-88ce-ace17322b2be\" />\n\n<img width=\"2460\" height=\"1262\" alt=\"image\" src=\"https://github.com/user-attachments/assets/659600d4-36ed-4278-bf06-1cb67e8d1343\" />\n\n<img width=\"2466\" height=\"1271\" alt=\"image\" src=\"https://github.com/user-attachments/assets/12a6b269-0952-4725-a484-8475e54dadb4\" />\n\n<img width=\"2461\" height=\"1268\" alt=\"image\" src=\"https://github.com/user-attachments/assets/dba3920a-1f39-42cf-88e0-569a9ca0f514\" />\n\n<img width=\"2456\" height=\"1266\" alt=\"image\" src=\"https://github.com/user-attachments/assets/71bcb9f1-6f75-4566-ad89-6e56683938a3\" />",
+        "createdAt": "2026-12-31T10:08:28Z"
+      },
+      {
+        "author": "crowHacker",
+        "text": "这个机场跑路了，我提交的两次工单都给我闭了，网页上面显示正常，实际使用全线飘红，傻逼机场",
+        "createdAt": "2026-12-31T10:04:43Z"
+      },
       {
         "author": "Zake95",
         "text": "一样是从帖子推荐看到的，不过每个帖子上的所谓官网链接都是跳到一个线路检测页面，那个地址我看着都不是正经地址，然后去搜了二猫云官网，啥地址都有，还是pass这家吧",
@@ -2514,7 +2538,7 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/363",
     "createdAt": "2026-10-27T13:36:41Z",
-    "updatedAt": "2026-12-29T05:54:42Z",
+    "updatedAt": "2026-12-31T14:54:40Z",
     "riskLevel": "warning",
     "labels": [
       {
@@ -2524,9 +2548,14 @@
     ],
     "summary": "【机场】Now加速 - 🏷️ ： Now加速 🔗 ： https://www.noww.cc/ 🔄 ：乱封账号，还不给解封 ⏳ ：2个月 💰 ：不限时流量 📖 ： 还行 🕐 ：2026年10月18日 📞 ：能 💬 ：部分回应 📝 ：一直问我要资料",
     "body": "🏷️ **机场名称**：  Now加速  \n🔗 **机场网址**：  https://www.noww.cc/  \n🔄 **机场状态**：乱封账号，还不给解封  \n⏳ **已使用时长**：2个月  \n💰 **近期续费套餐时长**：不限时流量  \n📖 **机场此前使用体验**：  还行  \n🕐 **异常开始时间**：2026年10月18日  \n📞 **是否能够与机场方取得联系**：能  \n💬 **机场方是否有回应**：部分回应    \n📝 **机场方给出的原因或说明**：一直问我要资料，还不给解封  \n📡 **所使用的运营商**：移动  \n我本来打算备用的，所以买的不限时流量，但只用了一点点流量就把我账号封了，找他解封问东问西。这些东西不是他一查就有了吗，还要找我要。他要什么资料都给他了，最后还关掉工单。\n\n<img width=\"1919\" height=\"2149\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/83a9267e-1b09-450e-a888-b792971a5e12\" />\n<img width=\"1920\" height=\"912\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/56e29786-7cbd-400f-8b51-5bf13020672f\" />",
-    "commentCount": 6,
+    "commentCount": 7,
     "reactionCount": 0,
     "latestComments": [
+      {
+        "author": "limbopro",
+        "text": "> 我使用的是 nowjiasu.com，今天突然发现所有正常节点全部消失，套餐仍在有效期内，流量充足。\n目前后台仅剩一个名为「配置错误工单处理」的节点，显示离线。\n同时，购买页面显示「網站業務調整中，敬請期待」，无法购买或续费。\n请问其他用户也遇到了相同情况吗？有没有人联系上客服，或者收到官方维护通知？目前尚不确定是账户异常、全站维护还是停运。\n\n@xiaoyu20011021-hub",
+        "createdAt": "2026-12-31T14:54:40Z"
+      },
       {
         "author": "kanpianer",
         "text": "> 说一下now的真官网是nowjiasu.com（tg唯一官网），noww.cc是假的，.noww是克隆的难怪乱封号，关于说的其公司主体的这个确实不存在，至于其他的反馈我倒是没看到过，有点贵了这家25/100g呢\n\n这个\"真官网\" https://nowjiasu.com 里官方的 Android 客户端下载地址是：https://www.noww.cc/down/client/Now-android.apk\n所以不存在假冒，如果封号是事实，那就是官方行为。",
@@ -7151,7 +7180,7 @@
     "reactionCount": 2,
     "latestComments": [
       {
-        "author": "marhwy",
+        "author": "Hbot-Labs",
         "text": "他妈的我也是受害者，星云的巨他妈垃圾到用一次难受一天",
         "createdAt": "2026-09-04T02:05:26Z"
       }
@@ -17772,7 +17801,7 @@
         "createdAt": "2026-09-05T16:55:36Z"
       },
       {
-        "author": "marhwy",
+        "author": "Hbot-Labs",
         "text": "这个星云的巨他妈垃圾，千万别再订阅了，用一次难受一天，钱当喂狗了",
         "createdAt": "2026-09-04T02:06:41Z"
       },
@@ -19863,14 +19892,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/161",
     "createdAt": "2026-01-01T00:55:23Z",
-    "updatedAt": "2026-12-13T00:47:11Z",
+    "updatedAt": "2026-12-31T15:00:22Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】大哥云 - ：大哥云 ：一周不可用，节点属于断连状态 ：半个月 ：1 ：工单不回",
     "body": "**机场名称**：大哥云\n**机场状态**：一周不可用，节点属于断连状态\n**已使用时长**：半个月\n**近期续费套餐时长**：1\n**能否与机场方取的联系**：工单不回",
-    "commentCount": 20,
+    "commentCount": 21,
     "reactionCount": 1,
     "latestComments": [
+      {
+        "author": "RGthx",
+        "text": "12/31号\n官网似乎在https://a02.dgg9999.com/\n最近更新订阅服务似乎很频繁；需要非常勤的更新订阅地址\n可用性不高；依旧半死不活；但还勉强能用的那种",
+        "createdAt": "2026-12-31T15:00:22Z"
+      },
       {
         "author": "SH-Wang123",
         "text": "网络极其不稳定，可以正常用的时段很少，属于跑路状态",

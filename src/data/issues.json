@@ -1,5 +1,25 @@
 [
   {
+    "id": 453,
+    "title": "[机场跑路/风险反馈] 大象网络｜实际体验与宣传存在差距、客户端异常及售后退款争议",
+    "state": "OPEN",
+    "url": "https://github.com/limbopro/Paolujichang/issues/453",
+    "createdAt": "2027-01-02T04:30:30Z",
+    "updatedAt": "2027-01-02T04:30:30Z",
+    "riskLevel": "warning",
+    "labels": [
+      {
+        "name": "观察中 👀",
+        "color": "5750e0"
+      }
+    ],
+    "summary": "【机场】大象网络（ElphantRoute） · 【现状】较差，个人实际体验与套餐宣传存在明显差距，未能满足主要使用需求。 · 【不可用】购买时间较短，暂不具备完整统计条件，并非全部节点不可用。天",
+    "body": "## Issue 详细说明\n\n**机场名称**：大象网络（ElphantRoute）\n\n**机场网址**：https://www.elphantroute.com/\n\n**机场状态**：仍在运营，部分功能异常，存在客户端兼容性及售后争议，非跑路反馈。\n\n**已使用时长**：2027年1月1日购买的新用户。\n\n**近期续费套餐时长**：高级套餐，月付，标价35元，实际支付32.76元，300GB流量。\n\n**机场此前使用体验**：首次购买，无历史使用记录。\n\n**机场当前使用体验**：较差，个人实际体验与套餐宣传存在明显差距，未能满足主要使用需求。\n\n**异常开始时间**：2027年1月1日22:22付款后。\n\n**近期不可用情况起止时间**：2027年1月1日购买后至2027年1月2日发帖准备时，部分功能仍存在异常。\n\n**1周内的不可用天数**：购买时间较短，暂不具备完整统计条件，并非全部节点不可用。\n\n**目前是否已经恢复**：部分服务可用，核心问题尚未解决。\n\n**是否能够与机场方取得联系**：能。\n\n**机场方是否有回应**：有回应，但多轮沟通后仍未解决核心问题。\n\n**机场方给出的原因或说明**：建议重新安装客户端、重新导入订阅链接、检查系统授权及提供客户端报错信息，尚未明确最终故障原因。\n\n**所使用的运营商**：暂未填写。\n\n- Windows 11 专业版\n- 大象网络官方 App V3.0.4\n- FlClash\n- iPhone Shadowrocket\n\n## 一、购买原因及商家宣传\n\n本人主要用于AI办公，购买前看到高级套餐明确宣传：\n\n> 新增多条日本顶级路线，核心节点全部是住宅IP，支持奈飞、ChatGPT、Claude，高峰期依然流畅稳定。\n\n套餐标注：\n- 每月300GB流量\n- 120Mbps速度限制\n- 5台设备同时在线\n- 推荐使用官方自研客户端\n\n正是因为上述宣传，本人才选择购买该平台服务。\n\n## 二、实际使用出现的问题\n\n1. 官方Windows客户端无法正常开启TUN虚拟网卡，允许系统授权后仍然报错。\n2. 按照客服要求卸载重装，问题依然存在。\n3. 东京家庭宽带02节点测速显示Timeout。\n4. 更换东京专线后，ChatGPT网页版可以正常打开，但桌面客户端一直卡在Logo界面。\n5. Windows FlClash订阅导入失败。\n6. iPhone Shadowrocket订阅导入失败。\n7. 2027年1月2日再次测试，个人体验仍未达到宣传中的流畅稳定水平。\n\n上述问题并不代表所有用户都会遇到相同情况，具体技术故障根因也尚未完全确认。\n\n## 三、售后处理情况\n\n购买后第一时间提交工单，并配合客服进行多轮排查。\n\n客服有回复，但截至目前，主要问题仍未得到有效解决。\n\n本人已经明确提出两个诉求：\n\n- 提供能够实际解决问题的技术方案。\n- 如果无法满足使用需求，希望协商原路退款。\n\n但目前技术问题尚未解决，退款方面仅支持退回站内余额。\n\n## 四、退款风险\n\n客服明确表示：\n\n- 不支持原支付渠道退款。\n- 退款只能退回网站账户余额。\n- 站内余额不能提现，只能继续在平台消费。\n\n目前套餐页面也标注了退款仅退到账户余额，但该限制在本人付款时的具体展示情况尚待核实。\n\n对于已经遇到使用问题、希望终止服务的用户而言，退回站内余额并不能解决实际资金损失问题。\n\n建议其他用户在购买前充分了解这一退款限制。\n\n## 五、个人评价及风险提醒\n\n本人并非因为偶尔一次节点超时就提交风险反馈，而是购买后同时遇到了官方客户端、虚拟网卡、第三方订阅、AI桌面客户端使用及售后处理等多项问题。\n\n从个人实际体验来看，该平台与宣传中的稳定性存在明显差距。\n\n特别提醒有AI办公、桌面客户端及第三方客户端使用需求的用户，购买前务必充分测试，并确认退款规则，不建议未经验证便长期充值。\n\n基于本次购买体验，我个人不推荐购买。\n\n本帖不认定该平台跑路或诈骗，仅记录本人真实购买经历和售后处理情况。\n\n欢迎官方提供有效解决方案，也欢迎其他用户补充实际使用体验。如果后续问题得到解决，我会回来更新处理结果。\n\n## 六、相关证据\n\n以下将附上套餐宣传、付款记录、客户端故障及客服工单截图，涉及个人隐私的信息均作脱敏处理。\n\n<img width=\"833\" height=\"714\" alt=\"4\" src=\"https://github.com/user-attachments/assets/2c9ba2eb-9613-4320-a76c-b1b1852e456a\" />\n<img width=\"833\" height=\"714\" alt=\"3\" src=\"https://github.com/user-attachments/assets/015551da-c64d-48b9-beab-d437991eb1a9\" />\n<img width=\"1280\" height=\"2769\" alt=\"2\" src=\"https://github.com/user-attachments/assets/53bb62ab-4500-4934-81c6-beadeb03a477\" />\n<img width=\"698\" height=\"759\" alt=\"1\" src=\"https://github.com/user-attachments/assets/062e8117-eb89-4e52-8e67-5ae2eaf5486f\" />",
+    "commentCount": 0,
+    "reactionCount": 0,
+    "latestComments": []
+  },
+  {
     "id": 451,
     "title": "[机场跑路/风险反馈]：边缘节点 EdgeNova 严重避坑：连上不走流量、服务完全不可用、拒绝退款",
     "state": "OPEN",
@@ -3759,7 +3779,7 @@
     "url": "https://github.com/limbopro/Paolujichang/issues/343",
     "createdAt": "2026-10-03T15:40:42Z",
     "updatedAt": "2026-10-04T05:56:00Z",
-    "riskLevel": "warning",
+    "riskLevel": "archive",
     "labels": [
       {
         "name": "观察中 👀",
@@ -8320,7 +8340,7 @@
         "createdAt": "2026-12-08T10:51:04Z"
       },
       {
-        "author": "SenyFish",
+        "author": "imoenfish",
         "text": "> > 已经跑路了，群都没了\n> \n> 我看网站还能上，一元机场.asia, 截止到我给你评论，还能用\n> \n> <img width=\"1151\" height=\"195\" alt=\"image\" src=\"https://github.com/user-attachments/assets/10d5f2a1-874f-4cf4-b9bb-574e347adff9\" />\n\n使用到一定量，它会把你的账号给封禁",
         "createdAt": "2026-12-08T08:15:30Z"
       },
@@ -8345,17 +8365,17 @@
         "createdAt": "2026-11-17T07:58:32Z"
       },
       {
-        "author": "SenyFish",
+        "author": "imoenfish",
         "text": "![Screenshot_2026-11-08-14-07-20-669_org.telegram.messenger.jpg](https://github.com/user-attachments/assets/23808cf3-6867-4c98-969a-a7339332307f)\n\n\n群里的很多人账号都被停用了",
         "createdAt": "2026-11-08T06:07:33Z"
       },
       {
-        "author": "SenyFish",
+        "author": "imoenfish",
         "text": "真神了![Screenshot_2026-11-07-22-37-23-741_com.follow.clash.jpg](https://github.com/user-attachments/assets/de396336-a0bf-4747-8dde-de417c828613)",
         "createdAt": "2026-11-07T14:38:48Z"
       },
       {
-        "author": "SenyFish",
+        "author": "imoenfish",
         "text": "![Screenshot_2026-11-07-22-10-39-973_com.microsoft.emmx.jpg](https://github.com/user-attachments/assets/0d5ce1d3-8e16-4d81-8a77-222dec5f2a7d)![Screenshot_2026-11-07-22-19-14-031_com.ft07.serverchan.app3.server_app3.jpg](https://github.com/user-attachments/assets/42ca742b-e730-4b2a-b18e-09b1623bdd95)\n![Screenshot_2026-11-07-22-21-43-614_com.microsoft.emmx.jpg](https://github.com/user-attachments/assets/6594f81a-21d4-4a73-aeee-ef8f804c6e97)\n\n\n\n\n迟早要跑路，我是订的12块钱的传家宝套餐，之前没怎么用过，就昨天需要下载多份文件，下载过程中发现下载20GB 左右就直接强制重置订阅链接，必须手动到机场里面导入新的订阅链接。就这样持续了十几轮，现在直接不装了，不给我节点用了，工单不回，群里更是文字狱，有用信息发不出去",
         "createdAt": "2026-11-07T14:22:15Z"
       },
@@ -8792,14 +8812,19 @@
     "state": "OPEN",
     "url": "https://github.com/limbopro/Paolujichang/issues/261",
     "createdAt": "2026-06-14T10:57:08Z",
-    "updatedAt": "2026-12-27T02:31:09Z",
+    "updatedAt": "2027-01-01T14:42:23Z",
     "riskLevel": "high",
     "labels": [],
     "summary": "【机场】西部数据WESTDATA · 【现状】经常节点超时，断连，稳定性堪忧 · 【不可用】自购买起，4天内，节点时不时断连、超时天 · 【补充】怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
     "body": "**机场名称**：  西部数据WESTDATA\n**机场网址**：  https://wd-gold.net\n**已使用时长**：3年\n**近期续费套餐时长**：6月11日刚刚续费一个月\n**机场此前使用体验：**   速度、体验、稳定性均不错，偶有炸节点的情况\n**机场当前使用体验**：  经常节点超时，断连，稳定性堪忧\n**机场当前能否与机场方取的联系**：否，当天购买发现节点不正常，即发出工单，2天没回，13号继续追加工单，直到今天依旧没有任何回复\n**近期不可用情况起止时间**：  每天不定时节点爆炸、超时\n**1周内的不可用天数**：  自购买起，4天内，节点时不时断连、超时\n**所使用的运营商**：  电信\n**所使用的客户端**：   clash verge\n**其他细节补充**：  怀疑节点有可能出问题了，不过由于我家只有电信网络，电信一直对代理不太友好，所以还是希望这么好的机场不要出问题，然后就是该机场客服怀疑跑路？都没有人运营和解决问题了",
-    "commentCount": 101,
+    "commentCount": 102,
     "reactionCount": 3,
     "latestComments": [
+      {
+        "author": "chimsssss",
+        "text": "I also have been experiencing issues with it, first used it on early sept, and has been flawless until mid Dec when everything just turns for the worst, and now my most stable node is Japan, with HK and SG exhibiting high latency and jitter.",
+        "createdAt": "2027-01-01T14:42:23Z"
+      },
       {
         "author": "luzhiming666888-oss",
         "text": "我也用一年多了，很稳定啊，但是最近付不了钱，也不知道为啥",
@@ -9294,11 +9319,6 @@
         "author": "hireling-hub",
         "text": "补充：印象中好像西部和花云的入口似乎是同一家？花云官方已经公布找到问题，并在三个工作日陆续恢复，不知道西部怎么样了，官方在5月份发布了一项问题排查的公告并解决后很久没有消息了",
         "createdAt": "2026-06-15T12:16:55Z"
-      },
-      {
-        "author": "theveryfirstking",
-        "text": "用了4年了，虽然一直怕跑路一直是一个月一充，但真是好机场，相当稳定\n于是乎上个月提了工单，换成了半年一充，然后这个月马上就有跑路迹象了，几乎没有稳定超过十分钟的节点...不知道是什么情况",
-        "createdAt": "2026-06-15T11:54:10Z"
       }
     ]
   },
